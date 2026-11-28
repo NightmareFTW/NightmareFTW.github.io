@@ -111,6 +111,27 @@ const REGION_MECHANICS = {
     { name: "Dandelion Tree", description: "Use the dandelions to reach the peak, which may hide a treasure." },
   ],
 };
+
+// Curated landscape art for the regions the official site doesn't showcase
+// yet (only a handful have official `sceneImage` art — see buildRegions). Each
+// is a clean, HUD-free in-game vista of that region hand-picked from Game8's
+// Aniimo interactive-map pins (game8.co), chosen to match the official art's
+// landscape-banner style. buildRegions uses these only as a fallback: official
+// art always wins, so these drop out automatically as the game's own site adds
+// each region. Keyed the same way buildRegions looks regions up (name lowercased,
+// a leading "The " stripped).
+const REGION_IMAGE_FALLBACKS = {
+  "Beast Fang Ridge": "https://img.game8.co/4631487/5ab5fc243f0b5593ae4a96c39768e329.png/show",
+  "Berylline Vale": "https://img.game8.co/4622899/a306f016408b0f44165dca012b4221b2.png/show",
+  "Cloudreach Falls": "https://img.game8.co/zxer2eoe8pcx9sru6sejzbb3j6vy",
+  "Crescent Bay": "https://img.game8.co/gcakrnv1xjc2ihjqgo4sxqsnvzqa",
+  "Driftwise Meadow": "https://img.game8.co/4635700/f70f87e5265b22c7c7137aa3822a631c.png/show",
+  "Rosetower Woods": "https://img.game8.co/4622347/8189d3198e409f665f6d8dbd53a88aef.png/show",
+  "Russet Highlands": "https://img.game8.co/4624741/480022633e36b8853c9a73541c466386.png/show",
+  "Argent Strait": "https://img.game8.co/4633074/8dfa78b9526c020621b6375065702621.png/show",
+  "Tideblossom Coast": "https://img.game8.co/4645149/1a867d197007179d1df43eef776f213f.png/show",
+  "Zephyrus Landbridge": "https://img.game8.co/4620351/5767dccb2e03da6f2c7b32595af678f0.png/show",
+};
 // ---- minimal devalue unflatten (see file header) ---------------------------
 const UNDEFINED = -1, HOLE = -2, NAN = -3, POS_INF = -4, NEG_INF = -5, NEG_ZERO = -6, SPARSE = -7;
 function unflattenDevalue(values, revivers = {}) {
@@ -312,6 +333,7 @@ function buildRegions(creatures) {
   const official = (mainPayload && mainPayload.data && mainPayload.data["worldViewData-pc-en"]) || [];
   const officialByKey = new Map(official.map((r) => [r.englishName.toLowerCase(), r]));
   const mechanicsByKey = new Map(Object.entries(REGION_MECHANICS).map(([k, v]) => [k.toLowerCase(), v]));
+  const fallbackByKey = new Map(Object.entries(REGION_IMAGE_FALLBACKS).map(([k, v]) => [k.toLowerCase(), v]));
 
   const byName = new Map();
   for (const c of creatures) {
@@ -324,10 +346,14 @@ function buildRegions(creatures) {
   const regions = [...byName.keys()].sort().map((name) => {
     const key = name.replace(/^The\s+/i, "").toLowerCase();
     const off = officialByKey.get(key);
+    const officialImage = (off && off.sceneImage) || null;
+    const fallbackImage = fallbackByKey.get(key) || null;
+    const image = officialImage || fallbackImage;
     return {
       name,
       description: (off && off.description) || null,
-      image: (off && off.sceneImage) || null,
+      image,
+      imageSource: officialImage ? "official" : (image ? "game8" : null),
       mechanics: mechanicsByKey.get(key) || [],
       creatures: byName.get(name).sort((a, b) => a.name.localeCompare(b.name)),
     };

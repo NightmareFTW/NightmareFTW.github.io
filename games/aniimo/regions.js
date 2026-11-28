@@ -1,9 +1,12 @@
 /* Aniimo — Regions / Habitats.
-   Renders every region from data/aniimo/regions.json: its official art (or an
-   element-tinted gradient when the site hasn't published art yet), description,
+   Renders every region from data/aniimo/regions.json: its art, description,
    local mechanics, and the Aniimo that live there (each linking to its page),
-   with a jump to that region on the interactive map. The original Idyll
-   regions and the new Whisperwake Isles zones are grouped separately. */
+   with a jump to that region on the interactive map. Art is the official
+   site's own region render where it exists; otherwise a hand-picked in-game
+   vista from Game8 (badged accordingly — see REGION_IMAGE_FALLBACKS in
+   scripts/update-aniimo.js), falling back to an element-tinted gradient only
+   when neither is available. The original Idyll regions and the new
+   Whisperwake Isles zones are grouped separately. */
 
 const esc = (s) => String(s == null ? "" : s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const ELEMENT_COLOR = {
@@ -31,7 +34,7 @@ function regionCard(r) {
     ? `<a class="rg-cr" href="aniimo.html?slug=${encodeURIComponent(c.slug)}" title="${esc(c.name)}"><img src="${esc(c.icon || "")}" alt="${esc(c.name)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.visibility='hidden'"></a>`
     : `<span class="rg-cr" title="${esc(c.name)}"><img src="${esc(c.icon || "")}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.visibility='hidden'"></span>`).join("");
   return `<div class="rg-card">
-    <div class="rg-shot" style="${shot}"><span class="rg-name">${esc(r.name)}</span></div>
+    <div class="rg-shot" style="${shot}">${r.imageSource === "game8" ? `<span class="rg-credit" title="In-game screenshot via Game8">Game8</span>` : ""}<span class="rg-name">${esc(r.name)}</span></div>
     <div class="rg-body">
       ${r.description ? `<p class="rg-desc">${esc(r.description)}</p>` : ""}
       ${(r.mechanics && r.mechanics.length) ? `<div class="rg-mech">${r.mechanics.map((m) => `<span class="ev-chip">${esc(typeof m === "string" ? m : (m.name || m.title || ""))}</span>`).join("")}</div>` : ""}

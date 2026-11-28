@@ -360,7 +360,7 @@ function openRegion(name) {
   if (!region) return;
   els.detail.innerHTML = `
     <section class="panel">
-      ${region.image ? `<img src="${esc(region.image)}" alt="" style="width:100%;max-height:280px;object-fit:cover;border-radius:var(--radius);border:1px solid var(--border);margin-bottom:12px">` : ""}
+      ${region.image ? `<div style="position:relative;margin-bottom:12px"><img src="${esc(region.image)}" alt="" referrerpolicy="no-referrer" style="width:100%;max-height:280px;object-fit:cover;border-radius:var(--radius);border:1px solid var(--border);display:block">${region.imageSource === "game8" ? `<span style="position:absolute;top:8px;right:8px;font:600 9px/1 var(--mono);letter-spacing:.05em;text-transform:uppercase;color:rgba(255,255,255,.72);background:rgba(6,6,9,.5);padding:3px 6px;border-radius:5px">Game8</span>` : ""}</div>` : ""}
       <h1 style="margin:0 0 6px">${esc(region.name)}</h1>
       ${region.description ? `<p class="tool-note">${VSXref.linkify(region.description, XREF, region.name)}</p>` : `<p class="tool-note">No official description published yet for this region.</p>`}
       ${region.mechanics.length ? `<p class="pw-build-note"><b>Known mechanics</b>:</p><ul class="vs-sub-list">${region.mechanics.map((m) => `<li><b>${esc(m.name)}:</b> ${VSXref.linkify(m.description, XREF, region.name)}</li>`).join("")}</ul>` : ""}

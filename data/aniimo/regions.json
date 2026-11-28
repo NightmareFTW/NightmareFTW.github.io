@@ -7,7 +7,8 @@
     {
       "name": "Beast Fang Ridge",
       "description": null,
-      "image": null,
+      "image": "https://img.game8.co/4631487/5ab5fc243f0b5593ae4a96c39768e329.png/show",
+      "imageSource": "game8",
       "mechanics": [],
       "creatures": [
         {
@@ -96,7 +97,8 @@
     {
       "name": "Berylline Vale",
       "description": null,
-      "image": null,
+      "image": "https://img.game8.co/4622899/a306f016408b0f44165dca012b4221b2.png/show",
+      "imageSource": "game8",
       "mechanics": [],
       "creatures": [
         {
@@ -163,6 +165,7 @@
       "name": "Blitzwood",
       "description": "Drawn by Bolties, thunder carves furrows into the earth, digging gray scorched soil out of a grassy slope while flickering electric sparks crackle in the thunder-struck wood.",
       "image": "https://worldx-website-cdn.aniimo.com/official-website/worldx/office_global/image_4_eb8cee68062aa4ed.jpg",
+      "imageSource": "official",
       "mechanics": [],
       "creatures": [
         {
@@ -234,7 +237,8 @@
     {
       "name": "Cloudreach Falls",
       "description": null,
-      "image": null,
+      "image": "https://img.game8.co/zxer2eoe8pcx9sru6sejzbb3j6vy",
+      "imageSource": "game8",
       "mechanics": [],
       "creatures": [
         {
@@ -258,7 +262,8 @@
     {
       "name": "Crescent Bay",
       "description": null,
-      "image": null,
+      "image": "https://img.game8.co/gcakrnv1xjc2ihjqgo4sxqsnvzqa",
+      "imageSource": "game8",
       "mechanics": [],
       "creatures": [
         {
@@ -282,7 +287,8 @@
     {
       "name": "Driftwise Meadow",
       "description": null,
-      "image": null,
+      "image": "https://img.game8.co/4635700/f70f87e5265b22c7c7137aa3822a631c.png/show",
+      "imageSource": "game8",
       "mechanics": [],
       "creatures": [
         {
@@ -323,6 +329,7 @@
       "name": "Echoback Landing",
       "description": "Why was this enormous aniimo stranded and kept away from the embrace to the sea? The answer may be hidden in the enchanting Echoback singing.",
       "image": "https://worldx-website-cdn.aniimo.com/official-website/worldx/office_global/image_5_2ac8355005a3efee.jpg",
+      "imageSource": "official",
       "mechanics": [],
       "creatures": [
         {
@@ -395,6 +402,7 @@
       "name": "Forest of Falling Stars",
       "description": "Following the forest upstream towards a dense purple forest, Celestises glide among the starine trees like tiny shooting stars.",
       "image": "https://worldx-website-cdn.aniimo.com/official-website/worldx/office_global/image_1_6594aa20ac9ee9a7.jpg",
+      "imageSource": "official",
       "mechanics": [],
       "creatures": [
         {
@@ -459,6 +467,7 @@
       "name": "Nimbus Fields",
       "description": "Soft clouds gently caress the vast, thick grassland. Nimbis bounce across the field, and the scent of fresh grass spreads as the green waves ripple",
       "image": "https://worldx-website-cdn.aniimo.com/official-website/worldx/office_global/image_6_cb033aa2330d7966.jpg",
+      "imageSource": "official",
       "mechanics": [
         {
           "name": "Peculiar Clouds",
@@ -572,7 +581,8 @@
     {
       "name": "Rosetower Woods",
       "description": null,
-      "image": null,
+      "image": "https://img.game8.co/4622347/8189d3198e409f665f6d8dbd53a88aef.png/show",
+      "imageSource": "game8",
       "mechanics": [],
       "creatures": [
         {
@@ -636,7 +646,8 @@
     {
       "name": "Russet Highlands",
       "description": null,
-      "image": null,
+      "image": "https://img.game8.co/4624741/480022633e36b8853c9a73541c466386.png/show",
+      "imageSource": "game8",
       "mechanics": [],
       "creatures": [
         {
@@ -685,6 +696,7 @@
       "name": "Sea of Flowers",
       "description": "The endless sea of flowers paints a romantic landscape and fills the air with a rich fragrance. A small village known for its fragrant perfumes nestles among a field of purple flowers and has been a neighbor to aniimo for generations.",
       "image": "https://worldx-website-cdn.aniimo.com/official-website/worldx/office_global/image_3_b135fd16c7b4d73c.jpg",
+      "imageSource": "official",
       "mechanics": [],
       "creatures": [
         {
@@ -748,7 +760,8 @@
     {
       "name": "The Argent Strait",
       "description": null,
-      "image": null,
+      "image": "https://img.game8.co/4633074/8dfa78b9526c020621b6375065702621.png/show",
+      "imageSource": "game8",
       "mechanics": [],
       "creatures": [
         {
@@ -829,6 +842,7 @@
       "name": "The Mistwoods",
       "description": "An off-key singing echoes among the withered twigs, while the swamp in the depths of the mist belches out bubbles and poisonous miasma. Fortunately, the glimmer fruits still shine like glass lamps to guide lost travelers",
       "image": "https://worldx-website-cdn.aniimo.com/official-website/worldx/office_global/image_2_206c06b6df507fd6.jpg",
+      "imageSource": "official",
       "mechanics": [
         {
           "name": "Glimmer Tree",
@@ -899,7 +913,8 @@
     {
       "name": "Tideblossom Coast",
       "description": null,
-      "image": null,
+      "image": "https://img.game8.co/4645149/1a867d197007179d1df43eef776f213f.png/show",
+      "imageSource": "game8",
       "mechanics": [],
       "creatures": [
         {
@@ -947,7 +962,8 @@
     {
       "name": "Zephyrus Landbridge",
       "description": null,
-      "image": null,
+      "image": "https://img.game8.co/4620351/5767dccb2e03da6f2c7b32595af678f0.png/show",
+      "imageSource": "game8",
       "mechanics": [],
       "creatures": [
         {

@@ -2805,9 +2805,9 @@
     "semantic_hash": ""
   },
   "data/aniimo/regions.json": {
-    "mtime": 1795772227.7255075,
-    "seen": 1795772366.7301366,
-    "ast_hash": "79937c753d7b90456cb474a71ddbea82",
+    "mtime": 1795896021.3618429,
+    "seen": 1795896153.39229,
+    "ast_hash": "ac185a8688499acea0f022d996afd379",
     "semantic_hash": ""
   },
   "data/codes/aniimo.json": {
@@ -2877,9 +2877,9 @@
     "semantic_hash": ""
   },
   "games/aniimo/map.js": {
-    "mtime": 1795746587.9981024,
-    "seen": 1795771938.4968162,
-    "ast_hash": "3bbb4a486b8d07d6c6000dcf90327ed2",
+    "mtime": 1795896069.5778458,
+    "seen": 1795896153.3939762,
+    "ast_hash": "6cd45e2f4581350cdbb8fe87257b2edd",
     "semantic_hash": ""
   },
   "games/dreamlight-valley/presets.js": {
@@ -2943,9 +2943,9 @@
     "semantic_hash": ""
   },
   "scripts/update-aniimo.js": {
-    "mtime": 1795772341.0695143,
-    "seen": 1795772366.7344954,
-    "ast_hash": "8d114c27cd81e6225a62ce1fe743e0a8",
+    "mtime": 1795895983.4938407,
+    "seen": 1795896153.3959868,
+    "ast_hash": "d0874122180e0e61389a7de0b36350dc",
     "semantic_hash": ""
   },
   "scripts/update-warframe-items.js": {
@@ -2997,9 +2997,9 @@
     "semantic_hash": ""
   },
   "games/aniimo/map.html": {
-    "mtime": 1795772111.9255006,
-    "seen": 1795772174.0359278,
-    "ast_hash": "0d05e5ffc5cb50310114be74635e948a",
+    "mtime": 1795896127.5298493,
+    "seen": 1795896153.3968122,
+    "ast_hash": "d725f7cb46225d2c4c88b77f66cc8f4e",
     "semantic_hash": ""
   },
   "games/dreamlight-valley/presets.html": {
@@ -3207,15 +3207,15 @@
     "semantic_hash": ""
   },
   "games/aniimo/regions.js": {
-    "mtime": 1795743742.2409756,
-    "seen": 1795743832.5198298,
-    "ast_hash": "0b87028b3b10779f9c8fd00736bf89da",
+    "mtime": 1795896060.9818454,
+    "seen": 1795896153.3939788,
+    "ast_hash": "35ea1525e9207e5b3abc9990d3c3c302",
     "semantic_hash": ""
   },
   "games/aniimo/regions.html": {
-    "mtime": 1795772111.9255006,
-    "seen": 1795772174.0359302,
-    "ast_hash": "85949aee75e227f10ab42132cd206284",
+    "mtime": 1795896127.5298493,
+    "seen": 1795896153.3968146,
+    "ast_hash": "3300e2fef3a6ec60b5b5413e8c93cc33",
     "semantic_hash": ""
   },
   "data/aniimo/elements.json": {
