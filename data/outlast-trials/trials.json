@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T18:09:11.398Z",
+  "updated": "2026-11-29T18:09:41.801Z",
   "source": "https://outlast.fandom.com",
   "fex": "https://outlast.fex.dev/maps",
   "generalTips": [
@@ -958,7 +958,7 @@
         },
         {
           "name": "Incinerate the Relic",
-          "goal": "Stag Key - $80",
+          "goal": "50pxStag Key - $80",
           "objectives": [
             "Find gems to buy the first key",
             "Purchase Liliya's Relic",
