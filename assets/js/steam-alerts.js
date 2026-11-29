@@ -1,8 +1,9 @@
 /* NightmareFTW — Steam free-game promo alerts.
    Reads data/steam-free-games.json (refreshed hourly by
-   update-steam-free-games.js from the "Free Games Info!!!" Steam group —
-   normally-paid games that are temporarily free to claim) and shows a bell
-   with an unseen-count badge in the header, everywhere on the site.
+   update-steam-free-games.js from community free-game trackers and Steam's
+   own store — normally-paid games that are temporarily free to claim) and
+   shows a bell with an unseen-count badge in the header, everywhere on the
+   site.
 
    "Seen" (clears the badge) and "notified" (stops the same item firing a
    second native Notification) are tracked as synced nftw:notify:* keys, so
@@ -28,7 +29,7 @@
     claimed: "Já resgatei — não mostrar mais",
     dismiss: "Dispensar",
     note: "Algumas promoções são por tempo limitado — confirma na página da loja antes que acabe.",
-    source: "Fonte: grupo Steam Free Games Info!!!",
+    source: "Fontes: grupos Steam de jogos grátis + loja Steam",
   } : {
     title: "Free Steam games",
     empty: "No free-game promos right now.",
@@ -39,7 +40,7 @@
     claimed: "Already claimed — don't show again",
     dismiss: "Dismiss",
     note: "Some giveaways are time-limited — confirm on the store page before it's gone.",
-    source: "Source: the Free Games Info!!! Steam group",
+    source: "Sources: Steam free-game groups + the Steam store",
   };
 
   var esc = function (s) { return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) { return ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]); }); };

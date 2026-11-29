@@ -96,13 +96,17 @@ the culprit. Endless procedurally-generated chapters.
 ### Steam free-game alerts
 
 A notification bell in the header (visible on every page) tracks normally-paid
-Steam games that go temporarily free to claim — sourced from the community
-[Free Games Info!!!](https://steamcommunity.com/groups/freegamesinfoo) group,
-with each candidate verified against Steam's own store API to filter out bad
-or garbage links (not to confirm it's still live — that's the group's own
-"[ENDED]"/"[EXPIRED]" tags, backed by a 14-day rolling window as a fallback).
-Opt in to native OS notifications for new ones; refreshed
-hourly by [`update-steam-free-games.yml`](.github/workflows/update-steam-free-games.yml).
+Steam games that go temporarily free to claim — pulled from several sources
+that all point at the same thing: the community
+[Free Games Info!!!](https://steamcommunity.com/groups/freegamesinfoo) and
+[Free Game Findings](https://steamcommunity.com/groups/freegamefindings) Steam
+groups, plus Steam's own store search for current free specials (first-party,
+so it catches store-wide promos no one posted about). Every candidate is
+verified against Steam's own store API to filter out bad or garbage links
+(not to confirm it's still live — that's the groups' own "[ENDED]"/"[EXPIRED]"
+tags and a live free-price re-check, backed by a 14-day rolling window as a
+fallback). Opt in to native OS notifications for new ones; refreshed hourly by
+[`update-steam-free-games.yml`](.github/workflows/update-steam-free-games.yml).
 
 ![Steam free-game alerts](assets/screenshots/steam-alerts.png)
 

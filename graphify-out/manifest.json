@@ -30,45 +30,45 @@
     "semantic_hash": ""
   },
   "assets/js/i18n.js": {
-    "mtime": 1795772100.7895,
-    "seen": 1795772174.0282962,
-    "ast_hash": "54f2030dece3773d9b7092f777710263",
+    "mtime": 1795987344.0624416,
+    "seen": 1795987348.8898494,
+    "ast_hash": "78b9c4c35d9fcec224cecfd075e7f867",
     "semantic_hash": ""
   },
   "data/codes/dreamlight-valley.json": {
-    "mtime": 1795772227.7255075,
-    "seen": 1795772366.730204,
-    "ast_hash": "fd7fb7f2a2c6e9e8cf82943efedb6792",
+    "mtime": 1795896168.4178517,
+    "seen": 1795987348.8900106,
+    "ast_hash": "0fcf0fcd064571cb8f170630290a100f",
     "semantic_hash": ""
   },
   "data/codes/epic7.json": {
-    "mtime": 1795772227.7255075,
-    "seen": 1795772366.7302065,
-    "ast_hash": "5d3354b08b9c972c11fb493da6114bfb",
+    "mtime": 1795896168.4178517,
+    "seen": 1795987348.8900118,
+    "ast_hash": "11ee2c5790c794a6400264759ba18fef",
     "semantic_hash": ""
   },
   "data/codes/far-far-west.json": {
-    "mtime": 1795772227.7255075,
-    "seen": 1795772366.7302089,
-    "ast_hash": "90dcead3bd842580b58c87a15b226207",
+    "mtime": 1795896168.4178517,
+    "seen": 1795987348.8900135,
+    "ast_hash": "1f8b8661a1fcd9d1ae9360f53f2e91e0",
     "semantic_hash": ""
   },
   "data/codes/honkai-star-rail.json": {
-    "mtime": 1795742590.432907,
-    "seen": 1795743506.0426135,
-    "ast_hash": "3750daf698aa5c6c1c4502ba1af25b30",
+    "mtime": 1795896168.4178517,
+    "seen": 1795987348.8900146,
+    "ast_hash": "24a937b183d32cdf72db859da702da14",
     "semantic_hash": ""
   },
   "data/codes/marvel-snap.json": {
-    "mtime": 1795772227.7295074,
-    "seen": 1795772366.7302325,
-    "ast_hash": "04e21ad2dea716f443c4dd28a24f665b",
+    "mtime": 1795896168.4178517,
+    "seen": 1795987348.890017,
+    "ast_hash": "9c81fcf20194b1ddd147685e95357056",
     "semantic_hash": ""
   },
   "data/codes/nte.json": {
-    "mtime": 1795742590.700907,
-    "seen": 1795743506.0426173,
-    "ast_hash": "5592632ac36e466f0b0c67f847ad02b2",
+    "mtime": 1795896168.4178517,
+    "seen": 1795987348.890018,
+    "ast_hash": "96b2b3ac4b8f99f0ef220590f0db5666",
     "semantic_hash": ""
   },
   "data/codes/warframe.json": {
@@ -162,9 +162,9 @@
     "semantic_hash": ""
   },
   "data/far-far-west/builds.json": {
-    "mtime": 1795772227.7295074,
-    "seen": 1795772366.730817,
-    "ast_hash": "0f1feacf2492a990cdffbda5f3f8c01f",
+    "mtime": 1795896168.4178517,
+    "seen": 1795987348.8903513,
+    "ast_hash": "4093c8d3874e464b4c59d31ea78c9197",
     "semantic_hash": ""
   },
   "data/far-far-west/maps.json": {
@@ -216,99 +216,99 @@
     "semantic_hash": ""
   },
   "data/marvel-snap/cards.json": {
-    "mtime": 1795772227.7295074,
-    "seen": 1795772366.7310443,
-    "ast_hash": "f6e001ad07c030fdbd66473bbf4d2214",
+    "mtime": 1795896168.4178517,
+    "seen": 1795987348.8905282,
+    "ast_hash": "b12c17d26c0f3a683b865950c83bdc9e",
     "semantic_hash": ""
   },
   "data/news/cyberpunk-2077.json": {
-    "mtime": 1795772227.7295074,
-    "seen": 1795772366.7310488,
-    "ast_hash": "d7c36d7ccec6fcf7fc7fd4960d4e7d83",
+    "mtime": 1795896168.4218516,
+    "seen": 1795987348.8905315,
+    "ast_hash": "0c6337e3ef73663492b153e8202598cb",
     "semantic_hash": ""
   },
   "data/news/demonologist.json": {
-    "mtime": 1795772227.7335074,
-    "seen": 1795772366.731051,
-    "ast_hash": "54ac1a97875106f6f19c7add353ce4be",
+    "mtime": 1795896168.4218516,
+    "seen": 1795987348.8905325,
+    "ast_hash": "b11a564dacf547895871b1809021f351",
     "semantic_hash": ""
   },
   "data/news/dreamlight-valley.json": {
-    "mtime": 1795772227.7335074,
-    "seen": 1795772366.7310538,
-    "ast_hash": "a099be3c6f4030fa3f5e868b59f42478",
+    "mtime": 1795896168.4218516,
+    "seen": 1795987348.8905346,
+    "ast_hash": "2c52c385a9acd79480c3ebefb64a9a4b",
     "semantic_hash": ""
   },
   "data/news/elden-ring.json": {
-    "mtime": 1795772227.7335074,
-    "seen": 1795772366.7310555,
-    "ast_hash": "26119bd5d174853a32810aa807de2e44",
+    "mtime": 1795896168.4258516,
+    "seen": 1795987348.8905356,
+    "ast_hash": "4a936f4090aa496209a4bcf407dcbe26",
     "semantic_hash": ""
   },
   "data/news/epic7.json": {
-    "mtime": 1795772227.7335074,
-    "seen": 1795772366.7310576,
-    "ast_hash": "d1dd2dcc237533aad595c3d706b4e5c4",
+    "mtime": 1795896168.4258516,
+    "seen": 1795987348.890537,
+    "ast_hash": "1fd1c189b2c2aa88a08abebb944e912c",
     "semantic_hash": ""
   },
   "data/news/expedition-33.json": {
-    "mtime": 1795772227.7335074,
-    "seen": 1795772366.7310596,
-    "ast_hash": "8dd55db63f8a1eb77fbdaa16f95a45d1",
+    "mtime": 1795896168.4258516,
+    "seen": 1795987348.890538,
+    "ast_hash": "091ddeaf92a44d83297a4ce62344db79",
     "semantic_hash": ""
   },
   "data/news/far-far-west.json": {
-    "mtime": 1795772227.7375073,
-    "seen": 1795772366.7310615,
-    "ast_hash": "4643fc0759dc9d440762bba896eda087",
+    "mtime": 1795896168.4258516,
+    "seen": 1795987348.8905392,
+    "ast_hash": "7a558cb1f95ac18c041150269ecfc93c",
     "semantic_hash": ""
   },
   "data/news/ffxiv.json": {
-    "mtime": 1795772227.7375073,
-    "seen": 1795772366.7310653,
-    "ast_hash": "c9f39219297865ac4d5e46afc1520a76",
+    "mtime": 1795896168.4298518,
+    "seen": 1795987348.8905427,
+    "ast_hash": "928c9439f6946734755760d3a440594f",
     "semantic_hash": ""
   },
   "data/news/god-of-war-ragnarok.json": {
-    "mtime": 1795772227.7375073,
-    "seen": 1795772366.7310674,
-    "ast_hash": "c3d0d85cd4a7165cae16d0fad16328bf",
+    "mtime": 1795896168.4298518,
+    "seen": 1795987348.8905447,
+    "ast_hash": "bf9dbbc4df12b2f19146215ff829ce5b",
     "semantic_hash": ""
   },
   "data/news/honkai-star-rail.json": {
-    "mtime": 1795772227.7415075,
-    "seen": 1795772366.7310688,
-    "ast_hash": "f4fc1677599587ab71558e2945debddf",
+    "mtime": 1795896168.4298518,
+    "seen": 1795987348.8905463,
+    "ast_hash": "b1660b6048cd2e1e38dd82e249c34a45",
     "semantic_hash": ""
   },
   "data/news/marvel-snap.json": {
-    "mtime": 1795772227.7415075,
-    "seen": 1795772366.7310712,
-    "ast_hash": "360190830e4c38c8079e948269f55fcd",
+    "mtime": 1795896168.4338517,
+    "seen": 1795987348.8905478,
+    "ast_hash": "81a8ed44ff32db4ae0d87840390b48e1",
     "semantic_hash": ""
   },
   "data/news/nte.json": {
-    "mtime": 1795772227.7415075,
-    "seen": 1795772366.7310731,
-    "ast_hash": "6704ce202d688cf478e9c35d728d5fc4",
+    "mtime": 1795896168.4338517,
+    "seen": 1795987348.890549,
+    "ast_hash": "68a8f24f3ed9a702edbc910acb7dc443",
     "semantic_hash": ""
   },
   "data/news/outlast-trials.json": {
-    "mtime": 1795772227.7415075,
-    "seen": 1795772366.7310748,
-    "ast_hash": "01569ed56561c01b97ad5a147a38fb7b",
+    "mtime": 1795896168.4378517,
+    "seen": 1795987348.8905504,
+    "ast_hash": "2a9ae0d6f72b8d16e21a91b497832fb4",
     "semantic_hash": ""
   },
   "data/news/phasmophobia.json": {
-    "mtime": 1795772227.7455075,
-    "seen": 1795772366.7310781,
-    "ast_hash": "dc8e6d51984f567e33e7ad6d7b0811c8",
+    "mtime": 1795896168.4378517,
+    "seen": 1795987348.8905532,
+    "ast_hash": "4b3d1a32c05414f758979f0e55f166cf",
     "semantic_hash": ""
   },
   "data/news/warframe.json": {
-    "mtime": 1795772227.7495074,
-    "seen": 1795772366.7310855,
-    "ast_hash": "6588b23e6fecee3fbd9b82e66f0b4328",
+    "mtime": 1795896168.4458518,
+    "seen": 1795987348.8905602,
+    "ast_hash": "d2f9eaa31ec790a421aafb356ee626bd",
     "semantic_hash": ""
   },
   "data/nte/teams.json": {
@@ -318,9 +318,9 @@
     "semantic_hash": ""
   },
   "data/outlast-trials/trials.json": {
-    "mtime": 1795772227.7495074,
-    "seen": 1795772366.7311122,
-    "ast_hash": "66df1f0999d60716ace69a6fe909c0b3",
+    "mtime": 1795896168.4458518,
+    "seen": 1795987348.89058,
+    "ast_hash": "786d4608fb70ac2246f16c5eba2a988b",
     "semantic_hash": ""
   },
   "data/warframe/drops.json": {
@@ -798,369 +798,369 @@
     "semantic_hash": ""
   },
   "README.md": {
-    "mtime": 1795534440.8892844,
-    "seen": 1795535804.6023636,
-    "ast_hash": "726819052eb5ace6176ccc46423c6cf0",
+    "mtime": 1795987253.8464363,
+    "seen": 1795987348.893038,
+    "ast_hash": "1e7b8f37301f46206a4ee3cb1bdbf087",
     "semantic_hash": ""
   },
   "article.html": {
-    "mtime": 1795772111.9135005,
-    "seen": 1795772174.0358589,
-    "ast_hash": "39ff6cafbb8a031158993c36432640c6",
+    "mtime": 1795987344.0704415,
+    "seen": 1795987348.8930402,
+    "ast_hash": "b3942695f48d6743568ac323b1e18418",
     "semantic_hash": ""
   },
   "games/cyberpunk-2077/builds.html": {
-    "mtime": 1795772111.9255006,
-    "seen": 1795772174.035935,
-    "ast_hash": "58c9c7e924a0865b02485a230ab5e78c",
+    "mtime": 1795987344.0824416,
+    "seen": 1795987348.893097,
+    "ast_hash": "f6052069fd1c3962f40bb0057638082f",
     "semantic_hash": ""
   },
   "games/cyberpunk-2077/index.html": {
-    "mtime": 1795772111.9255006,
-    "seen": 1795772174.0359373,
-    "ast_hash": "3182c570f816b74789689941cb9b6c51",
+    "mtime": 1795987344.0824416,
+    "seen": 1795987348.893099,
+    "ast_hash": "6d5e6cc57b51f901d96995b9506a0307",
     "semantic_hash": ""
   },
   "games/demonologist/demons.html": {
-    "mtime": 1795772111.9255006,
-    "seen": 1795772174.035939,
-    "ast_hash": "63578194a13173faf672191c81448646",
+    "mtime": 1795987344.0824416,
+    "seen": 1795987348.8931007,
+    "ast_hash": "fb94ea054937993fc3b760220ae38889",
     "semantic_hash": ""
   },
   "games/demonologist/equipment.html": {
-    "mtime": 1795772111.9255006,
-    "seen": 1795772174.035941,
-    "ast_hash": "160714842d618d444a57a77da3a8e107",
+    "mtime": 1795987344.0824416,
+    "seen": 1795987348.8931031,
+    "ast_hash": "9fc5caf56492b4c8786422940c841f76",
     "semantic_hash": ""
   },
   "games/demonologist/evidence.html": {
-    "mtime": 1795772111.9255006,
-    "seen": 1795772174.0359423,
-    "ast_hash": "c859e51186124a3d6b5d313f60af8585",
+    "mtime": 1795987344.0824416,
+    "seen": 1795987348.8931055,
+    "ast_hash": "af384de860749635455e313d2f0152cb",
     "semantic_hash": ""
   },
   "games/demonologist/index.html": {
-    "mtime": 1795772111.9255006,
-    "seen": 1795772174.035944,
-    "ast_hash": "de3de80a6022071ed7e97bc69178647d",
+    "mtime": 1795987344.0824416,
+    "seen": 1795987348.8931072,
+    "ast_hash": "361a5282b90356236a2941471dac8035",
     "semantic_hash": ""
   },
   "games/dreamlight-valley/animals.html": {
-    "mtime": 1795772111.9255006,
-    "seen": 1795772174.035946,
-    "ast_hash": "66cb33f91a4f7c47fe7c3a4d4c0a8562",
+    "mtime": 1795987344.0824416,
+    "seen": 1795987348.8931093,
+    "ast_hash": "9d3019ad389c4ddb04579fafbb209fcc",
     "semantic_hash": ""
   },
   "games/dreamlight-valley/friendship.html": {
-    "mtime": 1795772111.9255006,
-    "seen": 1795772174.0359476,
-    "ast_hash": "ca6775d640f157e20b2fde857703c5c7",
+    "mtime": 1795987344.0824416,
+    "seen": 1795987348.8931112,
+    "ast_hash": "b23603ba49972c05a609cf40dc653f8a",
     "semantic_hash": ""
   },
   "games/dreamlight-valley/index.html": {
-    "mtime": 1795772111.9255006,
-    "seen": 1795772174.035949,
-    "ast_hash": "d2d4d8c4651185eea7d234a99d07bc60",
+    "mtime": 1795987344.0824416,
+    "seen": 1795987348.8931131,
+    "ast_hash": "bb7403496c8fdf92fe001174228bb2ae",
     "semantic_hash": ""
   },
   "games/dreamlight-valley/items.html": {
-    "mtime": 1795772111.9255006,
-    "seen": 1795772174.0359504,
-    "ast_hash": "995cd54b53eef5a71e3a1d36c525b3c7",
+    "mtime": 1795987344.0824416,
+    "seen": 1795987348.8931148,
+    "ast_hash": "475a5ae4484ae391f3004e6b9303c18d",
     "semantic_hash": ""
   },
   "games/dreamlight-valley/recipes.html": {
-    "mtime": 1795772111.9255006,
-    "seen": 1795772174.0359538,
-    "ast_hash": "00407756403238dd7a71478f313b8747",
+    "mtime": 1795987344.0864415,
+    "seen": 1795987348.8931186,
+    "ast_hash": "a3d8a4fd2fe871051088baf406588c85",
     "semantic_hash": ""
   },
   "games/dreamlight-valley/star-path.html": {
-    "mtime": 1795772111.9295006,
-    "seen": 1795772174.0359557,
-    "ast_hash": "325b1244dd41ceb9132bbc4acbc69960",
+    "mtime": 1795987344.0864415,
+    "seen": 1795987348.8931208,
+    "ast_hash": "4abfc6b777878969102ad5bbff3b0a1a",
     "semantic_hash": ""
   },
   "games/elden-ring/builds.html": {
-    "mtime": 1795772111.9295006,
-    "seen": 1795772174.035957,
-    "ast_hash": "6f7e4db96edf2f8c195c1b3149cb6f08",
+    "mtime": 1795987344.0864415,
+    "seen": 1795987348.893123,
+    "ast_hash": "f593f879635699957dcfe6d33f452fcf",
     "semantic_hash": ""
   },
   "games/elden-ring/index.html": {
-    "mtime": 1795772111.9295006,
-    "seen": 1795772174.0359585,
-    "ast_hash": "d6681061452290e5c9a741852c7861c2",
+    "mtime": 1795987344.0864415,
+    "seen": 1795987348.8931246,
+    "ast_hash": "f0e3087ed36a7c50f6d8d6d4dfeeb0ae",
     "semantic_hash": ""
   },
   "games/elden-ring/missables.html": {
-    "mtime": 1795772111.9295006,
-    "seen": 1795772174.0359597,
-    "ast_hash": "2047254c1718711414804a6f05a2ec9b",
+    "mtime": 1795987344.0864415,
+    "seen": 1795987348.8931446,
+    "ast_hash": "27cebaac48e35f2e69d2b972d3422d03",
     "semantic_hash": ""
   },
   "games/epic7/index.html": {
-    "mtime": 1795772111.9295006,
-    "seen": 1795772174.0359688,
-    "ast_hash": "4e9568528c6b4083943ee75a4108cfbf",
+    "mtime": 1795987344.0864415,
+    "seen": 1795987348.8931568,
+    "ast_hash": "0528e62ec5837370f5f31ed13c9e8730",
     "semantic_hash": ""
   },
   "games/expedition-33/builds.html": {
-    "mtime": 1795772111.9295006,
-    "seen": 1795772174.0359702,
-    "ast_hash": "843145f6cf3b566dd9615c1deac65691",
+    "mtime": 1795987344.0864415,
+    "seen": 1795987348.8931587,
+    "ast_hash": "ae191861df428e1d074605016edb1003",
     "semantic_hash": ""
   },
   "games/expedition-33/index.html": {
-    "mtime": 1795772111.9295006,
-    "seen": 1795772174.035972,
-    "ast_hash": "f801d57f4d11ec6e034c7507a598a087",
+    "mtime": 1795987344.0864415,
+    "seen": 1795987348.8931613,
+    "ast_hash": "0dfca2340c8a96b42f44e5e2b20d58d6",
     "semantic_hash": ""
   },
   "games/expedition-33/missables.html": {
-    "mtime": 1795772111.9335005,
-    "seen": 1795772174.0359738,
-    "ast_hash": "cdb85601c187bb425ccd73dec1a4a676",
+    "mtime": 1795987344.0864415,
+    "seen": 1795987348.8931632,
+    "ast_hash": "5e98842d0316e43eaa3e7efe1201d8c7",
     "semantic_hash": ""
   },
   "games/far-far-west/builds.html": {
-    "mtime": 1795772111.9335005,
-    "seen": 1795772174.0359757,
-    "ast_hash": "e8b46657b75c68614b207472fd723ea6",
+    "mtime": 1795987344.0864415,
+    "seen": 1795987348.893165,
+    "ast_hash": "059be5db2abde2045fb86513622e740b",
     "semantic_hash": ""
   },
   "games/far-far-west/index.html": {
-    "mtime": 1795772111.9335005,
-    "seen": 1795772174.0359774,
-    "ast_hash": "24b4f32e2265f6d3b8538689b9776ed5",
+    "mtime": 1795987344.0864415,
+    "seen": 1795987348.893167,
+    "ast_hash": "a0bc85fb1d28233b96e2feef252684a6",
     "semantic_hash": ""
   },
   "games/far-far-west/maps.html": {
-    "mtime": 1795772111.9335005,
-    "seen": 1795772174.0359793,
-    "ast_hash": "e73b0d1078bf5423e54a020e34241866",
+    "mtime": 1795987344.0904415,
+    "seen": 1795987348.8931694,
+    "ast_hash": "5fc96fef3859389b396f1fdb3dd6c9a4",
     "semantic_hash": ""
   },
   "games/ffxiv/dailies.html": {
-    "mtime": 1795772111.9375005,
-    "seen": 1795772174.0359886,
-    "ast_hash": "a82f140c1fb756cee05ebad9fa9cc80a",
+    "mtime": 1795987344.0904415,
+    "seen": 1795987348.8931797,
+    "ast_hash": "408856b93d4442f89e0e977f51c13fec",
     "semantic_hash": ""
   },
   "games/ffxiv/index.html": {
-    "mtime": 1795772111.9375005,
-    "seen": 1795772174.0359905,
-    "ast_hash": "919560ff9685e145feb4c47530857669",
+    "mtime": 1795987344.0904415,
+    "seen": 1795987348.893182,
+    "ast_hash": "5fe523f20bbb0c772c96b7453d6b9007",
     "semantic_hash": ""
   },
   "games/ffxiv/nodes.html": {
-    "mtime": 1795772111.9375005,
-    "seen": 1795772174.0359921,
-    "ast_hash": "f3b6dd65d71f00f1343df123b8fa8daf",
+    "mtime": 1795987344.0904415,
+    "seen": 1795987348.8931842,
+    "ast_hash": "26486c392cbbcda775fb2d7128af8596",
     "semantic_hash": ""
   },
   "games/god-of-war-ragnarok/builds.html": {
-    "mtime": 1795772111.9375005,
-    "seen": 1795772174.0359936,
-    "ast_hash": "d064c477646e269a6b9e33dd393710d2",
+    "mtime": 1795987344.0904415,
+    "seen": 1795987348.8931863,
+    "ast_hash": "08f41feab0133fa4df2e683a2441350b",
     "semantic_hash": ""
   },
   "games/god-of-war-ragnarok/index.html": {
-    "mtime": 1795772111.9375005,
-    "seen": 1795772174.0359952,
-    "ast_hash": "fe0455585f5f2bd16011c9a8235d2da5",
+    "mtime": 1795987344.0904415,
+    "seen": 1795987348.893189,
+    "ast_hash": "80b8bf3638fbb76a128ad7a04d75f8d7",
     "semantic_hash": ""
   },
   "games/god-of-war-ragnarok/missables.html": {
-    "mtime": 1795772111.9375005,
-    "seen": 1795772174.0359964,
-    "ast_hash": "213bba50bd4b71560043219c4eab93ea",
+    "mtime": 1795987344.0904415,
+    "seen": 1795987348.8931906,
+    "ast_hash": "628af0466b80778776a7642ee3c77370",
     "semantic_hash": ""
   },
   "games/honkai-star-rail/builds.html": {
-    "mtime": 1795772111.9375005,
-    "seen": 1795772174.0359979,
-    "ast_hash": "3133bfc6ef1fa2510fb61f6dc6b34098",
+    "mtime": 1795987344.0904415,
+    "seen": 1795987348.8931932,
+    "ast_hash": "54a0701d0741ceb0dd74a33e2490e2f3",
     "semantic_hash": ""
   },
   "games/honkai-star-rail/dailies.html": {
-    "mtime": 1795772111.9375005,
-    "seen": 1795772174.0359993,
-    "ast_hash": "26cd9e36ab305607975117874f6217a1",
+    "mtime": 1795987344.0944414,
+    "seen": 1795987348.8931952,
+    "ast_hash": "1761f6fa81e4905cb6a9908e662e8101",
     "semantic_hash": ""
   },
   "games/honkai-star-rail/event-calendar.html": {
-    "mtime": 1795772111.9375005,
-    "seen": 1795772174.0360005,
-    "ast_hash": "0ef62732a152623869318152a9376cd6",
+    "mtime": 1795987344.0944414,
+    "seen": 1795987348.8931978,
+    "ast_hash": "fa70cadc6944bc8e23b58b04fd31be52",
     "semantic_hash": ""
   },
   "games/honkai-star-rail/index.html": {
-    "mtime": 1795772111.9375005,
-    "seen": 1795772174.0360017,
-    "ast_hash": "92b7731d56d6673a7362348b179fa3dc",
+    "mtime": 1795987344.0944414,
+    "seen": 1795987348.8932002,
+    "ast_hash": "ec0f7340007f87b02843f16a8d56fa6f",
     "semantic_hash": ""
   },
   "games/honkai-star-rail/meta-builds.html": {
-    "mtime": 1795772111.9375005,
-    "seen": 1795772174.036003,
-    "ast_hash": "4aef679139944a4cfa07b7bcedef6edc",
+    "mtime": 1795987344.0944414,
+    "seen": 1795987348.8932025,
+    "ast_hash": "a980a7984e060019324033acdd068d97",
     "semantic_hash": ""
   },
   "games/honkai-star-rail/tier-list.html": {
-    "mtime": 1795772111.9375005,
-    "seen": 1795772174.0360048,
-    "ast_hash": "b4febb33aab6e6e369e4b13272168092",
+    "mtime": 1795987344.0944414,
+    "seen": 1795987348.893205,
+    "ast_hash": "771b7d1a0fae5a1579cd4b8783a34dd2",
     "semantic_hash": ""
   },
   "games/honkai-star-rail/warp-calendar.html": {
-    "mtime": 1795772111.9415007,
-    "seen": 1795772174.0360065,
-    "ast_hash": "1419a402babdc801173e94965c5b23c1",
+    "mtime": 1795987344.0944414,
+    "seen": 1795987348.8932068,
+    "ast_hash": "4b085fbb285e61bd2b15b2ba978266af",
     "semantic_hash": ""
   },
   "games/marvel-snap/cards.html": {
-    "mtime": 1795772111.9415007,
-    "seen": 1795772174.0360076,
-    "ast_hash": "a410accdea057fafd79cb1f0e663fb05",
+    "mtime": 1795987344.0944414,
+    "seen": 1795987348.8932085,
+    "ast_hash": "beb70f7f1ea38c632800e85ffc5a68ef",
     "semantic_hash": ""
   },
   "games/marvel-snap/deck-builder.html": {
-    "mtime": 1795772111.9415007,
-    "seen": 1795772174.0360096,
-    "ast_hash": "5856d6720909a12ec6833e21b6bffe3d",
+    "mtime": 1795987344.0944414,
+    "seen": 1795987348.893211,
+    "ast_hash": "a9bf21620851f73cdbfc56952bbbc5d1",
     "semantic_hash": ""
   },
   "games/marvel-snap/decks.html": {
-    "mtime": 1795772111.9415007,
-    "seen": 1795772174.0360107,
-    "ast_hash": "48f0765f2626aafee27444a18b4aa056",
+    "mtime": 1795987344.0944414,
+    "seen": 1795987348.8932133,
+    "ast_hash": "330f67267a277fc1a20e39523e9a97c9",
     "semantic_hash": ""
   },
   "games/marvel-snap/index.html": {
-    "mtime": 1795772111.9415007,
-    "seen": 1795772174.036012,
-    "ast_hash": "1b883945758275e7f0419414b6c3b47e",
+    "mtime": 1795987344.0944414,
+    "seen": 1795987348.893216,
+    "ast_hash": "13b0df4d84feadb4df698c7ae072b1cd",
     "semantic_hash": ""
   },
   "games/nte/dailies.html": {
-    "mtime": 1795772111.9415007,
-    "seen": 1795772174.0360138,
-    "ast_hash": "f915ca367eb143af29fdeb05ec0c2d60",
+    "mtime": 1795987344.0944414,
+    "seen": 1795987348.8932183,
+    "ast_hash": "156d056e9bf1e54d79dddc49a7b5c8ab",
     "semantic_hash": ""
   },
   "games/nte/gifts.html": {
-    "mtime": 1795772111.9415007,
-    "seen": 1795772174.036015,
-    "ast_hash": "8e6afe418c2f31eba5151046ff189a63",
+    "mtime": 1795987344.0944414,
+    "seen": 1795987348.8932204,
+    "ast_hash": "b6f78affe0c2c58bb03b5c68d3cd543a",
     "semantic_hash": ""
   },
   "games/nte/index.html": {
-    "mtime": 1795772111.9415007,
-    "seen": 1795772174.0360167,
-    "ast_hash": "464f0e2b39514358ce1b5c3ba852d8f1",
+    "mtime": 1795987344.0944414,
+    "seen": 1795987348.8932228,
+    "ast_hash": "b23470e7e807b6442f96c4dc3fac65cd",
     "semantic_hash": ""
   },
   "games/nte/tier-list.html": {
-    "mtime": 1795772111.9455006,
-    "seen": 1795772174.036018,
-    "ast_hash": "6b971a720eefa013ec68fe92e7061355",
+    "mtime": 1795987344.0944414,
+    "seen": 1795987348.8932252,
+    "ast_hash": "30f22e762bd4b074358729b2ec96cde3",
     "semantic_hash": ""
   },
   "games/outlast-trials/builds.html": {
-    "mtime": 1795772111.9455006,
-    "seen": 1795772174.0360196,
-    "ast_hash": "b56196c884c31fff1cec58beba5ba26f",
+    "mtime": 1795987344.0944414,
+    "seen": 1795987348.893228,
+    "ast_hash": "e3bf8c782f9c421e066e7ec5d565932f",
     "semantic_hash": ""
   },
   "games/outlast-trials/enemies.html": {
-    "mtime": 1795772111.9455006,
-    "seen": 1795772174.0360208,
-    "ast_hash": "92f7b9c7dd8c74383fc691bff93cf856",
+    "mtime": 1795987344.0944414,
+    "seen": 1795987348.8932304,
+    "ast_hash": "b6329ee7ff9295904bfd20ccb299b5f8",
     "semantic_hash": ""
   },
   "games/outlast-trials/index.html": {
-    "mtime": 1795772111.9455006,
-    "seen": 1795772174.0360222,
-    "ast_hash": "d43063b4cee389977ea96f137515f08b",
+    "mtime": 1795987344.0984416,
+    "seen": 1795987348.893233,
+    "ast_hash": "669679221c2f570c7b5b15a8bc85c80d",
     "semantic_hash": ""
   },
   "games/outlast-trials/loadout.html": {
-    "mtime": 1795772111.9455006,
-    "seen": 1795772174.0360239,
-    "ast_hash": "1e8e902bfb402bc1aab62b4e0a21b6ac",
+    "mtime": 1795987344.0984416,
+    "seen": 1795987348.8932354,
+    "ast_hash": "c8b0fa6063f5825671cbe07ee00f37fe",
     "semantic_hash": ""
   },
   "games/outlast-trials/trials.html": {
-    "mtime": 1795772111.9455006,
-    "seen": 1795772174.0360253,
-    "ast_hash": "36150202a08e5caab317f303a49b7d26",
+    "mtime": 1795987344.0984416,
+    "seen": 1795987348.8932378,
+    "ast_hash": "16e1d9e2eb5e68d6d862154f8d4da53a",
     "semantic_hash": ""
   },
   "games/phasmophobia/cursed-possessions.html": {
-    "mtime": 1795772111.9495006,
-    "seen": 1795772174.036035,
-    "ast_hash": "64faa9f02f6ce4d6e9a1371882239bf1",
+    "mtime": 1795987344.0984416,
+    "seen": 1795987348.8932521,
+    "ast_hash": "71468ee220aa07ae32f9b9e03b6214dd",
     "semantic_hash": ""
   },
   "games/phasmophobia/equipment.html": {
-    "mtime": 1795772111.9495006,
-    "seen": 1795772174.036037,
-    "ast_hash": "37e73ef07be65c79245e5d5ea2f6d656",
+    "mtime": 1795987344.0984416,
+    "seen": 1795987348.893254,
+    "ast_hash": "dc4a9db70496fde539eb96ab55143725",
     "semantic_hash": ""
   },
   "games/phasmophobia/ghost-evidence.html": {
-    "mtime": 1795772111.9535005,
-    "seen": 1795772174.0360382,
-    "ast_hash": "7ddd9f98f0fe1e63bf2189999b364b1d",
+    "mtime": 1795987344.0984416,
+    "seen": 1795987348.8932562,
+    "ast_hash": "a6e8964fe279f40598ad06a0a23dcf15",
     "semantic_hash": ""
   },
   "games/phasmophobia/index.html": {
-    "mtime": 1795772111.9535005,
-    "seen": 1795772174.036039,
-    "ast_hash": "bf03898022d3878af813e4da57416a35",
+    "mtime": 1795987344.0984416,
+    "seen": 1795987348.893258,
+    "ast_hash": "2480193bd3258d3b9b7e4f3fccc651e8",
     "semantic_hash": ""
   },
   "games/warframe/cycles.html": {
-    "mtime": 1795772111.9655006,
-    "seen": 1795772174.0360754,
-    "ast_hash": "8eac6c708ae1674663a71b7d342b2110",
+    "mtime": 1795987344.1064415,
+    "seen": 1795987348.8933156,
+    "ast_hash": "f8f44f7a849a866ccf52b7116021243c",
     "semantic_hash": ""
   },
   "games/warframe/drops.html": {
-    "mtime": 1795772111.9655006,
-    "seen": 1795772174.0360763,
-    "ast_hash": "6ca6ff48220f5cd4b185da326904e9ce",
+    "mtime": 1795987344.1104414,
+    "seen": 1795987348.8933182,
+    "ast_hash": "6fe5ae0fa1779a63ad5ede21bb4ab51b",
     "semantic_hash": ""
   },
   "games/warframe/index.html": {
-    "mtime": 1795772111.9655006,
-    "seen": 1795772174.0360775,
-    "ast_hash": "84855a4d27672ca106011c781fedc4ef",
+    "mtime": 1795987344.1104414,
+    "seen": 1795987348.8933206,
+    "ast_hash": "c9854f90fdabb4ef2b79d6f89e497b0f",
     "semantic_hash": ""
   },
   "games/warframe/worldstate.html": {
-    "mtime": 1795772111.9695005,
-    "seen": 1795772174.036079,
-    "ast_hash": "84608ffd498c6116345dc045ed75d27f",
+    "mtime": 1795987344.1104414,
+    "seen": 1795987348.893323,
+    "ast_hash": "817a9b5a039fc5d3028f5929ba76404f",
     "semantic_hash": ""
   },
   "index.html": {
-    "mtime": 1795772111.9695005,
-    "seen": 1795772174.0360801,
-    "ast_hash": "e9017d162826d6684289449ea90581ec",
+    "mtime": 1795987344.1104414,
+    "seen": 1795987348.893325,
+    "ast_hash": "5d8979fd73cbeb0bbba0da7d3ffb5ac1",
     "semantic_hash": ""
   },
   "play/index.html": {
-    "mtime": 1795772111.9695005,
-    "seen": 1795772174.0360813,
-    "ast_hash": "8f456f7812517c664ca459d99ba357db",
+    "mtime": 1795987344.1104414,
+    "seen": 1795987348.8933275,
+    "ast_hash": "c26760f41b9bdce0f5b5aea8d0005e45",
     "semantic_hash": ""
   },
   "play/murdoku/index.html": {
-    "mtime": 1795772111.9695005,
-    "seen": 1795772174.036083,
-    "ast_hash": "3cd04802bef1d0e04c7b580d51d998d6",
+    "mtime": 1795987344.1104414,
+    "seen": 1795987348.8933291,
+    "ast_hash": "6ccdd4662db41386cab3dd8b7f539027",
     "semantic_hash": ""
   },
   "assets/img/ddv/anna.png": {
@@ -1824,15 +1824,15 @@
     "semantic_hash": ""
   },
   "data/news/ravenswatch.json": {
-    "mtime": 1795772227.7455075,
-    "seen": 1795772366.7310798,
-    "ast_hash": "b3ba124ea22949f73724349b4a4c1339",
+    "mtime": 1795896168.4418516,
+    "seen": 1795987348.8905559,
+    "ast_hash": "b4f8e5fd4e40c319edf1096fb9b1611c",
     "semantic_hash": ""
   },
   "data/news/the-other-side.json": {
-    "mtime": 1795772227.7455075,
-    "seen": 1795772366.731082,
-    "ast_hash": "af78492ab61df09beb8c8f54366ab318",
+    "mtime": 1795896168.4418516,
+    "seen": 1795987348.8905573,
+    "ast_hash": "b8d3e50bb591d35cb485edcbf3f6f7fb",
     "semantic_hash": ""
   },
   "data/ravenswatch/data.json": {
@@ -1972,63 +1972,63 @@
     "semantic_hash": ""
   },
   "games/ravenswatch/builds.html": {
-    "mtime": 1795772111.9535005,
-    "seen": 1795772174.0360422,
-    "ast_hash": "07fd664cf122b5916df2353ee05d2f40",
+    "mtime": 1795987344.1024415,
+    "seen": 1795987348.8932621,
+    "ast_hash": "eee152c54fb91734116645c5870370f2",
     "semantic_hash": ""
   },
   "games/ravenswatch/heroes.html": {
-    "mtime": 1795772111.9535005,
-    "seen": 1795772174.0360441,
-    "ast_hash": "e586666cd325e262d5d7669351aea888",
+    "mtime": 1795987344.1024415,
+    "seen": 1795987348.893264,
+    "ast_hash": "31cad8ff241e39b9c37958b3ca8680fa",
     "semantic_hash": ""
   },
   "games/ravenswatch/index.html": {
-    "mtime": 1795772111.9535005,
-    "seen": 1795772174.0360453,
-    "ast_hash": "cedd10d58b71732fdd3fbb3bfdf8b8bc",
+    "mtime": 1795987344.1024415,
+    "seen": 1795987348.8932662,
+    "ast_hash": "f9ed1a434d050d825bb568b2cacf9b2f",
     "semantic_hash": ""
   },
   "games/ravenswatch/objects.html": {
-    "mtime": 1795772111.9535005,
-    "seen": 1795772174.0360467,
-    "ast_hash": "b4a0a641faf15fa50b3d241afc0b2db8",
+    "mtime": 1795987344.1024415,
+    "seen": 1795987348.893268,
+    "ast_hash": "5186a237c693b3914825330e231e9e1f",
     "semantic_hash": ""
   },
   "games/ravenswatch/talents.html": {
-    "mtime": 1795772111.9535005,
-    "seen": 1795772174.036048,
-    "ast_hash": "0e389013216eeb2c78f3729d88dc6a01",
+    "mtime": 1795987344.1024415,
+    "seen": 1795987348.8932703,
+    "ast_hash": "fc8418effde3713491ee47f0d91000a3",
     "semantic_hash": ""
   },
   "games/the-other-side/equipment.html": {
-    "mtime": 1795772111.9575005,
-    "seen": 1795772174.0360491,
-    "ast_hash": "1847974afd09ec926115d9d7bb42fd54",
+    "mtime": 1795987344.1024415,
+    "seen": 1795987348.8932724,
+    "ast_hash": "6a2ab36f63170673f556ef95d2491e58",
     "semantic_hash": ""
   },
   "games/the-other-side/evidence.html": {
-    "mtime": 1795772111.9575005,
-    "seen": 1795772174.03605,
-    "ast_hash": "66b61450c63f57b81e27396a31900f1a",
+    "mtime": 1795987344.1024415,
+    "seen": 1795987348.8932743,
+    "ast_hash": "ef87b427eec51719329035d86918a6b9",
     "semantic_hash": ""
   },
   "games/the-other-side/ghosts.html": {
-    "mtime": 1795772111.9575005,
-    "seen": 1795772174.0360513,
-    "ast_hash": "47f5f2faec3032babc0546c70a5b915d",
+    "mtime": 1795987344.1024415,
+    "seen": 1795987348.893276,
+    "ast_hash": "21b51134a15f584ad6ebd04abd5374d7",
     "semantic_hash": ""
   },
   "games/the-other-side/index.html": {
-    "mtime": 1795772111.9575005,
-    "seen": 1795772174.0360525,
-    "ast_hash": "18b47bfac2028e3cda5012a188c5b9f0",
+    "mtime": 1795987344.1024415,
+    "seen": 1795987348.8932776,
+    "ast_hash": "72de7360390af1dca05d47b69822175c",
     "semantic_hash": ""
   },
   "profile.html": {
-    "mtime": 1795772111.9695005,
-    "seen": 1795772174.0360844,
-    "ast_hash": "17bd679c4f2c608425bb0f17966c29f1",
+    "mtime": 1795987344.1104414,
+    "seen": 1795987348.8933315,
+    "ast_hash": "d954441227e8556fde1a1e3c56094cc0",
     "semantic_hash": ""
   },
   "reset.html": {
@@ -2110,9 +2110,9 @@
     "semantic_hash": ""
   },
   "assets/js/steam-alerts.js": {
-    "mtime": 1795534440.9358025,
-    "seen": 1795535804.6017838,
-    "ast_hash": "e1eff8c7cf5b08d8b643b81249413cdb",
+    "mtime": 1795987237.03345,
+    "seen": 1795987348.8898528,
+    "ast_hash": "2e11d46ba8465408844ab3dc1dc6f8ee",
     "semantic_hash": ""
   },
   "assets/js/updates-carousel.js": {
@@ -2128,9 +2128,9 @@
     "semantic_hash": ""
   },
   "data/farever/dungeons.json": {
-    "mtime": 1795772227.7295074,
-    "seen": 1795772366.7308636,
-    "ast_hash": "5ca88d5799f275cc34f1203b3b4f246b",
+    "mtime": 1795896168.4178517,
+    "seen": 1795987348.8903887,
+    "ast_hash": "1c445f91fdcd0dfeab18e75cb6c7758c",
     "semantic_hash": ""
   },
   "data/farever/weapons.json": {
@@ -2140,51 +2140,51 @@
     "semantic_hash": ""
   },
   "data/news/farever.json": {
-    "mtime": 1795772227.7375073,
-    "seen": 1795772366.7310634,
-    "ast_hash": "751a6e5b8867c473ad2490070c6a14c2",
+    "mtime": 1795896168.4298518,
+    "seen": 1795987348.890541,
+    "ast_hash": "e255466d328686e9191a9932ab3b0b9b",
     "semantic_hash": ""
   },
   "data/news/palworld.json": {
-    "mtime": 1795772227.7415075,
-    "seen": 1795772366.7310767,
-    "ast_hash": "e316ceea33235bf4923080d2f87c4cc1",
+    "mtime": 1795896168.4378517,
+    "seen": 1795987348.8905516,
+    "ast_hash": "f71fbecc4628e6fedc5e82fb41ea9160",
     "semantic_hash": ""
   },
   "data/news/vampire-survivors.json": {
-    "mtime": 1795772227.7455075,
-    "seen": 1795772366.7310839,
-    "ast_hash": "ac13abe4c3ac6489acd06d0f8dba94b2",
+    "mtime": 1795896168.4418516,
+    "seen": 1795987348.8905587,
+    "ast_hash": "23ea396367607e54fb646c20d6874b9f",
     "semantic_hash": ""
   },
   "data/palworld/pals.json": {
-    "mtime": 1795772227.7495074,
-    "seen": 1795772366.7311141,
-    "ast_hash": "7e072eb454e501d95a9b145ca8d45659",
+    "mtime": 1795896168.4458518,
+    "seen": 1795987348.8905818,
+    "ast_hash": "9c1cf9193d33d91ce2d2d14a51f80990",
     "semantic_hash": ""
   },
   "data/palworld/passive-skills.json": {
-    "mtime": 1795772227.7495074,
-    "seen": 1795772366.7311163,
-    "ast_hash": "80a9874ac294f9ca6764856e8dc08245",
+    "mtime": 1795896168.4458518,
+    "seen": 1795987348.8905835,
+    "ast_hash": "fb2ecc88db68d67370a4f90f9ee2c6fa",
     "semantic_hash": ""
   },
   "data/steam-free-games.json": {
-    "mtime": 1795772227.7495074,
-    "seen": 1795772366.7311406,
-    "ast_hash": "da902007a274805e6c1e70591cd71d51",
+    "mtime": 1795987190.4224324,
+    "seen": 1795987348.8906038,
+    "ast_hash": "e5991564d34dd2ca8db6a615dd0e938f",
     "semantic_hash": ""
   },
   "data/vampire-survivors/achievements.json": {
-    "mtime": 1795772227.7495074,
-    "seen": 1795772366.7311635,
-    "ast_hash": "93039a0caed4879aaf9ffa43edc631b8",
+    "mtime": 1795896168.4458518,
+    "seen": 1795987348.8906221,
+    "ast_hash": "7fc0a09c265ce42b66ab9b1d60d00720",
     "semantic_hash": ""
   },
   "data/vampire-survivors/characters.json": {
-    "mtime": 1795772227.7535074,
-    "seen": 1795772366.7311683,
-    "ast_hash": "e7f1f88c36f41045021a9d3c0f0fdd63",
+    "mtime": 1795896168.4498518,
+    "seen": 1795987348.890626,
+    "ast_hash": "6eae57deffd69713eab9b15d129e45c0",
     "semantic_hash": ""
   },
   "games/farever/builds.js": {
@@ -2290,9 +2290,9 @@
     "semantic_hash": ""
   },
   "scripts/update-steam-free-games.js": {
-    "mtime": 1795534441.080843,
-    "seen": 1795535804.6023407,
-    "ast_hash": "00d9c9a3b3268a1ba0a2ff2e03045a8a",
+    "mtime": 1795987182.662432,
+    "seen": 1795987348.8928905,
+    "ast_hash": "861f761b6bb2a339723738270db69a0b",
     "semantic_hash": ""
   },
   "scripts/update-vampire-survivors.js": {
@@ -2331,81 +2331,81 @@
     "semantic_hash": ""
   },
   "games/farever/builds.html": {
-    "mtime": 1795772111.9335005,
-    "seen": 1795772174.0359814,
-    "ast_hash": "430a8dc436d599710cbcef45dafcb636",
+    "mtime": 1795987344.0904415,
+    "seen": 1795987348.8931715,
+    "ast_hash": "2a6a4e17c4072dc13f673754a27e3fba",
     "semantic_hash": ""
   },
   "games/farever/dungeons.html": {
-    "mtime": 1795772111.9335005,
-    "seen": 1795772174.0359828,
-    "ast_hash": "e448066bd63bd36405a0da97db88f060",
+    "mtime": 1795987344.0904415,
+    "seen": 1795987348.8931735,
+    "ast_hash": "4e9a397478a329cb26359303d3c9c5cb",
     "semantic_hash": ""
   },
   "games/farever/index.html": {
-    "mtime": 1795772111.9335005,
-    "seen": 1795772174.035985,
-    "ast_hash": "abb370864c21525bf81d1c6d54ee8545",
+    "mtime": 1795987344.0904415,
+    "seen": 1795987348.8931754,
+    "ast_hash": "5ef65b46f5f6a3cfd5371a58be799a8f",
     "semantic_hash": ""
   },
   "games/farever/weapons.html": {
-    "mtime": 1795772111.9375005,
-    "seen": 1795772174.035987,
-    "ast_hash": "a666ae9b6becf7d2b39cef9c7f92b640",
+    "mtime": 1795987344.0904415,
+    "seen": 1795987348.8931775,
+    "ast_hash": "7ddc20606dc6275fd2451b40b8b0c9cc",
     "semantic_hash": ""
   },
   "games/palworld/breeding.html": {
-    "mtime": 1795772111.9455006,
-    "seen": 1795772174.0360272,
-    "ast_hash": "6ab0c686f1f065c69c1bda8fbb045115",
+    "mtime": 1795987344.0984416,
+    "seen": 1795987348.8932397,
+    "ast_hash": "13f9e309a4de04c81f3050b6fb62108f",
     "semantic_hash": ""
   },
   "games/palworld/index.html": {
-    "mtime": 1795772111.9455006,
-    "seen": 1795772174.0360286,
-    "ast_hash": "a57b5cf6dc1c6c18f507c14ae9b7f03a",
+    "mtime": 1795987344.0984416,
+    "seen": 1795987348.8932421,
+    "ast_hash": "51ad6dd0b99e4be6758b301a28d72cad",
     "semantic_hash": ""
   },
   "games/palworld/pal.html": {
-    "mtime": 1795772111.9495006,
-    "seen": 1795772174.0360303,
-    "ast_hash": "97bdd590349eea0aee64f0c94a3f4b1a",
+    "mtime": 1795987344.0984416,
+    "seen": 1795987348.8932445,
+    "ast_hash": "8ba18f7f72f19dbed0d86ecb511dfea1",
     "semantic_hash": ""
   },
   "games/palworld/pals.html": {
-    "mtime": 1795772111.9495006,
-    "seen": 1795772174.0360317,
-    "ast_hash": "62225e3d777be64c6f9a68c0e414862d",
+    "mtime": 1795987344.0984416,
+    "seen": 1795987348.8932467,
+    "ast_hash": "876c3e20334b8c024fbee35eca7a030b",
     "semantic_hash": ""
   },
   "games/palworld/passives.html": {
-    "mtime": 1795772111.9495006,
-    "seen": 1795772174.0360334,
-    "ast_hash": "1914ab48f3b1b0dac635ee9b750641b0",
+    "mtime": 1795987344.0984416,
+    "seen": 1795987348.8932495,
+    "ast_hash": "a85abe5128fd9ebf09904fc537b23823",
     "semantic_hash": ""
   },
   "games/vampire-survivors/achievements.html": {
-    "mtime": 1795772111.9575005,
-    "seen": 1795772174.0360541,
-    "ast_hash": "ee812de7d6ab6b7ceef74a7d0c7e4e65",
+    "mtime": 1795987344.1024415,
+    "seen": 1795987348.89328,
+    "ast_hash": "28f225745ccdccdb4217fef50573f06e",
     "semantic_hash": ""
   },
   "games/vampire-survivors/character.html": {
-    "mtime": 1795772111.9575005,
-    "seen": 1795772174.0360572,
-    "ast_hash": "045f557ee9091349a08cd9907df9432f",
+    "mtime": 1795987344.1024415,
+    "seen": 1795987348.893285,
+    "ast_hash": "5a78e47928705684dbc4de157be07eac",
     "semantic_hash": ""
   },
   "games/vampire-survivors/characters.html": {
-    "mtime": 1795772111.9575005,
-    "seen": 1795772174.0360587,
-    "ast_hash": "58295ddbf75c42b041af7f339a489cbc",
+    "mtime": 1795987344.1024415,
+    "seen": 1795987348.8932874,
+    "ast_hash": "27515b3e695700378e9a0d33554af67a",
     "semantic_hash": ""
   },
   "games/vampire-survivors/index.html": {
-    "mtime": 1795772111.9615006,
-    "seen": 1795772174.0360622,
-    "ast_hash": "12b0a77880f9d2c3cc54b7848ecb4d7a",
+    "mtime": 1795987344.1064415,
+    "seen": 1795987348.893294,
+    "ast_hash": "6b31e433fd90e5254983dbd20223d4d0",
     "semantic_hash": ""
   },
   "assets/img/farever/weapons/axe.png": {
@@ -2577,27 +2577,27 @@
     "semantic_hash": ""
   },
   "data/vampire-survivors/arcanas.json": {
-    "mtime": 1795772227.7495074,
-    "seen": 1795772366.731166,
-    "ast_hash": "38ce94493af04bf1818e5e75c20b63bc",
+    "mtime": 1795896168.4458518,
+    "seen": 1795987348.890624,
+    "ast_hash": "ce168bddb1aa22002f26a38900819be5",
     "semantic_hash": ""
   },
   "data/vampire-survivors/enemies.json": {
-    "mtime": 1795772227.7575073,
-    "seen": 1795772366.73117,
-    "ast_hash": "1ea476b21b294d73f8cda11f9e2372d5",
+    "mtime": 1795896168.4498518,
+    "seen": 1795987348.8906276,
+    "ast_hash": "cb48101206ba4fbf57a89a9ec4746a9d",
     "semantic_hash": ""
   },
   "data/vampire-survivors/passives.json": {
-    "mtime": 1795772227.7575073,
-    "seen": 1795772366.7311718,
-    "ast_hash": "b3bfdb1f51623d8336bb2dc9fd35d5fc",
+    "mtime": 1795896168.4538517,
+    "seen": 1795987348.8906293,
+    "ast_hash": "96ced76f986ea09af3274bac50b25037",
     "semantic_hash": ""
   },
   "data/vampire-survivors/weapons.json": {
-    "mtime": 1795772227.7615075,
-    "seen": 1795772366.7311783,
-    "ast_hash": "8d9a491381504b10528d2185eb43dce0",
+    "mtime": 1795896168.4538517,
+    "seen": 1795987348.8906345,
+    "ast_hash": "46a57b6bdccdce29a88d31d0665d2654",
     "semantic_hash": ""
   },
   "games/vampire-survivors/arcana.js": {
@@ -2637,39 +2637,39 @@
     "semantic_hash": ""
   },
   "games/vampire-survivors/arcana.html": {
-    "mtime": 1795772111.9575005,
-    "seen": 1795772174.0360558,
-    "ast_hash": "364bbdb01b4a18c1e99e9968bbc87e54",
+    "mtime": 1795987344.1024415,
+    "seen": 1795987348.8932827,
+    "ast_hash": "d68040c6aafcc240cba6de0a586c93e1",
     "semantic_hash": ""
   },
   "games/vampire-survivors/enemies.html": {
-    "mtime": 1795772111.9615006,
-    "seen": 1795772174.03606,
-    "ast_hash": "566e1c35c519e94a46e05b7b7b1c1d7b",
+    "mtime": 1795987344.1064415,
+    "seen": 1795987348.8932889,
+    "ast_hash": "5f339fa3f076cfbba4a16be65d668232",
     "semantic_hash": ""
   },
   "games/vampire-survivors/enemy.html": {
-    "mtime": 1795772111.9615006,
-    "seen": 1795772174.0360613,
-    "ast_hash": "336367319f9d75f02dd7cc3a2c463dbc",
+    "mtime": 1795987344.1064415,
+    "seen": 1795987348.8932915,
+    "ast_hash": "99ef16c4a1dc427cf3843457cf216408",
     "semantic_hash": ""
   },
   "games/vampire-survivors/passive.html": {
-    "mtime": 1795772111.9615006,
-    "seen": 1795772174.0360634,
-    "ast_hash": "07a287d73b50c858dbdf4ead05ded329",
+    "mtime": 1795987344.1064415,
+    "seen": 1795987348.8932962,
+    "ast_hash": "977dcfc42e427a021cc60727f39cef0b",
     "semantic_hash": ""
   },
   "games/vampire-survivors/weapon.html": {
-    "mtime": 1795772111.9655006,
-    "seen": 1795772174.0360699,
-    "ast_hash": "c08316b5ff6b9e3a7eaf9adfb7d4253f",
+    "mtime": 1795987344.1064415,
+    "seen": 1795987348.8933074,
+    "ast_hash": "9452108666ef1abe148663de9c6d22d7",
     "semantic_hash": ""
   },
   "games/vampire-survivors/weapons.html": {
-    "mtime": 1795772111.9655006,
-    "seen": 1795772174.0360715,
-    "ast_hash": "bd927696e8e69567b6b55186f69cfb3f",
+    "mtime": 1795987344.1064415,
+    "seen": 1795987348.8933096,
+    "ast_hash": "3ab77bfc1199a3b8e7bc39ee8be26a46",
     "semantic_hash": ""
   },
   "assets/img/updates/vs-enemies-database.jpg": {
@@ -2733,27 +2733,27 @@
     "semantic_hash": ""
   },
   "games/epic7/artifact.html": {
-    "mtime": 1795772111.9295006,
-    "seen": 1795772174.0359619,
-    "ast_hash": "f6ca54d9afe499fb42b053cf64db948b",
+    "mtime": 1795987344.0864415,
+    "seen": 1795987348.8931487,
+    "ast_hash": "423197da63aabaaf90d0598b548c80f8",
     "semantic_hash": ""
   },
   "games/epic7/artifacts.html": {
-    "mtime": 1795772111.9295006,
-    "seen": 1795772174.0359635,
-    "ast_hash": "ceaef412fa0ea8030ea65a9a6f8e94fc",
+    "mtime": 1795987344.0864415,
+    "seen": 1795987348.8931513,
+    "ast_hash": "1541fce894524fa96081246a53f0cb5e",
     "semantic_hash": ""
   },
   "games/epic7/hero.html": {
-    "mtime": 1795772111.9295006,
-    "seen": 1795772174.0359657,
-    "ast_hash": "627a40ff0f2523c3e2bf090274f625b5",
+    "mtime": 1795987344.0864415,
+    "seen": 1795987348.893153,
+    "ast_hash": "b8e4f6086ce6325a2f98f1e4cb8f1c10",
     "semantic_hash": ""
   },
   "games/epic7/heroes.html": {
-    "mtime": 1795772111.9295006,
-    "seen": 1795772174.0359676,
-    "ast_hash": "89a6cf58f27a25926b5b62bae8b74e57",
+    "mtime": 1795987344.0864415,
+    "seen": 1795987348.8931549,
+    "ast_hash": "c9383f0faf1acc9c4f383e17d8ba1daa",
     "semantic_hash": ""
   },
   "assets/img/updates/epic7-heroes-artifacts.jpg": {
@@ -2787,15 +2787,15 @@
     "semantic_hash": ""
   },
   "data/aniimo/creatures.json": {
-    "mtime": 1795772227.7175074,
-    "seen": 1795772366.7301052,
-    "ast_hash": "c0d903866d4cdb4e29086a4a48604cd0",
+    "mtime": 1795896168.4151616,
+    "seen": 1795987348.8899329,
+    "ast_hash": "64ea383fd668b8e78dd9f59bafe6b453",
     "semantic_hash": ""
   },
   "data/aniimo/homeland.json": {
-    "mtime": 1795772227.7215073,
-    "seen": 1795772366.7301304,
-    "ast_hash": "0669a0c17780ecf32a1dba5f5e29d075",
+    "mtime": 1795896168.4178517,
+    "seen": 1795987348.8899522,
+    "ast_hash": "e63c5b3f1f3bf4039157fba4187f9b42",
     "semantic_hash": ""
   },
   "data/aniimo/map.json": {
@@ -2805,15 +2805,15 @@
     "semantic_hash": ""
   },
   "data/aniimo/regions.json": {
-    "mtime": 1795896021.3618429,
-    "seen": 1795896153.39229,
-    "ast_hash": "ac185a8688499acea0f022d996afd379",
+    "mtime": 1795896168.4178517,
+    "seen": 1795987348.8899732,
+    "ast_hash": "817a67f5ddd253adfec8ebbecf81a01d",
     "semantic_hash": ""
   },
   "data/codes/aniimo.json": {
-    "mtime": 1795742591.456907,
-    "seen": 1795743506.0426056,
-    "ast_hash": "76a8da68fd487ed3bedb21015b4586f6",
+    "mtime": 1795896168.4178517,
+    "seen": 1795987348.8900092,
+    "ast_hash": "53abac0b6353cbf7b344f782fd7bc357",
     "semantic_hash": ""
   },
   "data/dreamlight-valley/presets.json": {
@@ -2823,27 +2823,27 @@
     "semantic_hash": ""
   },
   "data/news/aniimo.json": {
-    "mtime": 1795772227.7295074,
-    "seen": 1795772366.7310464,
-    "ast_hash": "fb2eb9732587937d6f3e91b93342c59d",
+    "mtime": 1795896168.4218516,
+    "seen": 1795987348.8905303,
+    "ast_hash": "7bf32c0a654a0949fe02b37cb04642fa",
     "semantic_hash": ""
   },
   "data/vampire-survivors/pickups.json": {
-    "mtime": 1795772227.7575073,
-    "seen": 1795772366.7311745,
-    "ast_hash": "1a651c94022f3b11a67c18ff198068a0",
+    "mtime": 1795896168.4538517,
+    "seen": 1795987348.8906312,
+    "ast_hash": "98866dbba8639e17c7b4c7802628736f",
     "semantic_hash": ""
   },
   "data/vampire-survivors/stages.json": {
-    "mtime": 1795772227.7575073,
-    "seen": 1795772366.7311764,
-    "ast_hash": "a68f2b6ce4e9e4ee32769da70e8a6dc9",
+    "mtime": 1795896168.4538517,
+    "seen": 1795987348.8906326,
+    "ast_hash": "f5764ec333c2977d8d1c37e5f04e03e4",
     "semantic_hash": ""
   },
   "data/warframe/items.json": {
-    "mtime": 1795772227.7655075,
-    "seen": 1795772366.7312021,
-    "ast_hash": "acc79147bd030ff47144146b1bc91558",
+    "mtime": 1795896168.4618516,
+    "seen": 1795987348.8906534,
+    "ast_hash": "248e2af55bbba5e0bb0e42e69714eaf1",
     "semantic_hash": ""
   },
   "games/aniimo/aniimo.js": {
@@ -2961,93 +2961,93 @@
     "semantic_hash": ""
   },
   "games/aniimo/aniimo.html": {
-    "mtime": 1795772111.9215004,
-    "seen": 1795772174.035911,
-    "ast_hash": "ca61cc16c9c78f5eabd2cb47b0baa0d6",
+    "mtime": 1795987344.0784416,
+    "seen": 1795987348.8930733,
+    "ast_hash": "059c856855eb8da0595689358e6e7296",
     "semantic_hash": ""
   },
   "games/aniimo/aniimos.html": {
-    "mtime": 1795772111.9215004,
-    "seen": 1795772174.0359137,
-    "ast_hash": "b6d72ee0d6c46db249bdaa950121e103",
+    "mtime": 1795987344.0784416,
+    "seen": 1795987348.893076,
+    "ast_hash": "83c8195b1a005d3752eed4a374dbf92e",
     "semantic_hash": ""
   },
   "games/aniimo/builds.html": {
-    "mtime": 1795772111.9215004,
-    "seen": 1795772174.0359163,
-    "ast_hash": "f0c219b4d7d73932659e0322e238e370",
+    "mtime": 1795987344.0784416,
+    "seen": 1795987348.8930793,
+    "ast_hash": "24f1f6197836cfed1bf413e69f5553d2",
     "semantic_hash": ""
   },
   "games/aniimo/codes.html": {
-    "mtime": 1795772111.9215004,
-    "seen": 1795772174.0359192,
-    "ast_hash": "07260b4ad88deae071cd05b2248888df",
+    "mtime": 1795987344.0824416,
+    "seen": 1795987348.8930824,
+    "ast_hash": "ed7be0d3306ea408d63f5756aae41f94",
     "semantic_hash": ""
   },
   "games/aniimo/homeland.html": {
-    "mtime": 1795772111.9215004,
-    "seen": 1795772174.0359244,
-    "ast_hash": "459dd9d643ad000edaf0bc5a5e13418c",
+    "mtime": 1795987344.0824416,
+    "seen": 1795987348.8930867,
+    "ast_hash": "15243abb056380aa1e8dd31014e74076",
     "semantic_hash": ""
   },
   "games/aniimo/index.html": {
-    "mtime": 1795772111.9255006,
-    "seen": 1795772174.035926,
-    "ast_hash": "8a4255cd17a736f238b98c32e4ae4092",
+    "mtime": 1795987344.0824416,
+    "seen": 1795987348.893089,
+    "ast_hash": "2389c7105ae16b5cd5516d716fdec890",
     "semantic_hash": ""
   },
   "games/aniimo/map.html": {
-    "mtime": 1795896127.5298493,
-    "seen": 1795896153.3968122,
-    "ast_hash": "d725f7cb46225d2c4c88b77f66cc8f4e",
+    "mtime": 1795987344.0824416,
+    "seen": 1795987348.893091,
+    "ast_hash": "769701ef7542885a7c478f61b2a476e1",
     "semantic_hash": ""
   },
   "games/dreamlight-valley/presets.html": {
-    "mtime": 1795772111.9255006,
-    "seen": 1795772174.0359523,
-    "ast_hash": "b19832387ceccde57da311d99a6906aa",
+    "mtime": 1795987344.0864415,
+    "seen": 1795987348.8931167,
+    "ast_hash": "83f1b968e9a243254eeacc8da97210a8",
     "semantic_hash": ""
   },
   "games/ravenswatch/build-route.html": {
-    "mtime": 1795772111.9535005,
-    "seen": 1795772174.0360408,
-    "ast_hash": "1210c92ac721e7a5dcffb9d56121e2c4",
+    "mtime": 1795987344.0984416,
+    "seen": 1795987348.8932598,
+    "ast_hash": "e7f3d10a3ad497a2e911086fc77e39c0",
     "semantic_hash": ""
   },
   "games/vampire-survivors/pickup.html": {
-    "mtime": 1795772111.9615006,
-    "seen": 1795772174.036065,
-    "ast_hash": "e323c513e2ad135436996cc5e0cb63ef",
+    "mtime": 1795987344.1064415,
+    "seen": 1795987348.8932984,
+    "ast_hash": "5091a4dd6e1578cb1cc543277281741e",
     "semantic_hash": ""
   },
   "games/vampire-survivors/pickups.html": {
-    "mtime": 1795772111.9615006,
-    "seen": 1795772174.0360663,
-    "ast_hash": "dbfa04b192a01eb0c47bfb2901f2f9c1",
+    "mtime": 1795987344.1064415,
+    "seen": 1795987348.8933003,
+    "ast_hash": "bf465ddfae8852cecb71e804a6a2a1d1",
     "semantic_hash": ""
   },
   "games/vampire-survivors/stage.html": {
-    "mtime": 1795772111.9615006,
-    "seen": 1795772174.0360672,
-    "ast_hash": "939a768845ab04b33c7ae53125fd7638",
+    "mtime": 1795987344.1064415,
+    "seen": 1795987348.8933027,
+    "ast_hash": "0d8a81a75fdbb2a6ff55e9fec7ae7194",
     "semantic_hash": ""
   },
   "games/vampire-survivors/stages.html": {
-    "mtime": 1795772111.9655006,
-    "seen": 1795772174.036069,
-    "ast_hash": "86d303c6b6167a979de149aeca9dd80c",
+    "mtime": 1795987344.1064415,
+    "seen": 1795987348.893305,
+    "ast_hash": "b785a8a336372967aab0581630922e12",
     "semantic_hash": ""
   },
   "games/warframe/builder.html": {
-    "mtime": 1795772111.9655006,
-    "seen": 1795772174.036073,
-    "ast_hash": "5e844188324c3afea6d5a5a696048489",
+    "mtime": 1795987344.1064415,
+    "seen": 1795987348.893312,
+    "ast_hash": "991bb52d28f9e6d8bb44c95983ef6a3b",
     "semantic_hash": ""
   },
   "games/warframe/builds.html": {
-    "mtime": 1795772111.9655006,
-    "seen": 1795772174.0360742,
-    "ast_hash": "06cd4a1c340991c19d2f1379166ea82d",
+    "mtime": 1795987344.1064415,
+    "seen": 1795987348.893314,
+    "ast_hash": "45832a0bb6c260d74a75437f5aaa3b5e",
     "semantic_hash": ""
   },
   "assets/img/games/aniimo-header.jpg": {
@@ -3201,9 +3201,9 @@
     "semantic_hash": ""
   },
   "games/aniimo/tier-list.html": {
-    "mtime": 1795772111.9255006,
-    "seen": 1795772174.0359328,
-    "ast_hash": "840b36613db2914a8cb54b4a49c73beb",
+    "mtime": 1795987344.0824416,
+    "seen": 1795987348.893095,
+    "ast_hash": "3c71068213353d45f2d2a1943c89e91d",
     "semantic_hash": ""
   },
   "games/aniimo/regions.js": {
@@ -3213,9 +3213,9 @@
     "semantic_hash": ""
   },
   "games/aniimo/regions.html": {
-    "mtime": 1795896127.5298493,
-    "seen": 1795896153.3968146,
-    "ast_hash": "3300e2fef3a6ec60b5b5413e8c93cc33",
+    "mtime": 1795987344.0824416,
+    "seen": 1795987348.8930929,
+    "ast_hash": "38a95b32ae2b13b537f26cef66c8dd8a",
     "semantic_hash": ""
   },
   "data/aniimo/elements.json": {
@@ -3231,9 +3231,9 @@
     "semantic_hash": ""
   },
   "games/aniimo/elements.html": {
-    "mtime": 1795772111.9215004,
-    "seen": 1795772174.0359223,
-    "ast_hash": "fa7345cd7dd2e7181baee5b3bd37ccb2",
+    "mtime": 1795987344.0824416,
+    "seen": 1795987348.8930848,
+    "ast_hash": "f61e4da0af0341ae41ed74428404a46e",
     "semantic_hash": ""
   },
   "scripts/update-aniimo-map.js": {
