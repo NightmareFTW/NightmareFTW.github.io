@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T18:12:40.387Z",
+  "updated": "2026-12-04T00:28:17.616Z",
   "source": "https://outlast.fandom.com",
   "fex": "https://outlast.fex.dev/maps",
   "generalTips": [
@@ -967,6 +967,13 @@
             "Wait for the Shuttle",
             "Exit the Trial"
           ],
+          "prime": "60px|link=Liliya Bogomolova",
+          "tips": []
+        },
+        {
+          "name": "Escape the Beloved",
+          "goal": "Escape the Beloved is the third MK-Challenge that takes place at the Resort in The Outlast Trials.",
+          "objectives": [],
           "prime": "60px|link=Liliya Bogomolova",
           "tips": []
         }
