@@ -1,10 +1,17 @@
 {
   "game": "epic7",
-  "updated": "2026-12-05T12:10:24.293Z",
+  "updated": "2026-12-05T18:08:46.410Z",
   "source": "https://ucngame.com/codes/epic-seven-codes/",
   "redeem": "https://epic7.onstove.com/en/coupon",
   "note": "Redeem on the official Stove coupon page (button below). Epic Seven codes expire fast — newest at the top; some may already be gone.",
   "codes": [
+    {
+      "code": "E7_12PSYKE10",
+      "reward": "Coupon rewards (event / livestream)",
+      "added": "",
+      "expires": null,
+      "expired": false
+    },
     {
       "code": "A7K2M9X4",
       "reward": "Coupon rewards (event / livestream)",
@@ -203,13 +210,6 @@
     },
     {
       "code": "ROAD_2E7WC",
-      "reward": "Coupon rewards (event / livestream)",
-      "added": "",
-      "expires": null,
-      "expired": false
-    },
-    {
-      "code": "3SEMI_FINAL0",
       "reward": "Coupon rewards (event / livestream)",
       "added": "",
       "expires": null,
