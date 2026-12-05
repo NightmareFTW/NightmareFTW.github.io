@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T05:27:10.174Z",
+  "updated": "2026-12-05T05:26:04.975Z",
   "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3806795108",
   "title": "RV / Homeland Guide",
   "description": "A simplified guide to progressing through the RV / Homeland portion of Aniimo",
@@ -1338,6 +1338,20 @@
             {
               "kind": "text",
               "text": "RV21: 9 Orange Flower Trees + 11 Quick Coconut Trees. Sell Pearl Face Cream, Coconut Oil, and Dye. When your Mills stall, consider temporarily crafting Bright Silver Powder."
+            }
+          ]
+        },
+        {
+          "heading": "Pumpkin God's Thank-You Gift",
+          "images": [],
+          "items": [
+            {
+              "kind": "text",
+              "text": "You'll need to complete a short questline where you talk to various people to reveal the obvious secret behind our \"Aeon\"."
+            },
+            {
+              "kind": "text",
+              "text": "Once that's done, you qualify for gifts once a day. Talk to one of the small pumpkins opposite our resident harvest deity on the platform in your RV park get some items, as well as a buff that activates once you get back to your Homeland. It doubles the efficiency of some building or other. Be sure to grab your gift daily, sometimes he gives you a large quantity of WJBs; useful if you haven't lucked into all of your mutants yet."
             }
           ]
         }
@@ -3082,27 +3096,37 @@
             },
             {
               "kind": "text",
-              "text": "Unfortunately, this is where byproduct processing stops being simple. Until this point, we could set it up so that all byproducts would be handled automatically without player intervention. With our last upgrade to trees, however, trees now produce so many wooden blocks that not even a Traited tier-4 Artisan that never got distracted would be able to keep up with it, not that any exist..."
+              "text": "Unfortunately, this is where byproduct processing stops being simple. Until this point, we could set it up so that all byproducts would be handled automatically without player intervention. Starting at RV18, trees now produce so many wooden blocks that not even a Traited tier-4 Artisan that never got distracted would be able to keep up with it."
             },
             {
               "kind": "text",
-              "text": "Luckily, a Traited Flamerion can keep up with Mineral Sand, but for Wood Blocks we're going to need to get creative."
+              "text": "For a couple more RV levels, a Traited Flamerion can keep up with Mineral Sand, but for Wood Blocks we're going to need to get creative."
+            },
+            {
+              "kind": "numbered",
+              "num": "1",
+              "text": "Set two Woodworking Benches to Common Mode, working on Wood Blocks to Rough Lumber.",
+              "sub": []
+            },
+            {
+              "kind": "numbered",
+              "num": "2",
+              "text": "Set one Woodworking Bench to E-mode, working on Rough Lumber to Standard Planks.",
+              "sub": []
+            },
+            {
+              "kind": "numbered",
+              "num": "3",
+              "text": "Set one Woodworking Bench to E-mode, working on Standard Planks to Laminated Beams.",
+              "sub": []
             },
             {
               "kind": "text",
-              "text": "At the start of every morning, I recommend you switch modes to whichever you weren't on before."
+              "text": "Once a day, swing by and change your last Woodworking bench to whichever of the final two recipes it WASN'T working on before."
             },
             {
               "kind": "text",
-              "text": "Mode 1: 2 Common-mode table processing Wood Blocks into Rough Lumber. 1 E-mode table processing Wood Blocks into Rough Lumber. 1 E-mode table processing Rough Lumber into Standard Planks."
-            },
-            {
-              "kind": "text",
-              "text": "Mode 2: The same method you've been using until this point: one table for each type. One Common-mode table processing Wood blocks into Rough Lumber. One table, now in Common-mode, processing Rough Lumber into Standard Planks. The last tables, on 120% E-mode, produce Laminated Beams and Densified Timber Component."
-            },
-            {
-              "kind": "text",
-              "text": "I've run the math, and a single Eklue - supposedly - just barely keeps up with production if you switch at the same time every day. In practice, I've found it doesn't work out that way, and I need a second Eklue to process byproducts fast enough."
+              "text": "Starting at RV21, you'll need to set up the same system for your Charcoal Kilns."
             }
           ]
         }
