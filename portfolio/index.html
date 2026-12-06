@@ -10,379 +10,340 @@
   <meta property="og:title" content="Diogo Borges — Portfolio">
   <meta property="og:description" content="Web products, desktop apps and automation that bring scattered information into one place.">
   <meta property="og:url" content="https://nightmareftw.github.io/portfolio/">
-  <meta name="theme-color" content="#f3eee4">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2315130f'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='20' text-anchor='middle' fill='%23f3eee4'%3Ed%3C/text%3E%3C/svg%3E">
+  <meta name="theme-color" content="#0a0a0a">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%235f0d1c'/%3E%3Ctext x='16' y='24' font-family='Arial Black,Arial,sans-serif' font-weight='900' font-size='20' text-anchor='middle' fill='%23f0ebe4'%3ED%3C/text%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..500&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
   <style>
-    :root {
-      --paper: #f3eee4;
-      --paper-2: #ebe4d6;
-      --ink: #15130f;
-      --ink-2: #4a463d;
-      --ink-3: #8a8474;
-      --rule: #d6cdb9;
-      --accent: #d9482b;
-      --serif: "Fraunces", Georgia, "Times New Roman", serif;
-      --sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
-      --mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
-      --wrap: 1180px;
-    }
+    :root { --ink:#0a0a0a; --bone:#f0ebe4; --bord:#5f0d1c; --bord-deep:#48091a; --rose:#d96a7c; --muted:#cfc7bd; }
     * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body {
-      margin: 0; background: var(--paper); color: var(--ink);
-      font: 400 17px/1.6 var(--sans); -webkit-font-smoothing: antialiased;
-    }
-    ::selection { background: var(--accent); color: var(--paper); }
+    html { scroll-behavior: smooth; scroll-padding-top: 66px; }
+    body { margin: 0; background: var(--ink); color: var(--bone); font: 400 16px/1.55 Inter, system-ui, -apple-system, "Segoe UI", sans-serif; -webkit-font-smoothing: antialiased; }
     a { color: inherit; }
     img { display: block; max-width: 100%; }
-    .wrap { max-width: var(--wrap); margin: 0 auto; padding: 0 32px; }
+    ::selection { background: var(--rose); color: var(--ink); }
+    :focus-visible { outline: 3px solid var(--rose); outline-offset: 3px; }
 
     /* language switch: elements carry data-l="en|pt" */
     html[lang="en"] [data-l="pt"], html[lang="pt"] [data-l="en"] { display: none !important; }
 
     /* top bar */
-    .bar { position: sticky; top: 0; z-index: 10; background: color-mix(in srgb, var(--paper) 88%, transparent); backdrop-filter: blur(10px); border-bottom: 1px solid var(--rule); }
-    .bar .wrap { display: flex; align-items: center; justify-content: space-between; height: 58px; }
-    .bar nav { display: flex; gap: 28px; font: 500 12px/1 var(--mono); letter-spacing: .08em; text-transform: uppercase; }
-    .bar nav a { text-decoration: none; color: var(--ink-2); }
-    .bar nav a:hover { color: var(--accent); }
-    .mark { font: 600 20px/1 var(--serif); text-decoration: none; letter-spacing: -.01em; }
-    .mark i { color: var(--accent); font-style: normal; }
-    .lang { display: inline-flex; border: 1px solid var(--ink); border-radius: 99px; overflow: hidden; font: 500 11px/1 var(--mono); }
-    .lang button { all: unset; cursor: pointer; padding: 7px 11px; letter-spacing: .08em; }
-    .lang button[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
-    .lang button:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+    .top { position: sticky; top: 0; z-index: 10; display: flex; justify-content: space-between; align-items: center; padding: 0 40px; height: 62px; background: var(--bone); color: var(--ink); border-bottom: 4px solid var(--ink); }
+    .top b { font: 800 26px "Barlow Condensed"; letter-spacing: .02em; text-transform: uppercase; text-decoration: none; }
+    .top nav { display: flex; gap: 30px; font: 600 12px "IBM Plex Mono"; letter-spacing: .1em; text-transform: uppercase; }
+    .top nav a { text-decoration: none; }
+    .top nav a:hover { color: var(--bord); }
+    .lang { display: flex; border: 2px solid var(--ink); font: 600 12px "IBM Plex Mono"; }
+    .lang button { all: unset; cursor: pointer; padding: 6px 12px; }
+    .lang button[aria-pressed="true"] { background: var(--ink); color: var(--bone); }
+    .lang button:focus-visible { outline: 3px solid var(--bord); outline-offset: 2px; }
 
-    /* hero */
-    .hero { padding: clamp(72px, 12vw, 150px) 0 clamp(56px, 8vw, 100px); }
-    .eyebrow { font: 500 12px/1 var(--mono); letter-spacing: .14em; text-transform: uppercase; color: var(--ink-3); display: flex; gap: 14px; align-items: center; }
-    .eyebrow::before { content: ""; width: 38px; height: 1px; background: var(--ink-3); }
-    h1 { font: 300 clamp(58px, 11.5vw, 168px)/.92 var(--serif); letter-spacing: -.035em; margin: 26px 0 0; font-variation-settings: "opsz" 144; }
-    h1 em { font-style: italic; font-weight: 300; color: var(--accent); }
-    .lede { max-width: 640px; margin: 38px 0 0; font: 400 clamp(19px, 2.2vw, 24px)/1.5 var(--serif); color: var(--ink-2); }
-    .hero .links { margin-top: 38px; display: flex; flex-wrap: wrap; gap: 12px; }
-    .pill { display: inline-flex; align-items: center; gap: 8px; padding: 11px 18px; border-radius: 99px; border: 1px solid var(--ink); text-decoration: none; font: 500 13px/1 var(--sans); transition: .2s; }
-    .pill:hover { background: var(--ink); color: var(--paper); }
-    .pill.solid { background: var(--ink); color: var(--paper); }
-    .pill.solid:hover { background: var(--accent); border-color: var(--accent); }
+    /* intro */
+    .intro { padding: 64px 40px 48px; display: grid; grid-template-columns: 1.6fr 1fr; gap: 40px; align-items: end; border-bottom: 4px solid var(--bone); }
+    .intro h1 { font: 800 clamp(60px, 8.4vw, 128px)/.86 "Barlow Condensed"; margin: 0; text-transform: uppercase; }
+    .intro h1 em { font-style: normal; color: var(--rose); }
+    .intro p { margin: 0 0 18px; font-size: 19px; color: var(--muted); }
+    .btns { display: flex; gap: 12px; flex-wrap: wrap; }
+    .btn { display: inline-block; padding: 12px 20px; font: 700 12px Inter; letter-spacing: .1em; text-transform: uppercase; text-decoration: none; border: 2px solid var(--bone); transition: .15s; }
+    .btn.s { background: var(--bone); color: var(--ink); }
+    .btn:hover { background: var(--rose); border-color: var(--rose); color: var(--ink); }
 
-    /* sections */
-    section { padding: clamp(56px, 8vw, 104px) 0; border-top: 1px solid var(--rule); }
-    .head { display: grid; grid-template-columns: 220px 1fr; gap: 32px; margin-bottom: clamp(36px, 5vw, 64px); }
-    .head h2 { margin: 0; font: 500 12px/1.4 var(--mono); letter-spacing: .14em; text-transform: uppercase; color: var(--ink-3); padding-top: 10px; }
-    .head p { margin: 0; font: 300 clamp(26px, 3.4vw, 42px)/1.2 var(--serif); letter-spacing: -.015em; max-width: 780px; }
+    .lab { display: flex; justify-content: space-between; padding: 16px 40px; background: #120608; border-bottom: 4px solid var(--bone); font: 600 12px "IBM Plex Mono"; letter-spacing: .14em; text-transform: uppercase; color: var(--rose); }
 
-    /* work */
-    .work { display: grid; gap: clamp(64px, 9vw, 120px); }
-    .piece { display: grid; grid-template-columns: 220px 1fr; gap: 32px; align-items: start; }
-    .piece .num { font: 300 64px/1 var(--serif); color: var(--accent); letter-spacing: -.04em; }
-    .piece .num small { display: block; margin-top: 14px; font: 500 11px/1.4 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--ink-3); }
-    .piece h3 { margin: 0; font: 400 clamp(34px, 4.6vw, 58px)/1.02 var(--serif); letter-spacing: -.025em; }
-    .piece .tag { margin: 12px 0 0; font: italic 300 22px/1.3 var(--serif); color: var(--ink-2); }
-    .piece .desc { margin: 22px 0 0; max-width: 640px; color: var(--ink-2); }
-    .chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 22px 0 0; padding: 0; list-style: none; }
-    .chips li { font: 500 11px/1 var(--mono); letter-spacing: .04em; padding: 7px 10px; border: 1px solid var(--rule); border-radius: 4px; color: var(--ink-2); background: var(--paper-2); }
-    .actions { display: flex; gap: 22px; margin-top: 24px; font: 500 13px/1 var(--sans); }
-    .actions a { text-decoration: none; border-bottom: 1px solid var(--ink); padding-bottom: 4px; transition: .2s; }
-    .actions a:hover { color: var(--accent); border-color: var(--accent); }
-    .shot { margin: 34px 0 0; border: 1px solid var(--ink); border-radius: 6px; overflow: hidden; background: var(--paper-2); box-shadow: 10px 10px 0 var(--paper-2), 10px 10px 0 1px var(--rule); }
-    .shot img { width: 100%; height: auto; }
-    .shot.bar-top::before { content: ""; display: block; height: 28px; border-bottom: 1px solid var(--rule);
-      background:
-        radial-gradient(circle at 16px 50%, #c9bfa8 4.5px, transparent 5px),
-        radial-gradient(circle at 34px 50%, #c9bfa8 4.5px, transparent 5px),
-        radial-gradient(circle at 52px 50%, #c9bfa8 4.5px, transparent 5px),
-        var(--paper-2); }
-
-    /* pipeline diagram (Knowledge Nexus) */
-    .pipe { margin: 34px 0 0; padding: 30px 26px; border: 1px solid var(--ink); border-radius: 6px; background: var(--paper-2); box-shadow: 10px 10px 0 var(--paper-2), 10px 10px 0 1px var(--rule); display: grid; grid-template-columns: repeat(6, 1fr); gap: 0; list-style: none; margin-left: 0; }
-    .pipe li { position: relative; padding: 0 10px; text-align: center; font: 500 12px/1.3 var(--mono); letter-spacing: .03em; }
-    .pipe li b { display: grid; place-items: center; width: 44px; height: 44px; margin: 0 auto 12px; border-radius: 50%; border: 1px solid var(--ink); background: var(--paper); font: 500 14px/1 var(--serif); }
-    .pipe li:last-child b { background: var(--accent); color: var(--paper); border-color: var(--accent); }
-    .pipe li:not(:last-child)::after { content: ""; position: absolute; top: 22px; left: calc(50% + 28px); width: calc(100% - 56px); height: 1px; background: var(--ink); opacity: .35; }
+    /* project slabs */
+    .slab { position: relative; display: grid; grid-template-columns: 96px 1fr 520px; min-height: 330px; border-bottom: 4px solid var(--bone); }
+    .slab:nth-of-type(odd) { background: var(--bord); }
+    .slab:nth-of-type(even) { background: var(--ink); }
+    .slab .n { display: grid; place-items: center; font: 800 64px "Barlow Condensed"; border-right: 4px solid var(--bone); }
+    .slab .t { padding: 34px 40px; display: flex; flex-direction: column; justify-content: center; gap: 12px; }
+    .slab small { font: 600 12px "IBM Plex Mono"; letter-spacing: .12em; text-transform: uppercase; opacity: .85; }
+    .slab small .mn { display: none; }
+    .slab h2 { font: 800 clamp(46px, 5.6vw, 76px)/.9 "Barlow Condensed"; margin: 0; text-transform: uppercase; }
+    .slab .tag { font: italic 500 19px Inter; margin: 0; }
+    .slab p.d { margin: 0; color: #e3dbd1; max-width: 560px; }
+    .chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0; padding: 0; list-style: none; }
+    .chips li { font: 600 11px "IBM Plex Mono"; letter-spacing: .04em; border: 2px solid var(--bone); padding: 5px 9px; }
+    .acts { display: flex; gap: 22px; font: 700 12px Inter; letter-spacing: .1em; text-transform: uppercase; }
+    .acts a { border-bottom: 2px solid var(--bone); padding-bottom: 3px; text-decoration: none; transition: .15s; }
+    .acts a:hover { color: var(--rose); border-color: var(--rose); }
+    .slab .v { border-left: 4px solid var(--bone); display: flex; align-items: center; padding: 30px; }
+    .slab .v img { width: 100%; height: auto; border: 3px solid var(--bone); box-shadow: 10px 10px 0 rgba(240,235,228,.18); }
+    .slab .v.diagram { padding: 0; background: var(--bord-deep); }
+    .pipe { width: 100%; display: grid; place-content: center; padding: 20px 56px; margin: 0; list-style: none; }
+    .pipe li { display: grid; grid-template-columns: 44px 1fr; align-items: center; gap: 14px; font: 600 13px "IBM Plex Mono"; letter-spacing: .06em; text-transform: uppercase; padding: 9px 0; border-bottom: 2px solid rgba(240,235,228,.3); }
+    .pipe li:last-child { border: 0; color: var(--rose); }
+    .pipe b { display: grid; place-items: center; width: 34px; height: 34px; border: 2px solid currentColor; border-radius: 50%; font: 800 15px "Barlow Condensed"; }
 
     /* more */
-    .more { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0; border-top: 1px solid var(--ink); }
-    .more article { padding: 26px 28px 28px 0; border-bottom: 1px solid var(--rule); }
-    .more article:nth-child(even) { padding-left: 28px; padding-right: 0; border-left: 1px solid var(--rule); }
-    .more h3 { margin: 0; font: 400 26px/1.15 var(--serif); letter-spacing: -.015em; }
-    .more p { margin: 10px 0 14px; color: var(--ink-2); font-size: 15.5px; }
-    .more .meta { font: 500 11px/1.4 var(--mono); letter-spacing: .06em; color: var(--ink-3); text-transform: uppercase; }
-    .more a { text-decoration: none; }
-    .more h3 a:hover { color: var(--accent); }
+    .more { background: var(--bone); color: var(--ink); border-bottom: 4px solid var(--ink); }
+    .more .h { padding: 34px 40px 22px; display: flex; justify-content: space-between; align-items: baseline; gap: 16px; border-bottom: 4px solid var(--ink); }
+    .more h2 { font: 800 54px/.9 "Barlow Condensed"; text-transform: uppercase; margin: 0; }
+    .more .h > span { font: 600 12px "IBM Plex Mono"; letter-spacing: .14em; color: var(--bord); text-transform: uppercase; }
+    .mg { display: grid; grid-template-columns: repeat(4, 1fr); }
+    .mg article { padding: 26px 28px 30px; border-right: 4px solid var(--ink); transition: .15s; }
+    .mg article:last-child { border: 0; }
+    .mg h3 { font: 800 28px/1 "Barlow Condensed"; text-transform: uppercase; margin: 0 0 8px; }
+    .mg h3 a { text-decoration: none; }
+    .mg p { margin: 0 0 12px; font-size: 14.5px; color: #3a3536; }
+    .mg small { font: 600 11px "IBM Plex Mono"; letter-spacing: .08em; color: var(--bord); text-transform: uppercase; }
+    .mg article:hover { background: var(--ink); color: var(--bone); }
+    .mg article:hover p { color: var(--muted); }
+    .mg article:hover small { color: var(--rose); }
 
-    /* skills + about */
-    .grid2 { display: grid; grid-template-columns: 220px 1fr; gap: 32px; }
-    .skills { display: grid; grid-template-columns: repeat(2, 1fr); gap: 36px 48px; margin: 0; }
-    .skills dt { font: 500 11px/1 var(--mono); letter-spacing: .14em; text-transform: uppercase; color: var(--accent); margin-bottom: 12px; }
-    .skills dd { margin: 0; font: 300 21px/1.5 var(--serif); }
-    .about { font: 300 clamp(22px, 2.6vw, 30px)/1.4 var(--serif); letter-spacing: -.01em; max-width: 760px; margin: 0; }
-    .about em { color: var(--accent); }
+    /* skills / about */
+    .sk { display: grid; grid-template-columns: repeat(4, 1fr); margin: 0; border-bottom: 4px solid var(--bone); }
+    .sk div { padding: 30px 34px; border-right: 4px solid var(--bone); }
+    .sk div:last-child { border: 0; }
+    .sk dt { font: 600 12px "IBM Plex Mono"; letter-spacing: .14em; text-transform: uppercase; color: var(--rose); margin-bottom: 10px; }
+    .sk dd { margin: 0; font: 600 24px/1.25 "Barlow Condensed"; letter-spacing: .01em; text-transform: uppercase; }
+    .ab { display: grid; grid-template-columns: 96px 1fr; border-bottom: 4px solid var(--bone); }
+    .ab h2 { margin: 0; border-right: 4px solid var(--bone); display: grid; place-items: center; font: 600 12px "IBM Plex Mono"; letter-spacing: .14em; writing-mode: vertical-rl; transform: rotate(180deg); color: var(--rose); text-transform: uppercase; }
+    .ab p { margin: 0; padding: 50px 56px; font: 600 clamp(26px, 3vw, 40px)/1.2 "Barlow Condensed"; max-width: 1000px; }
+    .ab em { font-style: normal; color: var(--rose); }
 
-    footer { border-top: 1px solid var(--ink); padding: 56px 0 72px; }
-    footer .wrap { display: flex; flex-wrap: wrap; gap: 24px 48px; justify-content: space-between; align-items: end; }
-    footer .big { font: 300 clamp(40px, 7vw, 92px)/1 var(--serif); letter-spacing: -.03em; margin: 0; }
-    footer .big em { color: var(--accent); }
-    footer ul { list-style: none; margin: 0; padding: 0; display: flex; gap: 26px; font: 500 12px/1 var(--mono); letter-spacing: .1em; text-transform: uppercase; }
-    footer ul a { text-decoration: none; border-bottom: 1px solid var(--ink); padding-bottom: 4px; }
-    footer ul a:hover { color: var(--accent); border-color: var(--accent); }
-    .legal { width: 100%; font: 400 12px/1 var(--mono); color: var(--ink-3); }
+    footer { background: var(--bord); padding: 56px 40px 46px; display: flex; justify-content: space-between; align-items: end; flex-wrap: wrap; gap: 24px; }
+    footer h2 { font: 800 clamp(60px, 10vw, 150px)/.85 "Barlow Condensed"; text-transform: uppercase; margin: 0; }
+    footer ul { list-style: none; margin: 0; padding: 0; display: flex; gap: 26px; font: 600 12px "IBM Plex Mono"; letter-spacing: .1em; text-transform: uppercase; }
+    footer ul a { border-bottom: 2px solid var(--bone); padding-bottom: 4px; text-decoration: none; transition: .15s; }
+    footer ul a:hover { color: var(--rose); border-color: var(--rose); }
+    .fine { background: var(--ink); padding: 14px 40px; font: 500 11px "IBM Plex Mono"; color: #9a9088; }
 
-    /* motion */
-    .reveal { opacity: 0; transform: translateY(18px); transition: opacity .7s ease, transform .7s ease; }
-    .reveal.in { opacity: 1; transform: none; }
-    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .reveal { opacity: 1; transform: none; transition: none; } }
-
-    @media (max-width: 860px) {
-      .wrap { padding: 0 22px; }
-      .bar nav { display: none; }
-      .head, .piece, .grid2 { grid-template-columns: 1fr; gap: 14px; }
-      .piece .num { font-size: 44px; display: flex; align-items: baseline; gap: 16px; }
-      .piece .num small { margin: 0; }
-      .skills, .more { grid-template-columns: 1fr; }
-      .more article, .more article:nth-child(even) { padding: 22px 0; border-left: 0; }
-      .pipe { grid-template-columns: 1fr 1fr; gap: 26px 0; }
-      .pipe li::after { display: none !important; }
-      .shot, .pipe { box-shadow: 6px 6px 0 var(--paper-2), 6px 6px 0 1px var(--rule); }
+    @media (max-width: 900px) {
+      .top { padding: 0 18px; } .top nav { display: none; }
+      .intro { grid-template-columns: 1fr; gap: 22px; padding: 44px 18px 36px; }
+      .lab { padding: 14px 18px; }
+      .slab { grid-template-columns: 1fr; min-height: 0; }
+      .slab .n { display: none; }
+      .slab small .mn { display: inline; }
+      .slab .t { padding: 28px 18px; }
+      .slab .v { border-left: 0; border-top: 4px solid var(--bone); padding: 20px; }
+      .slab .v.diagram { padding: 0; }
+      .pipe { padding: 18px 22px; }
+      .more .h { padding: 26px 18px; flex-direction: column; gap: 6px; }
+      .mg, .sk { grid-template-columns: 1fr 1fr; }
+      .mg article { border-bottom: 4px solid var(--ink); }
+      .mg article:nth-child(2n) { border-right: 0; }
+      .sk div { border-bottom: 4px solid var(--bone); } .sk div:nth-child(2n) { border-right: 0; }
+      .ab { grid-template-columns: 1fr; } .ab h2 { display: none; } .ab p { padding: 32px 18px; }
+      footer { padding: 40px 18px; } .fine { padding: 12px 18px; }
     }
+    @media (max-width: 560px) {
+      .mg, .sk { grid-template-columns: 1fr; }
+      .mg article, .sk div { border-right: 0; }
+      .btn { padding: 11px 16px; }
+    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
   </style>
 </head>
 <body>
 
-<header class="bar">
-  <div class="wrap">
-    <a class="mark" href="#top">diogo<i>.</i></a>
-    <nav aria-label="Sections">
-      <a href="#work"><span data-l="en">Work</span><span data-l="pt">Trabalho</span></a>
-      <a href="#more"><span data-l="en">More</span><span data-l="pt">Mais</span></a>
-      <a href="#skills"><span data-l="en">Skills</span><span data-l="pt">Competências</span></a>
-      <a href="#contact"><span data-l="en">Contact</span><span data-l="pt">Contacto</span></a>
-    </nav>
-    <div class="lang" role="group" aria-label="Language">
-      <button type="button" data-set="en" aria-pressed="true">EN</button>
-      <button type="button" data-set="pt" aria-pressed="false">PT</button>
-    </div>
+<header class="top">
+  <b>Diogo Borges</b>
+  <nav aria-label="Sections">
+    <a href="#work"><span data-l="en">Work</span><span data-l="pt">Trabalho</span></a>
+    <a href="#more"><span data-l="en">More</span><span data-l="pt">Mais</span></a>
+    <a href="#skills"><span data-l="en">Skills</span><span data-l="pt">Competências</span></a>
+    <a href="#contact"><span data-l="en">Contact</span><span data-l="pt">Contacto</span></a>
+  </nav>
+  <div class="lang" role="group" aria-label="Language">
+    <button type="button" data-set="en" aria-pressed="true">EN</button>
+    <button type="button" data-set="pt" aria-pressed="false">PT</button>
   </div>
 </header>
 
-<main id="top">
-
-  <div class="hero">
-    <div class="wrap">
-      <div class="eyebrow"><span data-l="en">Portfolio</span><span data-l="pt">Portfólio</span> · 2026</div>
-      <h1>Diogo<br><em>Borges</em></h1>
-      <p class="lede">
-        <span data-l="en">I build software that gathers scattered information into one place: web products, desktop apps and automation.</span>
-        <span data-l="pt">Construo software que reúne informação dispersa num só lugar: produtos web, aplicações desktop e automação.</span>
+<main>
+  <div class="intro">
+    <h1>
+      <span data-l="en">Software that<br>brings it <em>together.</em></span>
+      <span data-l="pt">Software que<br>junta tudo<br><em>num só lugar.</em></span>
+    </h1>
+    <div>
+      <p>
+        <span data-l="en">Web products, desktop apps and automation that gather scattered information into one place.</span>
+        <span data-l="pt">Produtos web, aplicações desktop e automação que reúnem informação dispersa num só lugar.</span>
       </p>
-      <div class="links">
-        <a class="pill solid" href="#work"><span data-l="en">See selected work</span><span data-l="pt">Ver trabalho selecionado</span> ↓</a>
-        <a class="pill" href="https://github.com/NightmareFTW" target="_blank" rel="noopener">GitHub ↗</a>
-        <a class="pill" href="https://linkedin.com/in/diogo-borges-6737b2139" target="_blank" rel="noopener">LinkedIn ↗</a>
+      <div class="btns">
+        <a class="btn s" href="#work"><span data-l="en">See selected work</span><span data-l="pt">Ver trabalho selecionado</span> ↓</a>
+        <a class="btn" href="https://github.com/NightmareFTW" target="_blank" rel="noopener">GitHub ↗</a>
+        <a class="btn" href="https://linkedin.com/in/diogo-borges-6737b2139" target="_blank" rel="noopener">LinkedIn ↗</a>
       </div>
     </div>
   </div>
 
-  <section id="work">
-    <div class="wrap">
-      <div class="head">
-        <h2><span data-l="en">Selected work</span><span data-l="pt">Trabalho selecionado</span></h2>
+  <div class="lab" id="work"><span data-l="en">Selected work</span><span data-l="pt">Trabalho selecionado</span><span data-l="en">05 products</span><span data-l="pt">05 produtos</span></div>
+
+  <section class="slab">
+    <div class="n" aria-hidden="true">01</div>
+    <div class="t">
+      <small><span class="mn">01 · </span><span data-l="en">Web · Live</span><span data-l="pt">Web · Online</span></small>
+      <h2>PlotNexus</h2>
+      <p class="tag"><span data-l="en">Every property, one search.</span><span data-l="pt">Todos os imóveis, uma só pesquisa.</span></p>
+      <p class="d">
+        <span data-l="en">A property search hub for Portugal. It aggregates listings from several agencies into a single search, with radius search on a map and a direct link back to every original ad.</span>
+        <span data-l="pt">Hub de pesquisa de imóveis para Portugal. Agrega anúncios de várias imobiliárias numa só pesquisa, com pesquisa por raio no mapa e ligação directa para cada anúncio original.</span>
+      </p>
+      <ul class="chips"><li>HTML</li><li>JavaScript</li><li>Data scraping</li><li>Map search</li></ul>
+      <div class="acts">
+        <a href="https://plotnexus.github.io" target="_blank" rel="noopener"><span data-l="en">Open site</span><span data-l="pt">Abrir site</span> ↗</a>
+        <a href="https://github.com/PlotNexus/plotnexus.github.io" target="_blank" rel="noopener"><span data-l="en">Source</span><span data-l="pt">Código</span> ↗</a>
+      </div>
+    </div>
+    <div class="v"><img src="img/plotnexus.webp" width="1280" height="800" loading="lazy" alt="PlotNexus home page with search filters and property listings"></div>
+  </section>
+
+  <section class="slab">
+    <div class="n" aria-hidden="true">02</div>
+    <div class="t">
+      <small><span class="mn">02 · </span><span data-l="en">Web · PWA · Live</span><span data-l="pt">Web · PWA · Online</span></small>
+      <h2>TripNexus</h2>
+      <p class="tag"><span data-l="en">Travel comparison, in European Portuguese.</span><span data-l="pt">Comparador de viagens, em português de Portugal.</span></p>
+      <p class="d">
+        <span data-l="en">Compares flights, stays, car rental and ground transport across dozens of partner sites, applies coupons automatically and recommends a package when it works out cheaper than booking separately.</span>
+        <span data-l="pt">Compara voos, alojamento, aluguer de carros e transportes em dezenas de sites parceiros, aplica cupões automaticamente e recomenda um pacote quando compensa face à reserva separada.</span>
+      </p>
+      <ul class="chips"><li>JavaScript</li><li>Node.js</li><li>PWA</li><li>Price comparison</li></ul>
+      <div class="acts">
+        <a href="https://tripnexus.github.io" target="_blank" rel="noopener"><span data-l="en">Open site</span><span data-l="pt">Abrir site</span> ↗</a>
+        <a href="https://github.com/TripNexus/tripnexus.github.io" target="_blank" rel="noopener"><span data-l="en">Source</span><span data-l="pt">Código</span> ↗</a>
+      </div>
+    </div>
+    <div class="v"><img src="img/tripnexus.webp" width="1240" height="720" loading="lazy" alt="TripNexus home page with the travel search form"></div>
+  </section>
+
+  <section class="slab">
+    <div class="n" aria-hidden="true">03</div>
+    <div class="t">
+      <small><span class="mn">03 · </span><span data-l="en">Web · Automation · Live</span><span data-l="pt">Web · Automação · Online</span></small>
+      <h2>Knowledge Nexus</h2>
+      <p class="tag"><span data-l="en">A study library that files itself.</span><span data-l="pt">Uma biblioteca de estudo que se organiza sozinha.</span></p>
+      <p class="d">
+        <span data-l="en">Drop in raw study material (PDFs, slides, photos of notes) and it identifies each file, removes duplicates, runs Portuguese OCR and sorts everything by course, type and academic year. Personal data stays in a private repository, processed by GitHub Actions.</span>
+        <span data-l="pt">Basta largar material de estudo sem organizar (PDFs, slides, fotos de apontamentos): identifica cada ficheiro, remove duplicados, faz OCR em português e arruma tudo por cadeira, tipo e ano lectivo. Os dados pessoais ficam num repositório privado, processados pelo GitHub Actions.</span>
+      </p>
+      <ul class="chips"><li>Python</li><li>OCR</li><li>GitHub Actions</li><li>Search</li></ul>
+      <div class="acts">
+        <a href="https://knowledge-nexus.github.io" target="_blank" rel="noopener"><span data-l="en">Open site</span><span data-l="pt">Abrir site</span> ↗</a>
+        <a href="https://github.com/Knowledge-Nexus/knowledge-nexus.github.io" target="_blank" rel="noopener"><span data-l="en">Source</span><span data-l="pt">Código</span> ↗</a>
+      </div>
+    </div>
+    <div class="v diagram">
+      <ol class="pipe" aria-label="Processing pipeline">
+        <li><b>1</b><span data-l="en">Deposit</span><span data-l="pt">Depositar</span></li>
+        <li><b>2</b><span data-l="en">Identify</span><span data-l="pt">Identificar</span></li>
+        <li><b>3</b><span data-l="en">Deduplicate</span><span data-l="pt">Deduplicar</span></li>
+        <li><b>4</b><span data-l="en">Extract + OCR</span><span data-l="pt">Extrair + OCR</span></li>
+        <li><b>5</b><span data-l="en">Classify</span><span data-l="pt">Classificar</span></li>
+        <li><b>6</b><span data-l="en">Library</span><span data-l="pt">Biblioteca</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="slab">
+    <div class="n" aria-hidden="true">04</div>
+    <div class="t">
+      <small><span class="mn">04 · </span><span data-l="en">Desktop · Windows</span><span data-l="pt">Desktop · Windows</span></small>
+      <h2>StreamNexus</h2>
+      <p class="tag"><span data-l="en">One app for everything you watch, hear and read.</span><span data-l="pt">Uma só aplicação para tudo o que vês, ouves e lês.</span></p>
+      <p class="d">
+        <span data-l="en">A personal media hub for Windows: movies, series, live TV, music and books, with Stremio add-ons, Prowlarr search and Real-Debrid playback. It updates itself from GitHub Releases and checks every installer against its SHA-256 digest before installing.</span>
+        <span data-l="pt">Hub de media pessoal para Windows: filmes, séries, TV em directo, música e livros, com add-ons Stremio, pesquisa via Prowlarr e reprodução a partir do Real-Debrid. Actualiza-se a partir do GitHub Releases e valida cada instalador pelo digest SHA-256 antes de instalar.</span>
+      </p>
+      <ul class="chips"><li>Windows desktop</li><li>Auto-update</li><li>Media APIs</li><li>EPG / TV guide</li></ul>
+      <div class="acts">
+        <a href="https://github.com/NightmareFTW/StreamNexus-releases" target="_blank" rel="noopener"><span data-l="en">Downloads</span><span data-l="pt">Transferências</span> ↗</a>
+      </div>
+    </div>
+    <div class="v"><img src="img/streamnexus.webp" width="1400" height="854" loading="lazy" alt="StreamNexus home screen with release calendar and suggestions"></div>
+  </section>
+
+  <section class="slab">
+    <div class="n" aria-hidden="true">05</div>
+    <div class="t">
+      <small><span class="mn">05 · </span><span data-l="en">Web · Live</span><span data-l="pt">Web · Online</span></small>
+      <h2>Gaming Tools Hub</h2>
+      <p class="tag"><span data-l="en">Hand-built tools for the games I play.</span><span data-l="pt">Ferramentas feitas à mão para os jogos que jogo.</span></p>
+      <p class="d">
+        <span data-l="en">A hub covering 20+ games: checklists, calculators, trackers, tier lists, build guides and drop tables, with news and codes refreshed automatically by scheduled workflows. Bilingual, keyboard-driven, and written in plain HTML, CSS and JavaScript with no frameworks.</span>
+        <span data-l="pt">Hub com mais de 20 jogos: checklists, calculadoras, trackers, tier lists, guias de builds e tabelas de drops, com notícias e códigos actualizados automaticamente por workflows agendados. Bilingue, com navegação por teclado e escrito em HTML, CSS e JavaScript simples, sem frameworks.</span>
+      </p>
+      <ul class="chips"><li>Vanilla JS</li><li>GitHub Actions</li><li>EN / PT</li><li>GitHub Pages</li></ul>
+      <div class="acts">
+        <a href="https://nightmareftw.github.io" target="_blank" rel="noopener"><span data-l="en">Open site</span><span data-l="pt">Abrir site</span> ↗</a>
+        <a href="https://github.com/NightmareFTW/NightmareFTW.github.io" target="_blank" rel="noopener"><span data-l="en">Source</span><span data-l="pt">Código</span> ↗</a>
+      </div>
+    </div>
+    <div class="v"><img src="img/hub.webp" width="1280" height="793" loading="lazy" alt="Interactive region map with collectibles from the Gaming Tools Hub"></div>
+  </section>
+
+  <section class="more" id="more">
+    <div class="h">
+      <h2><span data-l="en">More</span><span data-l="pt">Mais</span></h2>
+      <span><span data-l="en">Smaller tools and earlier projects</span><span data-l="pt">Ferramentas mais pequenas e projectos anteriores</span></span>
+    </div>
+    <div class="mg">
+      <article>
+        <h3><a href="https://github.com/NightmareFTW/Orbis-Codex-Releases" target="_blank" rel="noopener">Orbis Codex ↗</a></h3>
         <p>
-          <span data-l="en">Five products with one idea in common: stop making people look in ten places.</span>
-          <span data-l="pt">Cinco produtos com uma ideia em comum: acabar com a procura em dez sítios diferentes.</span>
+          <span data-l="en">A local, read-only Epic Seven Arena companion. It reads the screen with OCR and estimates your chance to win a fight before you start it.</span>
+          <span data-l="pt">Companheiro local e só de leitura para a Arena de Epic Seven. Lê o ecrã com OCR e estima a probabilidade de vitória antes do combate.</span>
         </p>
-      </div>
-
-      <div class="work">
-
-        <article class="piece reveal">
-          <div class="num">01<small><span data-l="en">Web · Live</span><span data-l="pt">Web · Online</span></small></div>
-          <div>
-            <h3>PlotNexus</h3>
-            <p class="tag"><span data-l="en">Every property, one search.</span><span data-l="pt">Todos os imóveis, uma só pesquisa.</span></p>
-            <p class="desc">
-              <span data-l="en">A property search hub for Portugal. It aggregates listings from several agencies into a single search, with radius search on a map and a direct link back to every original ad.</span>
-              <span data-l="pt">Hub de pesquisa de imóveis para Portugal. Agrega anúncios de várias imobiliárias numa só pesquisa, com pesquisa por raio no mapa e ligação directa para cada anúncio original.</span>
-            </p>
-            <ul class="chips"><li>HTML</li><li>JavaScript</li><li>Data scraping</li><li>Map search</li></ul>
-            <div class="actions">
-              <a href="https://plotnexus.github.io" target="_blank" rel="noopener"><span data-l="en">Open site</span><span data-l="pt">Abrir site</span> ↗</a>
-              <a href="https://github.com/PlotNexus/plotnexus.github.io" target="_blank" rel="noopener"><span data-l="en">Source</span><span data-l="pt">Código</span> ↗</a>
-            </div>
-            <figure class="shot bar-top"><img src="img/plotnexus.webp" width="1280" height="800" loading="lazy" alt="PlotNexus home page with search filters and property listings"></figure>
-          </div>
-        </article>
-
-        <article class="piece reveal">
-          <div class="num">02<small><span data-l="en">Web · PWA · Live</span><span data-l="pt">Web · PWA · Online</span></small></div>
-          <div>
-            <h3>TripNexus</h3>
-            <p class="tag"><span data-l="en">Travel comparison, in European Portuguese.</span><span data-l="pt">Comparador de viagens, em português de Portugal.</span></p>
-            <p class="desc">
-              <span data-l="en">Compares flights, stays, car rental and ground transport across dozens of partner sites, applies coupons automatically and recommends a package when it works out cheaper than booking separately.</span>
-              <span data-l="pt">Compara voos, alojamento, aluguer de carros e transportes em dezenas de sites parceiros, aplica cupões automaticamente e recomenda um pacote quando compensa face à reserva separada.</span>
-            </p>
-            <ul class="chips"><li>JavaScript</li><li>Node.js</li><li>PWA</li><li>Price comparison</li></ul>
-            <div class="actions">
-              <a href="https://tripnexus.github.io" target="_blank" rel="noopener"><span data-l="en">Open site</span><span data-l="pt">Abrir site</span> ↗</a>
-              <a href="https://github.com/TripNexus/tripnexus.github.io" target="_blank" rel="noopener"><span data-l="en">Source</span><span data-l="pt">Código</span> ↗</a>
-            </div>
-            <figure class="shot bar-top"><img src="img/tripnexus.webp" width="1240" height="720" loading="lazy" alt="TripNexus home page with the travel search form"></figure>
-          </div>
-        </article>
-
-        <article class="piece reveal">
-          <div class="num">03<small><span data-l="en">Web · Automation · Live</span><span data-l="pt">Web · Automação · Online</span></small></div>
-          <div>
-            <h3>Knowledge Nexus</h3>
-            <p class="tag"><span data-l="en">A study library that files itself.</span><span data-l="pt">Uma biblioteca de estudo que se organiza sozinha.</span></p>
-            <p class="desc">
-              <span data-l="en">Drop in raw study material (PDFs, slides, photos of notes) and it identifies each file, removes duplicates, runs Portuguese OCR and sorts everything by course, type and academic year into a searchable library. Personal data never touches the public code: it lives in a private repository, processed by GitHub Actions.</span>
-              <span data-l="pt">Basta largar material de estudo sem organizar (PDFs, slides, fotos de apontamentos): identifica cada ficheiro, remove duplicados, faz OCR em português e arruma tudo por cadeira, tipo e ano lectivo numa biblioteca pesquisável. Os dados pessoais nunca estão no código público: ficam num repositório privado, processados pelo GitHub Actions.</span>
-            </p>
-            <ul class="chips"><li>Python</li><li>OCR</li><li>GitHub Actions</li><li>Search</li></ul>
-            <div class="actions">
-              <a href="https://knowledge-nexus.github.io" target="_blank" rel="noopener"><span data-l="en">Open site</span><span data-l="pt">Abrir site</span> ↗</a>
-              <a href="https://github.com/Knowledge-Nexus/knowledge-nexus.github.io" target="_blank" rel="noopener"><span data-l="en">Source</span><span data-l="pt">Código</span> ↗</a>
-            </div>
-            <ol class="pipe" aria-label="Processing pipeline">
-              <li><b>1</b><span data-l="en">Deposit</span><span data-l="pt">Depositar</span></li>
-              <li><b>2</b><span data-l="en">Identify</span><span data-l="pt">Identificar</span></li>
-              <li><b>3</b><span data-l="en">Deduplicate</span><span data-l="pt">Deduplicar</span></li>
-              <li><b>4</b><span data-l="en">Extract + OCR</span><span data-l="pt">Extrair + OCR</span></li>
-              <li><b>5</b><span data-l="en">Classify</span><span data-l="pt">Classificar</span></li>
-              <li><b>6</b><span data-l="en">Library</span><span data-l="pt">Biblioteca</span></li>
-            </ol>
-          </div>
-        </article>
-
-        <article class="piece reveal">
-          <div class="num">04<small><span data-l="en">Desktop · Windows</span><span data-l="pt">Desktop · Windows</span></small></div>
-          <div>
-            <h3>StreamNexus</h3>
-            <p class="tag"><span data-l="en">One app for everything you watch, hear and read.</span><span data-l="pt">Uma só aplicação para tudo o que vês, ouves e lês.</span></p>
-            <p class="desc">
-              <span data-l="en">A personal media hub for Windows: movies, series, live TV, music and books, with Stremio add-ons, Prowlarr search and Real-Debrid playback. It updates itself from GitHub Releases and checks every installer against its SHA-256 digest before installing.</span>
-              <span data-l="pt">Hub de media pessoal para Windows: filmes, séries, TV em directo, música e livros, com add-ons Stremio, pesquisa via Prowlarr e reprodução a partir do Real-Debrid. Actualiza-se a partir do GitHub Releases e valida cada instalador pelo digest SHA-256 antes de instalar.</span>
-            </p>
-            <ul class="chips"><li>Windows desktop</li><li>Auto-update</li><li>Media APIs</li><li>EPG / TV guide</li></ul>
-            <div class="actions">
-              <a href="https://github.com/NightmareFTW/StreamNexus-releases" target="_blank" rel="noopener"><span data-l="en">Downloads</span><span data-l="pt">Transferências</span> ↗</a>
-            </div>
-            <figure class="shot bar-top"><img src="img/streamnexus.webp" width="1400" height="854" loading="lazy" alt="StreamNexus home screen with release calendar and suggestions"></figure>
-          </div>
-        </article>
-
-        <article class="piece reveal">
-          <div class="num">05<small><span data-l="en">Web · Live</span><span data-l="pt">Web · Online</span></small></div>
-          <div>
-            <h3>Gaming Tools Hub</h3>
-            <p class="tag"><span data-l="en">Hand-built tools for the games I play.</span><span data-l="pt">Ferramentas feitas à mão para os jogos que jogo.</span></p>
-            <p class="desc">
-              <span data-l="en">A hub covering 20+ games: checklists, calculators, trackers, tier lists, build guides and drop tables, with news and codes refreshed automatically by scheduled workflows. Bilingual, keyboard-driven, and written in plain HTML, CSS and JavaScript with no frameworks.</span>
-              <span data-l="pt">Hub com mais de 20 jogos: checklists, calculadoras, trackers, tier lists, guias de builds e tabelas de drops, com notícias e códigos actualizados automaticamente por workflows agendados. Bilingue, com navegação por teclado e escrito em HTML, CSS e JavaScript simples, sem frameworks.</span>
-            </p>
-            <ul class="chips"><li>Vanilla JS</li><li>GitHub Actions</li><li>i18n EN / PT</li><li>GitHub Pages</li></ul>
-            <div class="actions">
-              <a href="https://nightmareftw.github.io" target="_blank" rel="noopener"><span data-l="en">Open site</span><span data-l="pt">Abrir site</span> ↗</a>
-              <a href="https://github.com/NightmareFTW/NightmareFTW.github.io" target="_blank" rel="noopener"><span data-l="en">Source</span><span data-l="pt">Código</span> ↗</a>
-            </div>
-            <figure class="shot bar-top"><img src="img/hub.webp" width="1400" height="875" loading="lazy" alt="Gaming Tools Hub home page with the game library and launcher"></figure>
-          </div>
-        </article>
-
-      </div>
-    </div>
-  </section>
-
-  <section id="more">
-    <div class="wrap">
-      <div class="head">
-        <h2><span data-l="en">More</span><span data-l="pt">Mais</span></h2>
+        <small>Python · OCR · Windows</small>
+      </article>
+      <article>
+        <h3><a href="https://github.com/NightmareFTW/SteamKeyLibrary" target="_blank" rel="noopener">Steam Key Library ↗</a></h3>
         <p>
-          <span data-l="en">Smaller tools and earlier projects.</span>
-          <span data-l="pt">Ferramentas mais pequenas e projectos anteriores.</span>
+          <span data-l="en">A desktop app to organise Steam keys from bundles, with price history and optional cloud sync. In English and Portuguese.</span>
+          <span data-l="pt">Aplicação desktop para organizar chaves Steam de bundles, com histórico de preços e sincronização opcional na cloud. Em inglês e português.</span>
         </p>
-      </div>
-      <div class="more">
-        <article class="reveal">
-          <h3><a href="https://github.com/NightmareFTW/Orbis-Codex-Releases" target="_blank" rel="noopener">Orbis Codex ↗</a></h3>
-          <p>
-            <span data-l="en">A local, read-only Epic Seven Arena companion. It reads the screen with OCR and estimates your chance to win a fight before you start it. It never touches game memory or network traffic.</span>
-            <span data-l="pt">Companheiro local e só de leitura para a Arena de Epic Seven. Lê o ecrã com OCR e estima a probabilidade de vitória antes do combate. Nunca toca na memória do jogo nem no tráfego de rede.</span>
-          </p>
-          <div class="meta">Python · OCR · Windows</div>
-        </article>
-        <article class="reveal">
-          <h3><a href="https://github.com/NightmareFTW/SteamKeyLibrary" target="_blank" rel="noopener">Steam Key Library ↗</a></h3>
-          <p>
-            <span data-l="en">A desktop app to organise unused Steam keys from bundles, with price history from Steam and IsThereAnyDeal and optional cloud sync. Available in English and Portuguese.</span>
-            <span data-l="pt">Aplicação desktop para organizar chaves Steam por usar, vindas de bundles, com histórico de preços da Steam e do IsThereAnyDeal e sincronização opcional na cloud. Disponível em inglês e português.</span>
-          </p>
-          <div class="meta">Python · Tkinter · APIs</div>
-        </article>
-        <article class="reveal">
-          <h3><a href="https://github.com/NightmareFTW/Space_Invaders" target="_blank" rel="noopener">Space Invaders ↗</a></h3>
-          <p>
-            <span data-l="en">The arcade classic with enemy grids, random shooting, save and load, and highscores. Built for a university programming course.</span>
-            <span data-l="pt">O clássico arcade com grelha de inimigos, disparos aleatórios, gravar e carregar jogo e highscores. Feito para uma unidade curricular de programação.</span>
-          </p>
-          <div class="meta">Python · turtle</div>
-        </article>
-        <article class="reveal">
-          <h3><a href="https://github.com/NightmareFTW/POAO" target="_blank" rel="noopener">POAO ↗</a></h3>
-          <p>
-            <span data-l="en">Ten problem sets in Java covering object-oriented design: inheritance, polymorphism, interfaces, UML, files and exceptions.</span>
-            <span data-l="pt">Dez fichas em Java sobre programação orientada a objectos: herança, polimorfismo, interfaces, UML, ficheiros e excepções.</span>
-          </p>
-          <div class="meta">Java · OOP · UML</div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section id="skills">
-    <div class="wrap">
-      <div class="grid2">
-        <div class="head" style="display:block;margin:0"><h2><span data-l="en">Skills</span><span data-l="pt">Competências</span></h2></div>
-        <dl class="skills">
-          <div><dt><span data-l="en">Languages</span><span data-l="pt">Linguagens</span></dt><dd>Python, JavaScript, Java, C, PHP, HTML, CSS, PowerShell, Bash</dd></div>
-          <div><dt><span data-l="en">Web &amp; data</span><span data-l="pt">Web e dados</span></dt><dd>Node.js, REST APIs, web scraping, OCR, SQLite, MySQL</dd></div>
-          <div><dt><span data-l="en">Delivery</span><span data-l="pt">Entrega</span></dt><dd>Git, GitHub Actions and Pages, installers and auto-update, PWAs</dd></div>
-          <div><dt><span data-l="en">Tools</span><span data-l="pt">Ferramentas</span></dt><dd>Visual Studio, Postman, Figma, Blender</dd></div>
-        </dl>
-      </div>
-    </div>
-  </section>
-
-  <section id="about">
-    <div class="wrap">
-      <div class="grid2">
-        <div class="head" style="display:block;margin:0"><h2><span data-l="en">About</span><span data-l="pt">Sobre</span></h2></div>
-        <p class="about">
-          <span data-l="en">Most of what I build starts as something I wanted for myself: a better way to <em>search</em>, <em>compare</em>, <em>organise</em> or <em>play</em>. I like small, fast tools with no unnecessary dependencies, and I ship them in English and Portuguese.</span>
-          <span data-l="pt">Quase tudo o que construo começa por ser algo que queria para mim: uma forma melhor de <em>pesquisar</em>, <em>comparar</em>, <em>organizar</em> ou <em>jogar</em>. Gosto de ferramentas pequenas e rápidas, sem dependências desnecessárias, e publico-as em inglês e português.</span>
+        <small>Python · Tkinter · APIs</small>
+      </article>
+      <article>
+        <h3><a href="https://github.com/NightmareFTW/Space_Invaders" target="_blank" rel="noopener">Space Invaders ↗</a></h3>
+        <p>
+          <span data-l="en">The arcade classic with save and load and highscores. Built for a university programming course.</span>
+          <span data-l="pt">O clássico arcade com gravar e carregar jogo e highscores. Feito para uma unidade curricular de programação.</span>
         </p>
-      </div>
+        <small>Python · turtle</small>
+      </article>
+      <article>
+        <h3><a href="https://github.com/NightmareFTW/POAO" target="_blank" rel="noopener">POAO ↗</a></h3>
+        <p>
+          <span data-l="en">Java problem sets on object-oriented design: inheritance, polymorphism, interfaces, UML, files and exceptions.</span>
+          <span data-l="pt">Fichas em Java sobre programação orientada a objectos: herança, polimorfismo, interfaces, UML, ficheiros e excepções.</span>
+        </p>
+        <small>Java · OOP · UML</small>
+      </article>
     </div>
   </section>
 
+  <section id="skills" aria-label="Skills">
+    <dl class="sk">
+      <div><dt><span data-l="en">Languages</span><span data-l="pt">Linguagens</span></dt><dd>Python, JavaScript, Java, C, PHP, HTML, CSS</dd></div>
+      <div><dt><span data-l="en">Web &amp; data</span><span data-l="pt">Web e dados</span></dt><dd><span data-l="en">Node.js, REST APIs, scraping, OCR, SQL</span><span data-l="pt">Node.js, APIs REST, scraping, OCR, SQL</span></dd></div>
+      <div><dt><span data-l="en">Delivery</span><span data-l="pt">Entrega</span></dt><dd><span data-l="en">Git, GitHub Actions, installers, PWAs</span><span data-l="pt">Git, GitHub Actions, instaladores, PWAs</span></dd></div>
+      <div><dt><span data-l="en">Tools</span><span data-l="pt">Ferramentas</span></dt><dd>Visual Studio, Postman, Figma, Blender</dd></div>
+    </dl>
+  </section>
+
+  <section class="ab" id="about">
+    <h2><span data-l="en">About</span><span data-l="pt">Sobre</span></h2>
+    <p>
+      <span data-l="en">Most of what I build starts as something I wanted for myself: a better way to <em>search</em>, <em>compare</em>, <em>organise</em> or <em>play</em>. I like small, fast tools with no unnecessary dependencies, and I ship them in English and Portuguese.</span>
+      <span data-l="pt">Quase tudo o que construo começa por ser algo que queria para mim: uma forma melhor de <em>pesquisar</em>, <em>comparar</em>, <em>organizar</em> ou <em>jogar</em>. Gosto de ferramentas pequenas e rápidas, sem dependências desnecessárias, e publico-as em inglês e português.</span>
+    </p>
+  </section>
 </main>
 
 <footer id="contact">
-  <div class="wrap">
-    <p class="big"><span data-l="en">Let’s <em>talk.</em></span><span data-l="pt">Vamos <em>falar.</em></span></p>
-    <ul>
-      <li><a href="https://linkedin.com/in/diogo-borges-6737b2139" target="_blank" rel="noopener">LinkedIn</a></li>
-      <li><a href="https://github.com/NightmareFTW" target="_blank" rel="noopener">GitHub</a></li>
-      <li><a href="https://x.com/NightmareFTW" target="_blank" rel="noopener">X</a></li>
-    </ul>
-    <div class="legal">© 2026 Diogo Borges</div>
-  </div>
+  <h2><span data-l="en">Let’s talk.</span><span data-l="pt">Vamos falar.</span></h2>
+  <ul>
+    <li><a href="https://linkedin.com/in/diogo-borges-6737b2139" target="_blank" rel="noopener">LinkedIn</a></li>
+    <li><a href="https://github.com/NightmareFTW" target="_blank" rel="noopener">GitHub</a></li>
+    <li><a href="https://x.com/NightmareFTW" target="_blank" rel="noopener">X</a></li>
+  </ul>
 </footer>
+<div class="fine">© 2026 Diogo Borges</div>
 
 <script>
 (function () {
@@ -397,11 +358,6 @@
   var q = new URLSearchParams(location.search).get("lang");
   set(q === "pt" || q === "en" ? q : saved || ((navigator.language || "en").toLowerCase().indexOf("pt") === 0 ? "pt" : "en"));
   document.querySelectorAll(".lang button").forEach(function (b) { b.addEventListener("click", function () { set(b.dataset.set); }); });
-
-  var items = document.querySelectorAll(".reveal");
-  if (!("IntersectionObserver" in window)) { items.forEach(function (n) { n.classList.add("in"); }); return; }
-  var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }); }, { rootMargin: "0px 0px -8% 0px" });
-  items.forEach(function (n) { io.observe(n); });
 })();
 </script>
 </body>
