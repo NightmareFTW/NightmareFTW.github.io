@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T05:25:36.662Z",
+  "updated": "2026-12-07T05:29:02.038Z",
   "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3806795108",
   "title": "RV / Homeland Guide",
   "description": "A simplified guide to progressing through the RV / Homeland portion of Aniimo",
@@ -3975,16 +3975,21 @@
                 "Set one Phonolfactory Table to Lotion.",
                 "Set one Crafting Table to Pearl Face Cream.",
                 "Set 5 tree plots to Orange Flower.",
-                "Set the other 15 tree plots to Quick Recipe: Coconut."
+                "Set the other 15 tree plots to Quick Recipe: Coconut.",
+                "NOTE: You'll make more Coconut Oil than the Lotion needs. Sell the extra."
               ]
             },
             {
               "kind": "numbered",
               "num": "2",
-              "text": "Agave Fiber",
+              "text": "Sisal Plush Mat, and Agave Fiber",
               "sub": [
                 "Set both Jukebox Dryers to Agave Fiber.",
-                "Set 35 farm plots to Quick Recipe: Agave."
+                "Set one Nimbus Bed to Wool.",
+                "Set one Joy Wheel Loom to Woolen Yarn.",
+                "Set the other Joy Wheel Loom to Sisal Plush Mat.",
+                "Set 35 farm plots to Quick Recipe: Agave.",
+                "Note: Sisal Plush Mat is barely worth doing; Agave Fiber sells well by itself. A traited Prismana Turbo boosts this a lot."
               ]
             },
             {
@@ -4003,7 +4008,7 @@
               "text": "Dye",
               "sub": [
                 "Set the other Crafting Table to Dye.",
-                "Set both Nimbus Beds to Petals.",
+                "Set one Nimbus Bed to Petals.",
                 "Set the Floral Windmill to High-Speed Formula: Scales."
               ]
             },
@@ -4013,13 +4018,13 @@
               "text": "Leftovers",
               "sub": [
                 "Set both Dewy Houses to Aromathyst.",
-                "Set both Starfall Hammocks to Stars.",
-                "NOTE: Nothing in this build uses these, or the extra Petals. Stockpile them for later, sell them, or don't produce them; your call."
+                "Set both Starfall Hammocks to Gold-Speck Caps.",
+                "NOTE: Nothing in this build uses these. Stockpile them for later, sell them, or don't produce them; your call."
               ]
             },
             {
               "kind": "text",
-              "text": "Optional) If you're short on Home Coins, you can temporarily switch the Carousal Mills to Bright Silver Powder and sell it."
+              "text": "Optional) If you're short on Home Coins, you can temporarily switch the Carousal Mills to Bright Silver Powder or Gold Dust and sell it."
             }
           ]
         },
@@ -4063,11 +4068,15 @@
             },
             {
               "kind": "bullet",
-              "text": "Two Irisal with \"J\"udicious."
+              "text": "One Irisal with \"J\"udicious."
             },
             {
               "kind": "bullet",
-              "text": "Two Stellarys with \"F\"aithful."
+              "text": "One Turbo with \"J\"udicious."
+            },
+            {
+              "kind": "bullet",
+              "text": "Two Pouchwisp with \"F\"aithful."
             },
             {
               "kind": "bullet",
@@ -4103,7 +4112,7 @@
             },
             {
               "kind": "bullet",
-              "text": "Remaining slots can go to the house to generate Bud Tickets."
+              "text": "Remaining slots can go to the house to generate Wishstars."
             }
           ]
         },
