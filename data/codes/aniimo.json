@@ -1,9 +1,15 @@
 {
   "game": "aniimo",
-  "updated": "2026-12-06T06:12:07.312Z",
+  "updated": "2026-12-09T12:13:25.020Z",
   "source": "https://game8.co/games/Aniimo/archives/619365",
   "note": "Enter via the gear icon → Account → Gift Code Redemption in-game. Aniimo just launched, so codes here may still be thin.",
   "codes": [
+    {
+      "code": "aniimoseason2",
+      "reward": "Glimmer x200 Vein Essence x2 Tumbler x4",
+      "expires": null,
+      "expired": false
+    },
     {
       "code": "ANIIMOGIFT",
       "reward": "Glimmer x10 Credit x20,000 Growth Flower x10 Aniipod Pro x5",
