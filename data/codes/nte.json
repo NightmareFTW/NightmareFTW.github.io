@@ -1,12 +1,24 @@
 {
   "game": "nte",
-  "updated": "2026-12-09T12:13:24.571Z",
+  "updated": "2026-12-10T00:22:35.691Z",
   "source": "https://game8.co/games/Neverness-to-Everness/archives/593718",
   "note": "Enter in-game via the settings / redeem menu. Codes can expire without notice; newest first.",
   "codes": [
     {
       "code": "CRAZYPUKALAND",
       "reward": "· Annulith x100 · Rising Hunter Guide x5 · Light Dye x5 · Beetle Coin x4,000",
+      "expires": null,
+      "expired": false
+    },
+    {
+      "code": "RVRomance",
+      "reward": "· Annulith x100 · Senior Hunter Guide x5 · Colorless Dye x5 · Beetle Coin x6,000",
+      "expires": null,
+      "expired": false
+    },
+    {
+      "code": "FINALE1223",
+      "reward": "· Annulith x100 · Elite Hunter Guide x2 · Chaotic Dye x2 · Beetle Coin x12,000",
       "expires": null,
       "expired": false
     }
