@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-10T05:31:38.135Z",
+  "updated": "2026-12-11T05:31:00.867Z",
   "source": "https://www.aniimo.com/main",
   "mechanicsSource": "https://game8.co/games/Aniimo/archives/618730",
-  "count": 16,
+  "count": 17,
   "regions": [
     {
       "name": "Beast Fang Ridge",
@@ -753,6 +753,23 @@
           "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_10323.png",
           "elements": [
             "Grass"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sunset Shoals",
+      "description": null,
+      "image": null,
+      "imageSource": null,
+      "mechanics": [],
+      "creatures": [
+        {
+          "slug": "eko",
+          "name": "Eko",
+          "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_10441.png",
+          "elements": [
+            "Wind"
           ]
         }
       ]

@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-10T05:31:37.622Z",
+  "updated": "2026-12-11T05:31:00.204Z",
   "source": "https://wiki.aniimo.com/",
-  "count": 91,
+  "count": 137,
   "elements": [
     "Dark",
     "Electric",
@@ -996,7 +996,7 @@
           {
             "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1018400_Skill_10900230_Icon.png",
             "name": "Waltz",
-            "description": "Plays music and gains the movement-series buff: [Waltz], increasing Crit Damage by 27% for 20s. With 3 movement-series buffs active, all effects from those buffs are increased by 30%.",
+            "description": "Plays music and gains the movement-series buff: [Waltz], increasing Crit Damage by 28% for 20s. With 3 movement-series buffs active, all effects from those buffs are increased by 30%.",
             "power": "0",
             "cost": null,
             "type": "Support"
@@ -1902,9 +1902,9 @@
             "type": "Magic"
           },
           {
-            "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1065300_Skill_10301440_Icon.png",
+            "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1004300_Skill_10300050_Icon.png",
             "name": "Spring of Life",
-            "description": "Creates a circular water zone at a fixed location. While within the area, allies are healed for 36% of the caster’s Max HP over 6s.",
+            "description": "Creates a circular water zone at a fixed location. While within the area, allies are healed for 36% of the caster’s max HP over 6s.",
             "power": "0",
             "cost": null,
             "type": "Support"
@@ -2249,7 +2249,7 @@
           {
             "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1026200_Skill_11200330_Icon.png",
             "name": "Nebula Burst",
-            "description": "Inhales, then slams the ground, triggering an explosion that deals AoE damage in a circular area around itself. Increases party members’ Dark damage by 15% for 20s. If the user is [Shrouded in Mist], the Dark damage boost also applies to all nearby allies, with the boost increased to 30%.",
+            "description": "Inhales, then slams the ground, triggering an explosion that deals AoE damage in a circular area around itself. Increases party members’ Dark damage by 15% for 20s. If the user is [Shrouded in Mist], the Dark damage boost also applies to all nearby party members, with the boost increased to 30%.",
             "power": "30",
             "cost": "10",
             "type": "Magic"
@@ -2485,7 +2485,7 @@
         "background": ""
       },
       "mobility": {
-        "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1020101_Skill_9400134_Icon.png",
+        "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1020100_Skill_9400134_Icon.png",
         "name": "Dig In",
         "description": "Roots firmly into the ground."
       },
@@ -3455,7 +3455,7 @@
           {
             "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1004500_Skill_10600301_Icon.png",
             "name": "Healing Dance",
-            "description": "Creates a warm wind area beneath the caster, continuously healing the entire team for 9% of the caster’s Max HP over 8s. Aniimo within the area also gain 40% BREAK damage reduction.",
+            "description": "Creates a warm wind area beneath the caster, continuously healing the entire team for 9% of the caster’s max HP over 8s. Aniimo within the area also gain 40% BREAK damage reduction.",
             "power": "0",
             "cost": "20",
             "type": "Support"
@@ -3471,7 +3471,7 @@
           {
             "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1023100_Skill_10900221_Icon.png",
             "name": "Wind of Rejuvenation",
-            "description": "Creates a warm wind area beneath the feet, continuously healing the entire team for 9% of the caster’s Max HP over 8s. Wind-type Aniimo receive an additional 3% healing.",
+            "description": "Creates a warm wind area beneath the feet, continuously healing the entire team for 9% of the caster’s max HP over 8s. Wind-type Aniimo receive an additional 3% healing.",
             "power": "0",
             "cost": "20",
             "type": "Support"
@@ -3479,7 +3479,7 @@
           {
             "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1023100_Skill_10800450_Icon.png",
             "name": "Wind of Regeneration",
-            "description": "Grants allies within the target area a shield equal to 12% of the caster’s Max HP for 20s.",
+            "description": "Grants allies within the target area a shield equal to 12% of the caster’s max HP for 20s.",
             "power": "0",
             "cost": "20",
             "type": "Support"
@@ -3581,7 +3581,7 @@
           {
             "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1004500_Skill_10600301_Icon.png",
             "name": "Healing Dance",
-            "description": "Creates a warm wind area beneath the caster, continuously healing the entire team for 9% of the caster’s Max HP over 8s. Aniimo within the area also gain 40% BREAK damage reduction.",
+            "description": "Creates a warm wind area beneath the caster, continuously healing the entire team for 9% of the caster’s max HP over 8s. Aniimo within the area also gain 40% BREAK damage reduction.",
             "power": "0",
             "cost": "20",
             "type": "Support"
@@ -3597,7 +3597,7 @@
           {
             "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1023100_Skill_10900221_Icon.png",
             "name": "Wind of Rejuvenation",
-            "description": "Creates a warm wind area beneath the feet, continuously healing the entire team for 9% of the caster’s Max HP over 8s. Wind-type Aniimo receive an additional 3% healing.",
+            "description": "Creates a warm wind area beneath the feet, continuously healing the entire team for 9% of the caster’s max HP over 8s. Wind-type Aniimo receive an additional 3% healing.",
             "power": "0",
             "cost": "20",
             "type": "Support"
@@ -3613,7 +3613,7 @@
           {
             "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1023100_Skill_10800450_Icon.png",
             "name": "Wind of Regeneration",
-            "description": "Grants allies within the target area a shield equal to 12% of the caster’s Max HP for 20s.",
+            "description": "Grants allies within the target area a shield equal to 12% of the caster’s max HP for 20s.",
             "power": "0",
             "cost": "20",
             "type": "Support"
@@ -3623,7 +3623,7 @@
           {
             "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1023200_Skill_10900430_Icon.png",
             "name": "Help! Gracewing!",
-            "description": "Instantly heals the whole team for 30% of the caster’s max HP.",
+            "description": "Instantly heals all allies in range for30% of the caster's max HP.",
             "power": "150",
             "cost": null,
             "type": "Support"
@@ -3704,12 +3704,12 @@
       "skills": {
         "Combat Skills": [
           {
-            "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1044300_Skill_10900480_Icon.png",
-            "name": "Sonar Attack",
-            "description": "Fires a Sonar Attack in a cone, dealing damage 10 times to targets within range. The final hit applies Weakness Mark, reducing the Crit Resistance Rate of targets hit by 12% for 5s.",
-            "power": "30",
-            "cost": "20",
-            "type": "Support"
+            "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1044300_Skill_10200430_Icon.png",
+            "name": "Ice Arc Strike",
+            "description": "Arc-shaped sweeping attack dealing Ice damage. Enemies hit that are in the [Weakness Mark] state are additionally afflicted with [Frozen] for 2.5s.",
+            "power": "20",
+            "cost": "10",
+            "type": "Physical"
           },
           {
             "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1044300_Skill_10900490_Icon.png",
@@ -3718,6 +3718,22 @@
             "power": "20",
             "cost": "10",
             "type": "Physical"
+          },
+          {
+            "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1044300_Skill_10301540_Icon.png",
+            "name": "Water Arc Strike",
+            "description": "Arc-shaped sweeping attack dealing Water damage. Enemies hit that are in the [Weakness Mark] state have 10 EP stolen from them.",
+            "power": "20",
+            "cost": "10",
+            "type": "Physical"
+          },
+          {
+            "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1044300_Skill_10900480_Icon.png",
+            "name": "Sonar Attack",
+            "description": "Fires a Sonar Attack in a cone, dealing damage 10 times to targets within range. The final hit applies Weakness Mark, reducing the Crit Resistance Rate of targets hit by 12% for 5s.",
+            "power": "30",
+            "cost": "20",
+            "type": "Support"
           }
         ],
         "Innate Skills": [
@@ -3755,7 +3771,8 @@
       },
       "habitats": [
         "Cloudreach Falls",
-        "Forest of Falling Stars"
+        "Forest of Falling Stars",
+        "Sunset Shoals"
       ],
       "resonanceTraining": [
         {
@@ -3807,6 +3824,14 @@
       "skills": {
         "Combat Skills": [
           {
+            "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1044300_Skill_10200430_Icon.png",
+            "name": "Ice Arc Strike",
+            "description": "Arc-shaped sweeping attack dealing Ice damage. Enemies hit that are in the [Weakness Mark] state are additionally afflicted with [Frozen] for 2.5s.",
+            "power": "20",
+            "cost": "10",
+            "type": "Physical"
+          },
+          {
             "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1044300_Skill_10900480_Icon.png",
             "name": "Detect Weakness",
             "description": "Uses its tail amplifier to continuously emit sonar, detecting the weak points of targets within range. Keeping the target’s Weakness at the center for 0.8s applies Weakness Mark to it, reducing its CRIT resistance by 12% for 20s.",
@@ -3826,6 +3851,22 @@
             "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1044300_Skill_10900520_Icon.png",
             "name": "Tactical Kick",
             "description": "Quickly charges toward the target, performs a backflip kick to deal damage, then jumps back to the initial position, reducing the Movement Speed of the target hit by 30% for 10s.",
+            "power": "45",
+            "cost": "20",
+            "type": "Physical"
+          },
+          {
+            "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1044300_Skill_10301540_Icon.png",
+            "name": "Water Arc Strike",
+            "description": "Arc-shaped sweeping attack dealing Water damage. Enemies hit that are in the [Weakness Mark] state have 10 EP stolen from them.",
+            "power": "20",
+            "cost": "10",
+            "type": "Physical"
+          },
+          {
+            "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1044300_Skill_11201240_Icon.png",
+            "name": "Swift Shadow Kick",
+            "description": "Dashes at the target and lands a backflip kick, dealing damage before leaping back to the starting position. Drains 15 Energy from the target.",
             "power": "45",
             "cost": "20",
             "type": "Physical"
@@ -4653,7 +4694,7 @@
           {
             "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1020300_Skill_11200230_Icon.png",
             "name": "Fragrance Bomb",
-            "description": "Flaps its wings to release a fragrance, increasing Dark Elemental Boost for all team members by 20% for 30s. Also [charms] targets within range, leaving them dizzy for a short duration.",
+            "description": "Flaps its wings to release a fragrance, increasing Dark Elemental Boost for all party members by 20% for 30s. Also [charms] targets within range, leaving them dizzy for a short duration.",
             "power": "0",
             "cost": null,
             "type": "Support"
@@ -5563,7 +5604,7 @@
       "entryId": "047",
       "number": "047",
       "name": "Squarrel",
-      "description": "Squarrel has a large, fist-shaped tail. When its greasy tail fur is rubbed even slightly, it can burst into flames. Anyone who eyes its stockpiled pinecones will get a taste of its scorching fire fists.",
+      "description": "The oily fur on Squarrel’s fist-shaped big tail catches fire when rubbed. Anyone after its stash of fruit is in for a fiery punch.",
       "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_10511.png",
       "elements": [
         "Fire"
@@ -5595,18 +5636,34 @@
       "skills": {
         "Combat Skills": [
           {
+            "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1051100_Skill_10500490_Icon.png",
+            "name": "Fruit Shot",
+            "description": "Throws a flaming fruit that bursts on impact, scattering an additional 3 fruit fragments in all directions. Targets hit are inflicted with the Fruit Mark.",
+            "power": "38",
+            "cost": "15",
+            "type": "Physical"
+          },
+          {
+            "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1051100_Skill_10900640_Icon.png",
+            "name": "Windfruit Toss",
+            "description": "Hurls a Wind fruit that bursts on impact, scattering 3 extra fragments in all directions. Enemies hit are marked with [Fruit] and receive 60% less shields for 20s.",
+            "power": "45",
+            "cost": "15",
+            "type": "Physical"
+          },
+          {
             "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1051100_Skill_10500500_Icon.png",
             "name": "Heavy Tail Strike",
-            "description": "Throws a punch forward. If the target hit has a [Pinecone] Mark, consumes the Mark to deal 50% more damage, launch the target, and stuns it for [Stun]2.5s.",
+            "description": "Punches forward. If the target hit is marked with Fruit, consumes the mark to increase damage by 50%, launch the target, and Stun it for 2.5s.",
             "power": "40",
             "cost": "20",
             "type": "Physical"
           },
           {
-            "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1051100_Skill_10500490_Icon.png",
-            "name": "Pinecone Bomb",
-            "description": "Throws a flaming pinecone that bursts on impact, scattering an additional 3 pinecone fragments in all directions. Targets hit are marked with [Pinecone].",
-            "power": "38",
+            "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1051100_Skill_11200620_Icon.png",
+            "name": "Shadow Fruit Shot",
+            "description": "Hurls a Dark fruit that bursts on impact, scattering 3 extra fragments in all directions. Enemies hit are marked with [Fruit] and receive 50% less healing for 20s.",
+            "power": "45",
             "cost": "15",
             "type": "Physical"
           }
@@ -5658,7 +5715,7 @@
       "entryId": "048",
       "number": "048",
       "name": "Squashel",
-      "description": "Squashel has twin fist-like tails, giving its power a super-boost. Pinecones thrown with that force strike like cannonballs — not to be underestimated.",
+      "description": "With two fist-shaped tails, Squashel packs twice the punch. It can throw fruit hard enough to hit like a cannonball.",
       "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_10512.png",
       "elements": [
         "Fire"
@@ -5690,9 +5747,25 @@
       "skills": {
         "Combat Skills": [
           {
+            "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1051100_Skill_11200620_Icon.png",
+            "name": "Shadow Fruit Shot",
+            "description": "Hurls a Dark fruit that bursts on impact, scattering 3 extra fragments in all directions. Enemies hit are marked with [Fruit] and receive 50% less healing for 20s.",
+            "power": "45",
+            "cost": "15",
+            "type": "Physical"
+          },
+          {
+            "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1051100_Skill_10900640_Icon.png",
+            "name": "Windfruit Toss",
+            "description": "Hurls a Wind fruit that bursts on impact, scattering 3 extra fragments in all directions. Enemies hit are marked with [Fruit] and receive 60% less shields for 20s.",
+            "power": "45",
+            "cost": "15",
+            "type": "Physical"
+          },
+          {
             "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1051100_Skill_10500490_Icon.png",
-            "name": "Pinecone Bomb",
-            "description": "Throws a flaming pinecone that bursts on impact, scattering an additional 3 pinecone fragments in all directions. Targets hit are marked with [Pinecone].",
+            "name": "Fruit Shot",
+            "description": "Throws a flaming fruit that bursts on impact, scattering an additional 3 fruit fragments in all directions. Targets hit are inflicted with the Fruit Mark.",
             "power": "38",
             "cost": "15",
             "type": "Physical"
@@ -5700,15 +5773,23 @@
           {
             "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1051100_Skill_10500500_Icon.png",
             "name": "Heavy Tail Strike",
-            "description": "Throws a punch forward. If the target hit has a [Pinecone] Mark, consumes the Mark to deal 50% more damage, launch the target, and stuns it for [Stun]2.5s.",
+            "description": "Punches forward. If the target hit is marked with Fruit, consumes the mark to increase damage by 50%, launch the target, and Stun it for 2.5s.",
             "power": "40",
             "cost": "20",
             "type": "Physical"
           },
           {
+            "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1051100_Skill_10500490_Icon.png",
+            "name": "Emberfruit Toss",
+            "description": "Hurl a Fire fruit that explodes on impact, marking nearby enemies with Fruit. It leaves a burning area that deals continuous damage and inflicts Fire Debuff.",
+            "power": "65",
+            "cost": "15",
+            "type": "Physical"
+          },
+          {
             "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1051200_Skill_10500510_Icon.png",
             "name": "Blazing Fist Barrage",
-            "description": "Throws a two-hit punch forward. If the target hit carries the Pinecone mark, consumes the mark and empowers the next basic attack into [Punch Rush].[Punch Rush]: Continuously throws punches forward, dealing damage equal to 60 Might.",
+            "description": "Throws a two-hit punch forward. If the target hit carries the Fruit mark, consumes the mark and empowers the next basic attack into Punch Rush.Punch Rush: Continuously throws punches forward, dealing damage equal to 60 Might.",
             "power": "85",
             "cost": "30",
             "type": "Physical"
@@ -6495,7 +6576,7 @@
           {
             "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1019400_Skill_11300110_Icon.png",
             "name": "Prismana Slam",
-            "description": "Strikes the target with a shell. If near a water environment, absorbs water to expand the damage range, deals additional damage equal to {0}% Might, and gains [Super Armor] for 5s.",
+            "description": "Strikes the target with a shell. If near a water environment, absorbs water to expand the damage range, deals additional damage equal to 45% Might, and gains [Super Armor] for 5s.",
             "power": "47",
             "cost": "15",
             "type": "Physical"
@@ -6511,7 +6592,7 @@
           {
             "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1019400_Skill_10400270_Icon.png",
             "name": "Thunder Slam",
-            "description": "Throws a shell at a target to deal damage. If near water terrain, absorbs water to expand the hit area and deal {0}% extra damage.",
+            "description": "Throws a shell at a target to deal damage. If near water terrain, absorbs water to expand the hit area and deal 70% extra damage.",
             "power": "47",
             "cost": "20",
             "type": "Physical"
@@ -6537,7 +6618,7 @@
           {
             "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1019400_Skill_10300150_Icon.png",
             "name": "Torrent Blade",
-            "description": "Performs a wide-area slash. If near a water environment, absorbs water to greatly increase the slash range, deal additional damage equal to {0}% Might, and increase basic attack range after the slash for {1}s.",
+            "description": "Performs a wide-area slash. If near a water environment, absorbs water to greatly increase the slash range, deal additional damage equal to 30% Might, and increase basic attack range after the slash for 6s.",
             "power": "160",
             "cost": null,
             "type": "Physical"
@@ -7465,7 +7546,7 @@
           {
             "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1002700_Skill_11200202_Icon.png",
             "name": "Bouncy Sling",
-            "description": "Charges up in place and launches itself forward, dealing damage to the target hit and increasing its BREAK damage taken by 15% for 15s. If other targets are nearby after the hit, it ricochets to them up to {4} times. It can also ricochet to allies.",
+            "description": "Charges up in place and launches itself forward, dealing damage to the target hit and increasing its BREAK damage taken by 15% for 15s. If other targets are nearby after the hit, it ricochets to them up to 10 times. It can also ricochet to allies.",
             "power": "55",
             "cost": "20",
             "type": "Physical"
@@ -9106,7 +9187,7 @@
           {
             "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1014300_Skill_10400100_Icon.png",
             "name": "Swift Retreat",
-            "description": "Quickly retreats, leaving behind a jellyfish clone that releases a Lightning Discharge to attack targets and slow them by 15% for 10s.",
+            "description": "Quickly retreats, leaving behind an electric jellyfish that uses Lightning Discharge that strike targets and slow them by 15% for 10s.",
             "power": "53",
             "cost": "20",
             "type": "Magic"
@@ -9213,7 +9294,7 @@
           {
             "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1014300_Skill_10400100_Icon.png",
             "name": "Swift Retreat",
-            "description": "Quickly retreats, leaving behind a jellyfish clone that releases a Lightning Discharge to attack targets and slow them by 15% for 10s.",
+            "description": "Quickly retreats, leaving behind an electric jellyfish that uses Lightning Discharge that strike targets and slow them by 15% for 10s.",
             "power": "53",
             "cost": "20",
             "type": "Magic"
@@ -10008,7 +10089,7 @@
           {
             "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1033300_Skill_10500410_Icon.png",
             "name": "Inspiration",
-            "description": "Ignites flames to inspire the whole team, increasing team Fire Damage by 15% for 12s.",
+            "description": "Ignites flames to inspire the whole party, increasing party Fire Damage by 15% for 12s.",
             "power": "0",
             "cost": null,
             "type": "Support"
@@ -10016,7 +10097,7 @@
           {
             "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/6999300_Skill_10500590_Icon.png",
             "name": "Treat Feed",
-            "description": "Pulls out food to heal the team for 8% of the Sparkelf’s HP. If the unit’s HP is below 50%/25%, instead heals them for 12%/16% of the Sparkelf’s HP.",
+            "description": "Pulls out food to heal the party for 8% of the Sparkelf’s HP. If the unit’s HP is below 50%/25%, instead heals them for 12%/16% of the Sparkelf’s HP.",
             "power": "0",
             "cost": "30",
             "type": "Support"
@@ -10325,6 +10406,1613 @@
       "dataPending": true
     },
     {
+      "slug": "reefish",
+      "entryId": "083",
+      "number": "083",
+      "name": "Reefish",
+      "description": "They burrow underground to camouflage as coral and bite any prey that comes near. However, they sometimes get impatient and peek around.",
+      "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_10381.png",
+      "elements": [
+        "Rock",
+        "Water"
+      ],
+      "role": "REGEN",
+      "stage": "Lumin",
+      "gender": [],
+      "baseStats": {
+        "hp": null,
+        "physicalAttack": null,
+        "magicAttack": null,
+        "physicalDefense": null,
+        "magicDefense": null,
+        "haste": null,
+        "total": null
+      },
+      "images": {
+        "male": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_10381.png",
+        "female": "",
+        "noGender": "",
+        "illustration": "",
+        "background": ""
+      },
+      "mobility": null,
+      "traits": [],
+      "skills": {},
+      "evolution": null,
+      "habitats": [],
+      "resonanceTraining": [],
+      "dataPending": true
+    },
+    {
+      "slug": "coraliz",
+      "entryId": "084",
+      "number": "084",
+      "name": "Coraliz",
+      "description": "They love to bury themselves in sand, mimicking coral clumps. They use the glow of the coral on their head and back to lure creatures for a surprise attack.",
+      "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_10383.png",
+      "elements": [
+        "Rock",
+        "Water"
+      ],
+      "role": "REGEN",
+      "stage": "Nova",
+      "gender": [],
+      "baseStats": {
+        "hp": null,
+        "physicalAttack": null,
+        "magicAttack": null,
+        "physicalDefense": null,
+        "magicDefense": null,
+        "haste": null,
+        "total": null
+      },
+      "images": {
+        "male": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_10383.png",
+        "female": "",
+        "noGender": "",
+        "illustration": "",
+        "background": ""
+      },
+      "mobility": null,
+      "traits": [],
+      "skills": {},
+      "evolution": null,
+      "habitats": [],
+      "resonanceTraining": [],
+      "dataPending": true
+    },
+    {
+      "slug": "hypnowl",
+      "entryId": "085",
+      "number": "085",
+      "name": "Hypnowl",
+      "description": "Keen-eared, it can pick up every tiny sound around it. The moment it senses an intruder, it locks on with its big eyes, then unleashes hypnotic waves to confuse its target.",
+      "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_10571.png",
+      "elements": [
+        "Wind"
+      ],
+      "role": "REGEN",
+      "stage": "Lumin",
+      "gender": [],
+      "baseStats": {
+        "hp": null,
+        "physicalAttack": null,
+        "magicAttack": null,
+        "physicalDefense": null,
+        "magicDefense": null,
+        "haste": null,
+        "total": null
+      },
+      "images": {
+        "male": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_10571.png",
+        "female": "",
+        "noGender": "",
+        "illustration": "",
+        "background": ""
+      },
+      "mobility": null,
+      "traits": [],
+      "skills": {},
+      "evolution": null,
+      "habitats": [],
+      "resonanceTraining": [],
+      "dataPending": true
+    },
+    {
+      "slug": "mesmerowl",
+      "entryId": "086",
+      "number": "086",
+      "name": "Mesmerowl",
+      "description": "Mesmerowl beats its ear-feather wings as it patrols its territory at low altitude. When it unleashes hypnotic waves, its glowing tail tuft swings like a pendulum, leaving its opponent even more dazed.",
+      "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_10573.png",
+      "elements": [
+        "Wind"
+      ],
+      "role": "REGEN",
+      "stage": "Nova",
+      "gender": [],
+      "baseStats": {
+        "hp": null,
+        "physicalAttack": null,
+        "magicAttack": null,
+        "physicalDefense": null,
+        "magicDefense": null,
+        "haste": null,
+        "total": null
+      },
+      "images": {
+        "male": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_10573.png",
+        "female": "",
+        "noGender": "",
+        "illustration": "",
+        "background": ""
+      },
+      "mobility": null,
+      "traits": [],
+      "skills": {},
+      "evolution": null,
+      "habitats": [],
+      "resonanceTraining": [],
+      "dataPending": true
+    },
+    {
+      "slug": "dewlop",
+      "entryId": "087",
+      "number": "087",
+      "name": "Dewlop",
+      "description": "Under the influence of the surging Water element within the waterfall, the Water flowing through Dewlop turns turbulent too—its tiny body roiling with the power of a raging current.",
+      "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_1065101.png",
+      "elements": [
+        "Water"
+      ],
+      "role": "SUPPORT",
+      "stage": "Lumin",
+      "gender": [],
+      "baseStats": {
+        "hp": null,
+        "physicalAttack": null,
+        "magicAttack": null,
+        "physicalDefense": null,
+        "magicDefense": null,
+        "haste": null,
+        "total": null
+      },
+      "images": {
+        "male": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_1065101.png",
+        "female": "",
+        "noGender": "",
+        "illustration": "",
+        "background": ""
+      },
+      "mobility": null,
+      "traits": [],
+      "skills": {},
+      "evolution": null,
+      "habitats": [],
+      "resonanceTraining": [],
+      "dataPending": true
+    },
+    {
+      "slug": "dewple",
+      "entryId": "088",
+      "number": "088",
+      "name": "Dewple",
+      "description": "Made up of multiple Dewlops, Dewple’s individuals may drift apart now and then, but they never truly separate—always moving in sync as they follow the largest one.",
+      "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_10653.png",
+      "elements": [
+        "Water"
+      ],
+      "role": "SUPPORT",
+      "stage": "Nova",
+      "gender": [],
+      "baseStats": {
+        "hp": null,
+        "physicalAttack": null,
+        "magicAttack": null,
+        "physicalDefense": null,
+        "magicDefense": null,
+        "haste": null,
+        "total": null
+      },
+      "images": {
+        "male": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_10653.png",
+        "female": "",
+        "noGender": "",
+        "illustration": "",
+        "background": ""
+      },
+      "mobility": null,
+      "traits": [],
+      "skills": {},
+      "evolution": null,
+      "habitats": [],
+      "resonanceTraining": [],
+      "dataPending": true
+    },
+    {
+      "slug": "coinwisp",
+      "entryId": "089",
+      "number": "089",
+      "name": "Coinwisp",
+      "description": "Coinwisp’s cap looks just like an oversized gold coin. It often hides inside, mischievously luring other creatures into chasing it. When danger strikes, it flings its cap to confuse its opponent, then slips away.",
+      "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_10631.png",
+      "elements": [
+        "Dark"
+      ],
+      "role": "REGEN",
+      "stage": "Lumin",
+      "gender": [],
+      "baseStats": {
+        "hp": null,
+        "physicalAttack": null,
+        "magicAttack": null,
+        "physicalDefense": null,
+        "magicDefense": null,
+        "haste": null,
+        "total": null
+      },
+      "images": {
+        "male": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_10631.png",
+        "female": "",
+        "noGender": "",
+        "illustration": "",
+        "background": ""
+      },
+      "mobility": null,
+      "traits": [],
+      "skills": {},
+      "evolution": null,
+      "habitats": [],
+      "resonanceTraining": [],
+      "dataPending": true
+    },
+    {
+      "slug": "pouchwisp",
+      "entryId": "090",
+      "number": "090",
+      "name": "Pouchwisp",
+      "description": "Prismatic Energy is drawn into Pouchwisp’s belly. As that abundant energy condenses into dazzling crystals, elegant gold patterns bloom across its body. Even the Pennywisps living on it glow with a brilliant golden radiance.",
+      "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_1063303.png",
+      "elements": [
+        "Dark"
+      ],
+      "role": "REGEN",
+      "stage": "Nova",
+      "gender": [],
+      "baseStats": {
+        "hp": null,
+        "physicalAttack": null,
+        "magicAttack": null,
+        "physicalDefense": null,
+        "magicDefense": null,
+        "haste": null,
+        "total": null
+      },
+      "images": {
+        "male": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_1063303.png",
+        "female": "",
+        "noGender": "",
+        "illustration": "",
+        "background": ""
+      },
+      "mobility": null,
+      "traits": [],
+      "skills": {},
+      "evolution": null,
+      "habitats": [],
+      "resonanceTraining": [],
+      "dataPending": true
+    },
+    {
+      "slug": "bubbeep",
+      "entryId": "091",
+      "number": "091",
+      "name": "Bubbeep",
+      "description": "It stretches its leafy feathers with lazy ease, always chewing away as it turns algae and slime into floating bubbles. One light hop, and off it drifts, riding the bubbles like a little boat in the breeze.",
+      "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_10581.png",
+      "elements": [
+        "Grass",
+        "Water"
+      ],
+      "role": "HEAL",
+      "stage": "Lumin",
+      "gender": [],
+      "baseStats": {
+        "hp": null,
+        "physicalAttack": null,
+        "magicAttack": null,
+        "physicalDefense": null,
+        "magicDefense": null,
+        "haste": null,
+        "total": null
+      },
+      "images": {
+        "male": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_10581.png",
+        "female": "",
+        "noGender": "",
+        "illustration": "",
+        "background": ""
+      },
+      "mobility": null,
+      "traits": [],
+      "skills": {},
+      "evolution": null,
+      "habitats": [],
+      "resonanceTraining": [],
+      "dataPending": true
+    },
+    {
+      "slug": "glameep",
+      "entryId": "092",
+      "number": "092",
+      "name": "Glameep",
+      "description": "Prismana has transformed Glameep’s leaf-feathers into something clear and glass-like, while the golden branch on its head has grown into a crown, as if nature itself had chosen to bless it.",
+      "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_1058301.png",
+      "elements": [
+        "Dark",
+        "Grass"
+      ],
+      "role": "HEAL",
+      "stage": "Nova",
+      "gender": [],
+      "baseStats": {
+        "hp": null,
+        "physicalAttack": null,
+        "magicAttack": null,
+        "physicalDefense": null,
+        "magicDefense": null,
+        "haste": null,
+        "total": null
+      },
+      "images": {
+        "male": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_1058301.png",
+        "female": "",
+        "noGender": "",
+        "illustration": "",
+        "background": ""
+      },
+      "mobility": null,
+      "traits": [],
+      "skills": {},
+      "evolution": null,
+      "habitats": [],
+      "resonanceTraining": [],
+      "dataPending": true
+    },
+    {
+      "slug": "popapus",
+      "entryId": "093",
+      "number": "093",
+      "name": "Popapus",
+      "description": "It loves collecting colorful bubbles. They bob and sway inside its air sac as it moves, and when inspiration strikes, it uses them to doodle strange little wonders in the air.",
+      "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_10621.png",
+      "elements": [
+        "Water"
+      ],
+      "role": "DPS",
+      "stage": "Lumin",
+      "gender": [],
+      "baseStats": {
+        "hp": null,
+        "physicalAttack": null,
+        "magicAttack": null,
+        "physicalDefense": null,
+        "magicDefense": null,
+        "haste": null,
+        "total": null
+      },
+      "images": {
+        "male": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_10621.png",
+        "female": "",
+        "noGender": "",
+        "illustration": "",
+        "background": ""
+      },
+      "mobility": null,
+      "traits": [],
+      "skills": {},
+      "evolution": null,
+      "habitats": [],
+      "resonanceTraining": [],
+      "dataPending": true
+    },
+    {
+      "slug": "gachapus",
+      "entryId": "094",
+      "number": "094",
+      "name": "Gachapus",
+      "description": "With a quick tap from its nimble tentacles, it can launch all kinds of capsule bubbles from its head. No one knows what will pop out next, a delightful surprise or a complete accident.",
+      "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_10623.png",
+      "elements": [
+        "Water"
+      ],
+      "role": "DPS",
+      "stage": "Nova",
+      "gender": [],
+      "baseStats": {
+        "hp": null,
+        "physicalAttack": null,
+        "magicAttack": null,
+        "physicalDefense": null,
+        "magicDefense": null,
+        "haste": null,
+        "total": null
+      },
+      "images": {
+        "male": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_10623.png",
+        "female": "",
+        "noGender": "",
+        "illustration": "",
+        "background": ""
+      },
+      "mobility": null,
+      "traits": [],
+      "skills": {},
+      "evolution": null,
+      "habitats": [],
+      "resonanceTraining": [],
+      "dataPending": true
+    },
+    {
+      "slug": "sugarfish",
+      "entryId": "095",
+      "number": "095",
+      "name": "Sugarfish",
+      "description": "Sugarfish likes to stay in the shade, but once it’s out in the sun, it secretes slime to protect its fragile skin, making it look like it’s melting.",
+      "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_10591.png",
+      "elements": [
+        "Ice"
+      ],
+      "role": "REGEN",
+      "stage": "Lumin",
+      "gender": [],
+      "baseStats": {
+        "hp": null,
+        "physicalAttack": null,
+        "magicAttack": null,
+        "physicalDefense": null,
+        "magicDefense": null,
+        "haste": null,
+        "total": null
+      },
+      "images": {
+        "male": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_10591.png",
+        "female": "",
+        "noGender": "",
+        "illustration": "",
+        "background": ""
+      },
+      "mobility": null,
+      "traits": [],
+      "skills": {},
+      "evolution": null,
+      "habitats": [],
+      "resonanceTraining": [],
+      "dataPending": true
+    },
+    {
+      "slug": "sugarslime",
+      "entryId": "096",
+      "number": "096",
+      "name": "Sugarslime",
+      "description": "Sugarslime is naturally warm and outgoing. It loves to scoop up slime in the shell it carries and share it with other Aniimo, but its odd looks often scare them off. Luckily, it’s so forgetful that the gloom fades fast.",
+      "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_10593.png",
+      "elements": [
+        "Ice"
+      ],
+      "role": "REGEN",
+      "stage": "Nova",
+      "gender": [],
+      "baseStats": {
+        "hp": null,
+        "physicalAttack": null,
+        "magicAttack": null,
+        "physicalDefense": null,
+        "magicDefense": null,
+        "haste": null,
+        "total": null
+      },
+      "images": {
+        "male": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_10593.png",
+        "female": "",
+        "noGender": "",
+        "illustration": "",
+        "background": ""
+      },
+      "mobility": null,
+      "traits": [],
+      "skills": {},
+      "evolution": null,
+      "habitats": [],
+      "resonanceTraining": [],
+      "dataPending": true
+    },
+    {
+      "slug": "sugartini",
+      "entryId": "097",
+      "number": "097",
+      "name": "Sugartini",
+      "description": "Sugartini is all about appearances. To avoid messing up its carefully styled look, it keeps up a graceful demeanor at all times. But if you point out that its \"bangs\" are actually its nose, it instantly flies into a rage.",
+      "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_10594.png",
+      "elements": [
+        "Ice"
+      ],
+      "role": "SUPPORT",
+      "stage": "Nova",
+      "gender": [],
+      "baseStats": {
+        "hp": null,
+        "physicalAttack": null,
+        "magicAttack": null,
+        "physicalDefense": null,
+        "magicDefense": null,
+        "haste": null,
+        "total": null
+      },
+      "images": {
+        "male": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_10594.png",
+        "female": "",
+        "noGender": "",
+        "illustration": "",
+        "background": ""
+      },
+      "mobility": null,
+      "traits": [],
+      "skills": {},
+      "evolution": null,
+      "habitats": [],
+      "resonanceTraining": [],
+      "dataPending": true
+    },
+    {
+      "slug": "lilipole",
+      "entryId": "098",
+      "number": "098",
+      "name": "Lilipole",
+      "description": "Lively and mischievous, Lilipole loves to swish its long leaf-like tail and play around in the water. Whether it’s one of its own kind or a passing Aniimo, someone’s always getting splashed by its sudden spray.",
+      "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_10541.png",
+      "elements": [
+        "Water"
+      ],
+      "role": "BREAK",
+      "stage": "Lumin",
+      "gender": [],
+      "baseStats": {
+        "hp": null,
+        "physicalAttack": null,
+        "magicAttack": null,
+        "physicalDefense": null,
+        "magicDefense": null,
+        "haste": null,
+        "total": null
+      },
+      "images": {
+        "male": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_10541.png",
+        "female": "",
+        "noGender": "",
+        "illustration": "",
+        "background": ""
+      },
+      "mobility": null,
+      "traits": [],
+      "skills": {},
+      "evolution": null,
+      "habitats": [],
+      "resonanceTraining": [],
+      "dataPending": true
+    },
+    {
+      "slug": "scrubbit",
+      "entryId": "099",
+      "number": "099",
+      "name": "Scrubbit",
+      "description": "Scrubbit was born in a pond lit by Prismana Flow. With a crown of autumn leaves, a red maple cape, and gold patterns down its sides, it looks every bit the little prince.",
+      "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_1054304.png",
+      "elements": [
+        "Holy",
+        "Water"
+      ],
+      "role": "BREAK",
+      "stage": "Nova",
+      "gender": [],
+      "baseStats": {
+        "hp": null,
+        "physicalAttack": null,
+        "magicAttack": null,
+        "physicalDefense": null,
+        "magicDefense": null,
+        "haste": null,
+        "total": null
+      },
+      "images": {
+        "male": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_1054304.png",
+        "female": "",
+        "noGender": "",
+        "illustration": "",
+        "background": ""
+      },
+      "mobility": null,
+      "traits": [],
+      "skills": {},
+      "evolution": null,
+      "habitats": [],
+      "resonanceTraining": [],
+      "dataPending": true
+    },
+    {
+      "slug": "salabask",
+      "entryId": "100",
+      "number": "100",
+      "name": "Salabask",
+      "description": "Salabask’s head looks like a piece of driftwood covered in moss. It loves soaking in the water with only its head above the surface, basking in the sun. Sometimes other Aniimo mistake it for a floating plank to cross the river, and one careless step can knock it out cold.",
+      "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_10601.png",
+      "elements": [
+        "Grass",
+        "Water"
+      ],
+      "role": "SUPPORT",
+      "stage": "Lumin",
+      "gender": [],
+      "baseStats": {
+        "hp": null,
+        "physicalAttack": null,
+        "magicAttack": null,
+        "physicalDefense": null,
+        "magicDefense": null,
+        "haste": null,
+        "total": null
+      },
+      "images": {
+        "male": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_10601.png",
+        "female": "",
+        "noGender": "",
+        "illustration": "",
+        "background": ""
+      },
+      "mobility": null,
+      "traits": [],
+      "skills": {},
+      "evolution": null,
+      "habitats": [],
+      "resonanceTraining": [],
+      "dataPending": true
+    },
+    {
+      "slug": "crocobask",
+      "entryId": "101",
+      "number": "101",
+      "name": "Crocobask",
+      "description": "It loves to float motionless on the river’s surface, soaking up the sun, and doesn’t mind being used like driftwood to step across. Just don’t stand on its back too long. It might suddenly flip over.",
+      "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_10603.png",
+      "elements": [
+        "Grass",
+        "Water"
+      ],
+      "role": "SUPPORT",
+      "stage": "Nova",
+      "gender": [],
+      "baseStats": {
+        "hp": null,
+        "physicalAttack": null,
+        "magicAttack": null,
+        "physicalDefense": null,
+        "magicDefense": null,
+        "haste": null,
+        "total": null
+      },
+      "images": {
+        "male": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_10603.png",
+        "female": "",
+        "noGender": "",
+        "illustration": "",
+        "background": ""
+      },
+      "mobility": null,
+      "traits": [],
+      "skills": {},
+      "evolution": null,
+      "habitats": [],
+      "resonanceTraining": [],
+      "dataPending": true
+    },
+    {
+      "slug": "puffby",
+      "entryId": "102",
+      "number": "102",
+      "name": "Puffby",
+      "description": "It flits busily through the night, gathering pollen from glowing plants and carefully rolling it into pretty pollen balls to bring back to the hive. When danger strikes, it swings the pollen ball like a weapon to bash its enemies.",
+      "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_10611.png",
+      "elements": [
+        "Wind"
+      ],
+      "role": "BREAK",
+      "stage": "Lumin",
+      "gender": [],
+      "baseStats": {
+        "hp": null,
+        "physicalAttack": null,
+        "magicAttack": null,
+        "physicalDefense": null,
+        "magicDefense": null,
+        "haste": null,
+        "total": null
+      },
+      "images": {
+        "male": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_10611.png",
+        "female": "",
+        "noGender": "",
+        "illustration": "",
+        "background": ""
+      },
+      "mobility": null,
+      "traits": [],
+      "skills": {},
+      "evolution": null,
+      "habitats": [],
+      "resonanceTraining": [],
+      "dataPending": true
+    },
+    {
+      "slug": "buffby",
+      "entryId": "103",
+      "number": "103",
+      "name": "Buffby",
+      "description": "A burly powerhouse with exceptional strength but none of the brute attitude, it’s gentle at heart and meticulous in action. It patrols tirelessly around the hive, day and night, protecting the swarm.",
+      "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_10613.png",
+      "elements": [
+        "Wind"
+      ],
+      "role": "BREAK",
+      "stage": "Nova",
+      "gender": [],
+      "baseStats": {
+        "hp": null,
+        "physicalAttack": null,
+        "magicAttack": null,
+        "physicalDefense": null,
+        "magicDefense": null,
+        "haste": null,
+        "total": null
+      },
+      "images": {
+        "male": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_10613.png",
+        "female": "",
+        "noGender": "",
+        "illustration": "",
+        "background": ""
+      },
+      "mobility": null,
+      "traits": [],
+      "skills": {},
+      "evolution": null,
+      "habitats": [],
+      "resonanceTraining": [],
+      "dataPending": true
+    },
+    {
+      "slug": "royalby",
+      "entryId": "104",
+      "number": "104",
+      "name": "Royalby",
+      "description": "It feeds on nectar steeped in Prismana, while Prismana-dusted pollen drifts down from its crown. Graceful wings trail behind the queen, and its floral raiment, blooming in Prismana, shimmers with opulent radiance.",
+      "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_1061403.png",
+      "elements": [
+        "Holy",
+        "Wind"
+      ],
+      "role": "REGEN",
+      "stage": "Nova",
+      "gender": [],
+      "baseStats": {
+        "hp": null,
+        "physicalAttack": null,
+        "magicAttack": null,
+        "physicalDefense": null,
+        "magicDefense": null,
+        "haste": null,
+        "total": null
+      },
+      "images": {
+        "male": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_1061403.png",
+        "female": "",
+        "noGender": "",
+        "illustration": "",
+        "background": ""
+      },
+      "mobility": null,
+      "traits": [],
+      "skills": {},
+      "evolution": null,
+      "habitats": [],
+      "resonanceTraining": [],
+      "dataPending": true
+    },
+    {
+      "slug": "saws",
+      "entryId": "105",
+      "number": "105",
+      "name": "Saws",
+      "description": "The wave-splitting Saws is crazy about chasing creatures through the water. When it dashes, its serrated dorsal fin can quickly slice through anything in the raging current that gets in its way.",
+      "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_10391.png",
+      "elements": [
+        "Water"
+      ],
+      "role": "DPS",
+      "stage": "Lumin",
+      "gender": [],
+      "baseStats": {
+        "hp": null,
+        "physicalAttack": null,
+        "magicAttack": null,
+        "physicalDefense": null,
+        "magicDefense": null,
+        "haste": null,
+        "total": null
+      },
+      "images": {
+        "male": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_10391.png",
+        "female": "",
+        "noGender": "",
+        "illustration": "",
+        "background": ""
+      },
+      "mobility": null,
+      "traits": [],
+      "skills": {},
+      "evolution": null,
+      "habitats": [],
+      "resonanceTraining": [],
+      "dataPending": true
+    },
+    {
+      "slug": "whirlbite",
+      "entryId": "106",
+      "number": "106",
+      "name": "Whirlbite",
+      "description": "A ferocious hunter that treats its extendable lower jaw as a weapon, it cruises between the shadows of the waves. The moment its grim dorsal fin breaks the surface, its prey has nowhere left to run.",
+      "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_10393.png",
+      "elements": [
+        "Water"
+      ],
+      "role": "DPS",
+      "stage": "Nova",
+      "gender": [],
+      "baseStats": {
+        "hp": null,
+        "physicalAttack": null,
+        "magicAttack": null,
+        "physicalDefense": null,
+        "magicDefense": null,
+        "haste": null,
+        "total": null
+      },
+      "images": {
+        "male": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_10393.png",
+        "female": "",
+        "noGender": "",
+        "illustration": "",
+        "background": ""
+      },
+      "mobility": null,
+      "traits": [],
+      "skills": {},
+      "evolution": null,
+      "habitats": [],
+      "resonanceTraining": [],
+      "dataPending": true
+    },
+    {
+      "slug": "prawnch",
+      "entryId": "107",
+      "number": "107",
+      "name": "Prawnch",
+      "description": "Prawnch trains hard in the rapids, raising its claw-fists high and picking fights with every opponent in sight. It even treats passing creatures as imaginary enemies. The more it gets ignored, the more it itches to throw down.",
+      "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_10401.png",
+      "elements": [
+        "Ice"
+      ],
+      "role": "BREAK",
+      "stage": "Lumin",
+      "gender": [],
+      "baseStats": {
+        "hp": null,
+        "physicalAttack": null,
+        "magicAttack": null,
+        "physicalDefense": null,
+        "magicDefense": null,
+        "haste": null,
+        "total": null
+      },
+      "images": {
+        "male": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_10401.png",
+        "female": "",
+        "noGender": "",
+        "illustration": "",
+        "background": ""
+      },
+      "mobility": null,
+      "traits": [],
+      "skills": {},
+      "evolution": null,
+      "habitats": [],
+      "resonanceTraining": [],
+      "dataPending": true
+    },
+    {
+      "slug": "jabster",
+      "entryId": "108",
+      "number": "108",
+      "name": "Jabster",
+      "description": "A master of all kinds of boxing combos, it constantly hones its techniques. With head-bobs and tail-wags as feints to confuse its opponent, it then ricochets its claw-fist forward for a fight-ending blow.",
+      "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_10403.png",
+      "elements": [
+        "Dark",
+        "Ice"
+      ],
+      "role": "BREAK",
+      "stage": "Nova",
+      "gender": [],
+      "baseStats": {
+        "hp": null,
+        "physicalAttack": null,
+        "magicAttack": null,
+        "physicalDefense": null,
+        "magicDefense": null,
+        "haste": null,
+        "total": null
+      },
+      "images": {
+        "male": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_10403.png",
+        "female": "",
+        "noGender": "",
+        "illustration": "",
+        "background": ""
+      },
+      "mobility": null,
+      "traits": [],
+      "skills": {},
+      "evolution": null,
+      "habitats": [],
+      "resonanceTraining": [],
+      "dataPending": true
+    },
+    {
+      "slug": "jeglid",
+      "entryId": "109",
+      "number": "109",
+      "name": "Jeglid",
+      "description": "As Jeglid bursts from the water’s surface, the flying fins on either side blast out stored water with force, launching it into the air for a glide. Its form is especially agile and strong.",
+      "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_10691.png",
+      "elements": [
+        "Water"
+      ],
+      "role": "BREAK",
+      "stage": "Lumin",
+      "gender": [],
+      "baseStats": {
+        "hp": null,
+        "physicalAttack": null,
+        "magicAttack": null,
+        "physicalDefense": null,
+        "magicDefense": null,
+        "haste": null,
+        "total": null
+      },
+      "images": {
+        "male": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_10691.png",
+        "female": "",
+        "noGender": "",
+        "illustration": "",
+        "background": ""
+      },
+      "mobility": null,
+      "traits": [],
+      "skills": {},
+      "evolution": null,
+      "habitats": [],
+      "resonanceTraining": [],
+      "dataPending": true
+    },
+    {
+      "slug": "jeburst",
+      "entryId": "110",
+      "number": "110",
+      "name": "Jeburst",
+      "description": "Influenced by Prismatic Energy, Jeburst’s wings shift into tranquil, deep starry-sky hues. It beats its wings and flies against the current toward even higher peaks, leaping into the far end where the seas of stars converge.",
+      "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_1069301.png",
+      "elements": [
+        "Dark",
+        "Water"
+      ],
+      "role": "BREAK",
+      "stage": "Nova",
+      "gender": [],
+      "baseStats": {
+        "hp": null,
+        "physicalAttack": null,
+        "magicAttack": null,
+        "physicalDefense": null,
+        "magicDefense": null,
+        "haste": null,
+        "total": null
+      },
+      "images": {
+        "male": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_1069301.png",
+        "female": "",
+        "noGender": "",
+        "illustration": "",
+        "background": ""
+      },
+      "mobility": null,
+      "traits": [],
+      "skills": {},
+      "evolution": null,
+      "habitats": [],
+      "resonanceTraining": [],
+      "dataPending": true
+    },
+    {
+      "slug": "ekrim",
+      "entryId": "111",
+      "number": "111",
+      "name": "Ekrim",
+      "description": "Under the influence of iridescent energy, Ekrim grows razor-sharp bony spurs at its wing joints, and its tail-tip turns into a scythe-like blade. It darts through the night at will, snatching every hidden treasure from the shadows.",
+      "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_1044403.png",
+      "elements": [
+        "Fire",
+        "Dark"
+      ],
+      "role": "BREAK",
+      "stage": "Nova",
+      "gender": [],
+      "baseStats": {
+        "hp": null,
+        "physicalAttack": null,
+        "magicAttack": null,
+        "physicalDefense": null,
+        "magicDefense": null,
+        "haste": null,
+        "total": null
+      },
+      "images": {
+        "male": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_1044403.png",
+        "female": "",
+        "noGender": "",
+        "illustration": "",
+        "background": ""
+      },
+      "mobility": null,
+      "traits": [],
+      "skills": {},
+      "evolution": null,
+      "habitats": [],
+      "resonanceTraining": [],
+      "dataPending": true
+    },
+    {
+      "slug": "malangel",
+      "entryId": "112",
+      "number": "112",
+      "name": "Malangel",
+      "description": "It hides behind a cheerful smile to sneak up on its target, then drops the act the moment it enters combat, baring fangs poised to strike.",
+      "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_10421.png",
+      "elements": [
+        "Ice"
+      ],
+      "role": "BREAK",
+      "stage": "Lumin",
+      "gender": [],
+      "baseStats": {
+        "hp": null,
+        "physicalAttack": null,
+        "magicAttack": null,
+        "physicalDefense": null,
+        "magicDefense": null,
+        "haste": null,
+        "total": null
+      },
+      "images": {
+        "male": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_10421.png",
+        "female": "",
+        "noGender": "",
+        "illustration": "",
+        "background": ""
+      },
+      "mobility": null,
+      "traits": [],
+      "skills": {},
+      "evolution": null,
+      "habitats": [],
+      "resonanceTraining": [],
+      "dataPending": true
+    },
+    {
+      "slug": "malevsera",
+      "entryId": "113",
+      "number": "113",
+      "name": "Malevsera",
+      "description": "Prismana energy gives Malevsera an angelic glow. Each beat of its wings sheds a soft, soothing light. Only beneath that glow, it seems as sly as ever.",
+      "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_1042302.png",
+      "elements": [
+        "Holy",
+        "Ice"
+      ],
+      "role": "BREAK",
+      "stage": "Nova",
+      "gender": [],
+      "baseStats": {
+        "hp": null,
+        "physicalAttack": null,
+        "magicAttack": null,
+        "physicalDefense": null,
+        "magicDefense": null,
+        "haste": null,
+        "total": null
+      },
+      "images": {
+        "male": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_1042302.png",
+        "female": "",
+        "noGender": "",
+        "illustration": "",
+        "background": ""
+      },
+      "mobility": null,
+      "traits": [],
+      "skills": {},
+      "evolution": null,
+      "habitats": [],
+      "resonanceTraining": [],
+      "dataPending": true
+    },
+    {
+      "slug": "cheekie",
+      "entryId": "114",
+      "number": "114",
+      "name": "Cheekie",
+      "description": "People often mistake the circles on their cheeks for eyes. They love to gather in groups on the shore, feeling at ease when they huddle together with their companions.",
+      "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_10461.png",
+      "elements": [
+        "Ice"
+      ],
+      "role": "REGEN",
+      "stage": "Lumin",
+      "gender": [],
+      "baseStats": {
+        "hp": null,
+        "physicalAttack": null,
+        "magicAttack": null,
+        "physicalDefense": null,
+        "magicDefense": null,
+        "haste": null,
+        "total": null
+      },
+      "images": {
+        "male": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_10461.png",
+        "female": "",
+        "noGender": "",
+        "illustration": "",
+        "background": ""
+      },
+      "mobility": null,
+      "traits": [],
+      "skills": {},
+      "evolution": null,
+      "habitats": [],
+      "resonanceTraining": [],
+      "dataPending": true
+    },
+    {
+      "slug": "wavwal",
+      "entryId": "115",
+      "number": "115",
+      "name": "Wavwal",
+      "description": "A Wavwal’s thick, rough coat keeps out the worst of the cold. Massive as a boulder, Wavwal stands firm even in a howling storm.",
+      "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_1046301.png",
+      "elements": [
+        "Rock",
+        "Ice"
+      ],
+      "role": "REGEN",
+      "stage": "Nova",
+      "gender": [],
+      "baseStats": {
+        "hp": null,
+        "physicalAttack": null,
+        "magicAttack": null,
+        "physicalDefense": null,
+        "magicDefense": null,
+        "haste": null,
+        "total": null
+      },
+      "images": {
+        "male": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_1046301.png",
+        "female": "",
+        "noGender": "",
+        "illustration": "",
+        "background": ""
+      },
+      "mobility": null,
+      "traits": [],
+      "skills": {},
+      "evolution": null,
+      "habitats": [],
+      "resonanceTraining": [],
+      "dataPending": true
+    },
+    {
+      "slug": "tempecho",
+      "entryId": "116",
+      "number": "116",
+      "name": "Tempecho",
+      "description": "Ancient Tempecho have returned to Sunset Shoals. The spirals on their shells look like ocean currents. Their antennae sway with the tide, and each tip has developed a pattern like a tiny whirlpool.",
+      "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_1064101.png",
+      "elements": [
+        "Water"
+      ],
+      "role": "REGEN",
+      "stage": "Lumin",
+      "gender": [],
+      "baseStats": {
+        "hp": null,
+        "physicalAttack": null,
+        "magicAttack": null,
+        "physicalDefense": null,
+        "magicDefense": null,
+        "haste": null,
+        "total": null
+      },
+      "images": {
+        "male": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_1064101.png",
+        "female": "",
+        "noGender": "",
+        "illustration": "",
+        "background": ""
+      },
+      "mobility": null,
+      "traits": [],
+      "skills": {},
+      "evolution": null,
+      "habitats": [],
+      "resonanceTraining": [],
+      "dataPending": true
+    },
+    {
+      "slug": "tempelody",
+      "entryId": "117",
+      "number": "117",
+      "name": "Tempelody",
+      "description": "Tempelody is slender, with tall antennae shaped like coral branches. It plays sweet tunes through little holes in its shell.",
+      "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_10643.png",
+      "elements": [
+        "Water"
+      ],
+      "role": "REGEN",
+      "stage": "Nova",
+      "gender": [],
+      "baseStats": {
+        "hp": null,
+        "physicalAttack": null,
+        "magicAttack": null,
+        "physicalDefense": null,
+        "magicDefense": null,
+        "haste": null,
+        "total": null
+      },
+      "images": {
+        "male": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_10643.png",
+        "female": "",
+        "noGender": "",
+        "illustration": "",
+        "background": ""
+      },
+      "mobility": null,
+      "traits": [],
+      "skills": {},
+      "evolution": null,
+      "habitats": [],
+      "resonanceTraining": [],
+      "dataPending": true
+    },
+    {
+      "slug": "jarley",
+      "entryId": "118",
+      "number": "118",
+      "name": "Jarley",
+      "description": "Jarley pick their way through towns and ruins, looking for bits of broken pottery to mend their jars. At the slightest sound, they duck inside and peek out to see if it’s safe.",
+      "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_10661.png",
+      "elements": [
+        "Rock"
+      ],
+      "role": "SUPPORT",
+      "stage": "Lumin",
+      "gender": [],
+      "baseStats": {
+        "hp": null,
+        "physicalAttack": null,
+        "magicAttack": null,
+        "physicalDefense": null,
+        "magicDefense": null,
+        "haste": null,
+        "total": null
+      },
+      "images": {
+        "male": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_10661.png",
+        "female": "",
+        "noGender": "",
+        "illustration": "",
+        "background": ""
+      },
+      "mobility": null,
+      "traits": [],
+      "skills": {},
+      "evolution": null,
+      "habitats": [],
+      "resonanceTraining": [],
+      "dataPending": true
+    },
+    {
+      "slug": "jargoyle",
+      "entryId": "119",
+      "number": "119",
+      "name": "Jargoyle",
+      "description": "Jargoyle stacks jars with different patterns to make a shell. It tucks its fragile clay body deep inside and wobbles along under the weight.",
+      "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_10663.png",
+      "elements": [
+        "Rock"
+      ],
+      "role": "SUPPORT",
+      "stage": "Nova",
+      "gender": [],
+      "baseStats": {
+        "hp": null,
+        "physicalAttack": null,
+        "magicAttack": null,
+        "physicalDefense": null,
+        "magicDefense": null,
+        "haste": null,
+        "total": null
+      },
+      "images": {
+        "male": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_10663.png",
+        "female": "",
+        "noGender": "",
+        "illustration": "",
+        "background": ""
+      },
+      "mobility": null,
+      "traits": [],
+      "skills": {},
+      "evolution": null,
+      "habitats": [],
+      "resonanceTraining": [],
+      "dataPending": true
+    },
+    {
+      "slug": "jartillary",
+      "entryId": "120",
+      "number": "120",
+      "name": "Jartillary",
+      "description": "Prismana energy gives Jartillary’s old, chipped jars a fresh shine. Even the once-black body inside now glows purple.",
+      "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_1066401.png",
+      "elements": [
+        "Dark",
+        "Rock"
+      ],
+      "role": "DPS",
+      "stage": "Nova",
+      "gender": [],
+      "baseStats": {
+        "hp": null,
+        "physicalAttack": null,
+        "magicAttack": null,
+        "physicalDefense": null,
+        "magicDefense": null,
+        "haste": null,
+        "total": null
+      },
+      "images": {
+        "male": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_1066401.png",
+        "female": "",
+        "noGender": "",
+        "illustration": "",
+        "background": ""
+      },
+      "mobility": null,
+      "traits": [],
+      "skills": {},
+      "evolution": null,
+      "habitats": [],
+      "resonanceTraining": [],
+      "dataPending": true
+    },
+    {
+      "slug": "stroop",
+      "entryId": "121",
+      "number": "121",
+      "name": "Stroop",
+      "description": "The Stroop is a little furnace on legs. Every so often, its chimney-like vent belches hot steam and flames, keeping it warm and driving away the chill.",
+      "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_10671.png",
+      "elements": [
+        "Fire"
+      ],
+      "role": "SUPPORT",
+      "stage": "Lumin",
+      "gender": [],
+      "baseStats": {
+        "hp": null,
+        "physicalAttack": null,
+        "magicAttack": null,
+        "physicalDefense": null,
+        "magicDefense": null,
+        "haste": null,
+        "total": null
+      },
+      "images": {
+        "male": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_10671.png",
+        "female": "",
+        "noGender": "",
+        "illustration": "",
+        "background": ""
+      },
+      "mobility": null,
+      "traits": [],
+      "skills": {},
+      "evolution": null,
+      "habitats": [],
+      "resonanceTraining": [],
+      "dataPending": true
+    },
+    {
+      "slug": "streap",
+      "entryId": "122",
+      "number": "122",
+      "name": "Streap",
+      "description": "The Streap's thick, sturdy shell protects it in even the harshest conditions. As it trudges through blizzards, its chimney-like vent spews hot steam, keeping it warm as it pushes through the snow and ice.",
+      "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_10673.png",
+      "elements": [
+        "Fire"
+      ],
+      "role": "SUPPORT",
+      "stage": "Nova",
+      "gender": [],
+      "baseStats": {
+        "hp": null,
+        "physicalAttack": null,
+        "magicAttack": null,
+        "physicalDefense": null,
+        "magicDefense": null,
+        "haste": null,
+        "total": null
+      },
+      "images": {
+        "male": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_10673.png",
+        "female": "",
+        "noGender": "",
+        "illustration": "",
+        "background": ""
+      },
+      "mobility": null,
+      "traits": [],
+      "skills": {},
+      "evolution": null,
+      "habitats": [],
+      "resonanceTraining": [],
+      "dataPending": true
+    },
+    {
+      "slug": "stromp",
+      "entryId": "123",
+      "number": "123",
+      "name": "Stromp",
+      "description": "Prismana energy makes its shell tougher, giving it a sleek metallic sheen. Brilliant crystals sharpen its armor blades, which crackle with dazzling electricity as it spins.",
+      "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_1067401.png",
+      "elements": [
+        "Fire",
+        "Electric"
+      ],
+      "role": "BREAK",
+      "stage": "Nova",
+      "gender": [],
+      "baseStats": {
+        "hp": null,
+        "physicalAttack": null,
+        "magicAttack": null,
+        "physicalDefense": null,
+        "magicDefense": null,
+        "haste": null,
+        "total": null
+      },
+      "images": {
+        "male": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_1067401.png",
+        "female": "",
+        "noGender": "",
+        "illustration": "",
+        "background": ""
+      },
+      "mobility": null,
+      "traits": [],
+      "skills": {},
+      "evolution": null,
+      "habitats": [],
+      "resonanceTraining": [],
+      "dataPending": true
+    },
+    {
+      "slug": "tressix",
+      "entryId": "124",
+      "number": "124",
+      "name": "Tressix",
+      "description": "Tressix can’t resist anything shiny and gold. When it sheds its shell, it puts the old one right back on and uses it as a treasure chest. It packs the shell so full of coins that one sticks out.",
+      "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_10681.png",
+      "elements": [
+        "Rock"
+      ],
+      "role": "BREAK",
+      "stage": "Lumin",
+      "gender": [],
+      "baseStats": {
+        "hp": null,
+        "physicalAttack": null,
+        "magicAttack": null,
+        "physicalDefense": null,
+        "magicDefense": null,
+        "haste": null,
+        "total": null
+      },
+      "images": {
+        "male": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_10681.png",
+        "female": "",
+        "noGender": "",
+        "illustration": "",
+        "background": ""
+      },
+      "mobility": null,
+      "traits": [],
+      "skills": {},
+      "evolution": null,
+      "habitats": [],
+      "resonanceTraining": [],
+      "dataPending": true
+    },
+    {
+      "slug": "stashix",
+      "entryId": "125",
+      "number": "125",
+      "name": "Stashix",
+      "description": "Prismana energy led Stashix to a spot on the seafloor where gold and gems lay hidden. Now it wears the treasure for all to see.",
+      "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_1068303.png",
+      "elements": [
+        "Fire",
+        "Rock"
+      ],
+      "role": "BREAK",
+      "stage": "Nova",
+      "gender": [],
+      "baseStats": {
+        "hp": null,
+        "physicalAttack": null,
+        "magicAttack": null,
+        "physicalDefense": null,
+        "magicDefense": null,
+        "haste": null,
+        "total": null
+      },
+      "images": {
+        "male": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_1068303.png",
+        "female": "",
+        "noGender": "",
+        "illustration": "",
+        "background": ""
+      },
+      "mobility": null,
+      "traits": [],
+      "skills": {},
+      "evolution": null,
+      "habitats": [],
+      "resonanceTraining": [],
+      "dataPending": true
+    },
+    {
       "slug": "irisalis",
       "entryId": "10001",
       "number": "10001",
@@ -10460,6 +12148,117 @@
       },
       "images": {
         "male": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_10713.png",
+        "female": "",
+        "noGender": "",
+        "illustration": "",
+        "background": ""
+      },
+      "mobility": null,
+      "traits": [],
+      "skills": {},
+      "evolution": null,
+      "habitats": [],
+      "resonanceTraining": [],
+      "dataPending": true
+    },
+    {
+      "slug": "frostwingel",
+      "entryId": "10008",
+      "number": "10008",
+      "name": "Frostwingel",
+      "description": "Frostwingel ride cold fronts, wheeling through blizzards on broad wings. Their wingtips stir up enough snow to hide them in flight.",
+      "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_10424.png",
+      "elements": [
+        "Ice"
+      ],
+      "role": "DPS",
+      "stage": "Nova",
+      "gender": [],
+      "baseStats": {
+        "hp": null,
+        "physicalAttack": null,
+        "magicAttack": null,
+        "physicalDefense": null,
+        "magicDefense": null,
+        "haste": null,
+        "total": null
+      },
+      "images": {
+        "male": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_10424.png",
+        "female": "",
+        "noGender": "",
+        "illustration": "",
+        "background": ""
+      },
+      "mobility": null,
+      "traits": [],
+      "skills": {},
+      "evolution": null,
+      "habitats": [],
+      "resonanceTraining": [],
+      "dataPending": true
+    },
+    {
+      "slug": "conchkid",
+      "entryId": "10009",
+      "number": "10009",
+      "name": "Conchkid",
+      "description": "Legend has it that every Conchkid horn is made from a Wavwal tusk broken in battle. The horn is a point of pride for the herd, and its call cuts through the wind to rally them.",
+      "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_10464.png",
+      "elements": [
+        "Ice"
+      ],
+      "role": "SUPPORT",
+      "stage": "Nova",
+      "gender": [],
+      "baseStats": {
+        "hp": null,
+        "physicalAttack": null,
+        "magicAttack": null,
+        "physicalDefense": null,
+        "magicDefense": null,
+        "haste": null,
+        "total": null
+      },
+      "images": {
+        "male": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_10464.png",
+        "female": "",
+        "noGender": "",
+        "illustration": "",
+        "background": ""
+      },
+      "mobility": null,
+      "traits": [],
+      "skills": {},
+      "evolution": null,
+      "habitats": [],
+      "resonanceTraining": [],
+      "dataPending": true
+    },
+    {
+      "slug": "tempestra",
+      "entryId": "10010",
+      "number": "10010",
+      "name": "Tempestra",
+      "description": "Tempestra guides the currents with its music. It weaves time and tide into ribbons that carry its notes. When it plays, even time seems to stop and listen.",
+      "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_10644.png",
+      "elements": [
+        "Water"
+      ],
+      "role": "DPS",
+      "stage": "",
+      "gender": [],
+      "baseStats": {
+        "hp": null,
+        "physicalAttack": null,
+        "magicAttack": null,
+        "physicalDefense": null,
+        "magicDefense": null,
+        "haste": null,
+        "total": null
+      },
+      "images": {
+        "male": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_10644.png",
         "female": "",
         "noGender": "",
         "illustration": "",
