@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T05:29:33.035Z",
+  "updated": "2026-12-14T05:33:11.643Z",
   "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3806795108",
   "title": "RV / Homeland Guide",
   "description": "A simplified guide to progressing through the RV / Homeland portion of Aniimo",
@@ -1152,34 +1152,104 @@
             {
               "kind": "text",
               "text": "Dailies: the same you're used to. It wants you to vote once a day as well."
+            }
+          ]
+        },
+        {
+          "heading": "Starwish Vote",
+          "images": [],
+          "items": [
+            {
+              "kind": "text",
+              "text": "Submit Frostbell Fruit, Wishstar, or event craftables to vote on the tree's theme; Grandma's Knitted Sweater, We Can't Keep The Dear From Eating It, and Foot Obliterator. You can vote 10x a day (no more, no less) and you get decorations and event currency as a reward. I recommend against using Frostbell Fruit; spend those on seeds instead. Voting with Starwish every day would get you 2800 points, which is where the last decoration reward stops. At 3200+ points, rewards switch to the valuable event currency, letting you grow more event crops. Turning in 100 max-value items every day would get you 6300 votes, and rewards max out at 6000 votes. Pick your favorite and try to create 100 (+42) or (+45) items a day. Below are some comparisons; most of them require 8 of each event crop (1 harvest's worth) per item."
+            },
+            {
+              "kind": "bullet",
+              "text": "Fluffball | Votes here are much more expensive and complex than its competition; only do it if you enjoy the challenge."
+            },
+            {
+              "kind": "bullet",
+              "text": "- Stocking(+45) uses 2 harvests of T2 water, three Looms, and two Mills. Note that we only have two looms available."
+            },
+            {
+              "kind": "bullet",
+              "text": "- Scarf(+42) interestingly only uses 1 harvest of event crops - 1 harvest of Ginger and no Pine Needles at all - plus 1 harvest of T2 water, two Looms, and one Mill."
+            },
+            {
+              "kind": "bullet",
+              "text": "Sweetie"
+            },
+            {
+              "kind": "bullet",
+              "text": "- Ginger Candy(+45) T2 water, Sugarcane, a Blazing Stove, and a Simmering Pot."
+            },
+            {
+              "kind": "bullet",
+              "text": "- Ginger Tea(+42) just needs extra water and a Bouncing Brew Keg."
+            },
+            {
+              "kind": "bullet",
+              "text": "Happot"
+            },
+            {
+              "kind": "bullet",
+              "text": "- Gingerbread House(+45) needs Wheat, a Mill, a Crafting Table, and a Blazing Stove."
+            },
+            {
+              "kind": "bullet",
+              "text": "- Wreath(+42) needs Roses and a Crafting Table. This is probably the easiest and most 'inexpensive' item on the list to use for voting."
             },
             {
               "kind": "text",
-              "text": "Starwish Vote: Submit Frostbell Fruit, Wishstar, or event craftables to vote on the tree's theme; Grandma's Knitted Sweater, We Can't Keep The Dear From Eating It, and Foot Obliterator. You an vote 10x a day (no more, no less) and you get decorations and event currency as a reward. I recommend against using Frostbell Fruit; spend those on seeds instead."
+              "text": "It is not known precisely what effect the outcome of the vote will have on the remainder of the event for your park."
+            }
+          ]
+        },
+        {
+          "heading": "Starfall Crops",
+          "images": [],
+          "items": [
+            {
+              "kind": "text",
+              "text": "Hey, a copy-pasted \"Grow all 16 mutants\". Exactly the same system and rewards as last time. The currency for this was converted and followed us from previous events, and all signs point to leftover \"Starfrost Crystals\" being converted and following us to the next."
+            }
+          ]
+        },
+        {
+          "heading": "Starfrost Trimming",
+          "images": [],
+          "items": [
+            {
+              "kind": "text",
+              "text": "<Unlocks later> Use decorations. It looks like, starting with the unlock day, you get 1 decoration chance per day to add whatever you want. There's some unclear verbiage about off-theme decorations? Up to 14 decorations. Make yer tree look pretty. Rewards unknown."
+            }
+          ]
+        },
+        {
+          "heading": "Gifts of Joy",
+          "images": [],
+          "items": [
+            {
+              "kind": "text",
+              "text": "<Unlocks even more later-er> The Aniimo got you a present. But... you didn't get them anything O.o"
             },
             {
               "kind": "text",
-              "text": "Starfall Crops: Hey, a copy-pasted \"Grow all 16 mutants\". Exactly the same system and rewards as last time. The currency for this was converted and followed us from previous events, and all signs point to leftover \"Starfrost Crystals\" being converted and following us to the next."
-            },
-            {
-              "kind": "text",
-              "text": "Starfrost Trimming: <Unlocks later> Use decorations. It looks like, starting with the unlock day, you get 1 decoration chance per day to add whatever you want. There's some unclear verbiage about off-theme decorations? Up to 14 decorations. Make yer tree look pretty. Rewards unknown."
-            },
-            {
-              "kind": "text",
-              "text": "Gifts of Joy: <Unlocks even more later-er> The Aniimo got you a present. But... you didn't get them anything O.o"
-            },
+              "text": "This is likely just a login bonus; log in, talk to something once a day for rewards, and that's it."
+            }
+          ]
+        },
+        {
+          "heading": "The Rest",
+          "images": [],
+          "items": [
             {
               "kind": "text",
               "text": "Event crops: Ginger on Farms need warm. Frostpine on Woodlands need Sunlamp. And don't worry, Frostpine will produce byproduct as though it were a top-tier tree."
             },
             {
               "kind": "text",
-              "text": "For now, just produce 1 or 2 of each plant."
-            },
-            {
-              "kind": "text",
-              "text": "More to come."
+              "text": "I recommend running two ginger and 2 pine trees for now. Event currency income isn't as high as previous events, and this more less keeps up with seeds."
             }
           ]
         }
@@ -2954,7 +3024,11 @@
             },
             {
               "kind": "text",
-              "text": "Starting at RV21, you'll need to set up the same system for your Charcoal Kilns."
+              "text": "Starting at RV21, you'll need to set up the same system for your Charcoal Kilns. A single smelter cannot keep up. I recommend keeping your production buildings at level 1, 1, 2, 3, and 4."
+            },
+            {
+              "kind": "text",
+              "text": "At RV22, I recommend upgrading only your level 4 to level 5. So your byproduct processing buildings will be levels 1, 1, 2, 3, 5. This is just to minimize electricity use, which probably doesn't matter honestly, but it helps with organization. The first 4 in each row will always produce the highest thing they can. The final one will toggle back and forth once a day between the highest item it can produce, and the second highest item it can produce."
             }
           ]
         }
@@ -3920,7 +3994,7 @@
             },
             {
               "kind": "bullet",
-              "text": "Three Flamerion/Sparkelf, preferably with \"S\"Practical, for the level 1 Chimney Kiln and 2x Heat Furnaces."
+              "text": "Five Flamerion/Sparkelf, preferably with \"S\"Practical. Two level 1 Chimney Kiln, and 2x Heat Furnaces on Scorching for plants, and 1x Heat Furnaces on Warm for Sandcastles + Hammocks."
             },
             {
               "kind": "bullet",
@@ -3967,6 +4041,20 @@
             {
               "kind": "text",
               "text": "All Wells and Mines except about five of them on E-mode. Add more until the next puts you below 120% efficiency, then common another 1 or 2; leave yourself spare for order/event recipe crafts."
+            }
+          ]
+        },
+        {
+          "heading": "Build Code",
+          "images": [],
+          "items": [
+            {
+              "kind": "text",
+              "text": "2HTMGTUN - RV21"
+            },
+            {
+              "kind": "text",
+              "text": "NJ86DPD8 - RV21 with 2/2 event crops"
             }
           ]
         }
