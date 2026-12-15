@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T05:33:11.643Z",
+  "updated": "2026-12-15T05:32:14.343Z",
   "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3806795108",
   "title": "RV / Homeland Guide",
   "description": "A simplified guide to progressing through the RV / Homeland portion of Aniimo",
@@ -4095,10 +4095,6 @@
             },
             {
               "kind": "text",
-              "text": "Buy Ecological Module Level 9. Quick Agave needs it."
-            },
-            {
-              "kind": "text",
               "text": "Buy Resource Detector Level 10. Quick Snowmelt needs it."
             },
             {
@@ -4232,7 +4228,7 @@
             },
             {
               "kind": "bullet",
-              "text": "Three Flamerion/Sparkelf, preferably with \"S\"Practical, for the level 1 Chimney Kiln and 2x Heat Furnaces."
+              "text": "Four Flamerion/Sparkelf, preferably with \"S\"Practical, for both level 1 Chimney Kiln and 2x Heat Furnaces."
             },
             {
               "kind": "bullet",
