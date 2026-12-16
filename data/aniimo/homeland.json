@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-15T05:32:14.343Z",
+  "updated": "2026-12-16T05:26:14.122Z",
   "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3806795108",
   "title": "RV / Homeland Guide",
   "description": "A simplified guide to progressing through the RV / Homeland portion of Aniimo",
   "author": "darksteelhyren",
   "authorUrl": "https://steamcommunity.com/id/Zetajezu",
-  "maxLevel": 22,
+  "maxLevel": 24,
   "sections": [
     {
       "type": "overview",
@@ -3815,7 +3815,7 @@
             },
             {
               "kind": "text",
-              "text": "All Wells and Mines except about five of them on E-mode. Add more until the next puts you below 120% efficiency, then common another 1 or 2; leave yourself spare for order/event recipe crafts."
+              "text": "All Wells and Mines on E-mode. If you have Traited Prismana Aniimo, switch back to Common-mode and station them instead for increased yields."
             }
           ]
         }
@@ -4036,11 +4036,11 @@
             },
             {
               "kind": "bullet",
-              "text": "Exception: The Chimney Kiln that handles Coarse-Sifted Ore should be kept on Common mode."
+              "text": "Exception: Two Chimney Kilns; see \"Lesson: Endgame Byproduct Processing\"."
             },
             {
               "kind": "text",
-              "text": "All Wells and Mines except about five of them on E-mode. Add more until the next puts you below 120% efficiency, then common another 1 or 2; leave yourself spare for order/event recipe crafts."
+              "text": "All Wells and Mines on E-mode. If you have Traited Prismana Aniimo, switch back to Common-mode and station them instead for increased yields."
             }
           ]
         },
@@ -4072,16 +4072,6 @@
             {
               "kind": "text",
               "text": "Index Points goal: 16000"
-            }
-          ]
-        },
-        {
-          "heading": "Warning",
-          "images": [],
-          "items": [
-            {
-              "kind": "text",
-              "text": "This is untested. It's what I'm planning to do once I hit RV22."
             }
           ]
         },
@@ -4270,11 +4260,266 @@
             },
             {
               "kind": "bullet",
+              "text": "Exception: Two Chimney Kilns; see \"Lesson: Endgame Byproduct Processing\"."
+            },
+            {
+              "kind": "text",
+              "text": "All Wells and Mines on E-mode. If you have Traited Prismana Aniimo, switch back to Common-mode and station them instead for increased yields."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "rv",
+      "level": 23,
+      "next": 24,
+      "blocks": [
+        {
+          "heading": null,
+          "images": [],
+          "items": [
+            {
+              "kind": "text",
+              "text": "Index Points goal: 16000"
+            }
+          ]
+        },
+        {
+          "heading": "Warning",
+          "images": [],
+          "items": [
+            {
+              "kind": "text",
+              "text": "This is untested. It's what I'm planning to do once I hit RV23."
+            }
+          ]
+        },
+        {
+          "heading": "Note",
+          "images": [],
+          "items": [
+            {
+              "kind": "text",
+              "text": "Upgrade every tree to level 7."
+            },
+            {
+              "kind": "text",
+              "text": "Buy Power Module Level 6 and upgrade the Crackle Generators."
+            },
+            {
+              "kind": "text",
+              "text": "Place the second Floral Windmill."
+            },
+            {
+              "kind": "text",
+              "text": "Skip Ecological Module Level 10."
+            },
+            {
+              "kind": "text",
+              "text": "Skip Resource Detector Level 11."
+            },
+            {
+              "kind": "text",
+              "text": "The Phonolfactory Tables are idle. So is the Crafting Table that isn't making Dye."
+            },
+            {
+              "kind": "text",
+              "text": "Remember to recycle any unused buildings! And don't upgrade production buildings unless you need them for a new recipe; this saves on electricity."
+            }
+          ]
+        },
+        {
+          "heading": "Production",
+          "images": [],
+          "items": [
+            {
+              "kind": "numbered",
+              "num": "1",
+              "text": "Ground Coffee",
+              "sub": [
+                "Upgrade one Carousel Mill to level 8 and set it to Ground Coffee.",
+                "Upgrade one Jukebox Dryer to level 9 and set it to Coffee Beans.",
+                "Set all 21 tree plots to Coffee Cherries.",
+                "NOTE: One dryer clears the trees. Coffee Cherries have no temperature requirement."
+              ]
+            },
+            {
+              "kind": "numbered",
+              "num": "2",
+              "text": "Agave Fiber",
+              "sub": [
+                "Set the other Jukebox Dryer to Agave Fiber.",
+                "Set 24 farm plots to Quick Recipe: Agave.",
+                "Set 10 farm plots to Quick Recipe: Agave and sell the fruit. One dryer can't take any more."
+              ]
+            },
+            {
+              "kind": "numbered",
+              "num": "3",
+              "text": "Red Sorghum Rice Drink",
+              "sub": [
+                "Set all four Wells to Quick Recipe: Snowmelt Cold Spring.",
+                "Set one Pickling Jar to Sorghum Fermented Mash.",
+                "Set one Bouncy Brew Keg to Red Sorghum Rice Drink.",
+                "Set 8 farm plots to Sorghum."
+              ]
+            },
+            {
+              "kind": "numbered",
+              "num": "4",
+              "text": "Dye",
+              "sub": [
+                "Set one Crafting Table to Dye.",
+                "Set both Nimbus Beds to Petals.",
+                "Set both Floral Windmills to High-Speed Formula: Scales."
+              ]
+            },
+            {
+              "kind": "numbered",
+              "num": "5",
+              "text": "Pearls",
+              "sub": [
+                "Set both Tidewhisper Sandcastles to Quick Recipe: Pearl.",
+                "Set the other Carousel Mill to Pearl Powder."
+              ]
+            },
+            {
+              "kind": "numbered",
+              "num": "6",
+              "text": "Leftovers",
+              "sub": [
+                "Set both Dewy Houses to Aromathyst.",
+                "Set both Starfall Hammocks to Gold-Speck Caps.",
+                "NOTE: Nothing in this build uses these. Stockpile them for later, sell them, or don't produce them; your call."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Farm/Tree Summary",
+          "images": [],
+          "items": [
+            {
+              "kind": "text",
+              "text": "24 Farm plots: Quick Recipe: Agave (Temperature: Scorching)"
+            },
+            {
+              "kind": "text",
+              "text": "10 Farm plots: Quick Recipe: Agave, sell the fruit (Temperature: Scorching)"
+            },
+            {
+              "kind": "text",
+              "text": "8 Farm plots: Sorghum (Sunlamp)"
+            },
+            {
+              "kind": "text",
+              "text": "NOTE: For 2 or 4 Ginger, switch off that many of the Agave you are selling. Ginger wants Warm, not Scorching."
+            },
+            {
+              "kind": "text",
+              "text": "21 Tree plots: Coffee Cherries (level 7)"
+            },
+            {
+              "kind": "text",
+              "text": "NOTE: For 2 or 4 Frostpine, switch off that many Coffee Cherries. Frostpine needs a Sunlamp."
+            }
+          ]
+        },
+        {
+          "heading": "Aniimo Summary",
+          "images": [],
+          "items": [
+            {
+              "kind": "bullet",
+              "text": "Two Sherro with \"J\"udicious, for the Tidewhisper Sandcastles."
+            },
+            {
+              "kind": "bullet",
+              "text": "Two Fragrancier with \"I\"nstinctive."
+            },
+            {
+              "kind": "bullet",
+              "text": "Two Irisal with \"J\"udicious."
+            },
+            {
+              "kind": "bullet",
+              "text": "Two Pouchwisp with \"F\"aithful."
+            },
+            {
+              "kind": "bullet",
+              "text": "Two Gracewing with \"N\"imble, for the Floral Windmills."
+            },
+            {
+              "kind": "bullet",
+              "text": "One Light Aniimo for the Sunlamp."
+            },
+            {
+              "kind": "bullet",
+              "text": "Four Flamerion/Sparkelf, preferably with \"S\"Practical, for both level 1 Chimney Kilns and 2x Heat Furnaces."
+            },
+            {
+              "kind": "bullet",
+              "text": "One Glacy (Any Form). Covers the Cooling Unit."
+            },
+            {
+              "kind": "bullet",
+              "text": "Four Luminelle (Rainfall form), or any Electric-3 Aniimo, for the Aniipod Maker and the three generators."
+            },
+            {
+              "kind": "bullet",
+              "text": "Two Eklue, with \"E\"nergetic, covers the two Common-mode Woodworking Benches."
+            },
+            {
+              "kind": "bullet",
+              "text": "Fill Shrubclaws (Basic Form) until Earth and Nature needs are met. Preferably \"P\"layful."
+            },
+            {
+              "kind": "bullet",
+              "text": "Fill Piopiota (Night Form) or Stellarys (Rain form) until Water and Dark needs are met."
+            },
+            {
+              "kind": "bullet",
+              "text": "Remaining slots can go to the house to generate Wishstars."
+            }
+          ]
+        },
+        {
+          "heading": "E-mode Summary",
+          "images": [],
+          "items": [
+            {
+              "kind": "text",
+              "text": "All buildings that transform items into other items."
+            },
+            {
+              "kind": "bullet",
+              "text": "Exception: Two Woodworking Benches; see \"Lesson: Endgame Byproduct Processing\"."
+            },
+            {
+              "kind": "bullet",
               "text": "Exception: The Chimney Kiln that handles Coarse-Sifted Ore should be kept on Common mode."
             },
             {
               "kind": "text",
-              "text": "All Wells and Mines except about five of them on E-mode. Add more until the next puts you below 120% efficiency, then common another 1 or 2; leave yourself spare for order/event recipe crafts."
+              "text": "All Wells and Mines on E-mode. If you have Traited Prismana Aniimo, switch back to Common-mode and station them instead for increased yields."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "rv",
+      "level": 24,
+      "next": 25,
+      "blocks": [
+        {
+          "heading": null,
+          "images": [],
+          "items": [
+            {
+              "kind": "text",
+              "text": "TBD"
             }
           ]
         }
