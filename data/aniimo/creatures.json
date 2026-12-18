@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T05:26:31.130Z",
+  "updated": "2026-12-18T05:25:50.975Z",
   "source": "https://wiki.aniimo.com/",
   "count": 137,
   "elements": [
@@ -337,7 +337,7 @@
             "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1005300_Skill_10500102_Icon.png",
             "name": "Burn Breaker",
             "description": "After charging, unleashes a powerful blast forward, dealing damage. At max charge, consumes all remaining EP. For every extra 10 EP consumed, deals 30% extra damage.",
-            "power": "84",
+            "power": "84/105/126",
             "cost": "30",
             "type": "Physical"
           },
@@ -492,7 +492,7 @@
             "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1005500_Skill_11200290_Icon.png",
             "name": "Unbroken Flameruff Spirit",
             "description": "Fires a Flameruff Spirit that ricochets between targets, increasing BREAK efficiency against them by 10% per stack, up to 3 stacks, for 20s. Ricochets 5 times by default. While in the [Full Energy] state, ricochets 7 times.",
-            "power": "60",
+            "power": "12/Segment",
             "cost": "20",
             "type": "Physical"
           }
@@ -608,7 +608,7 @@
             "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1001200_Skill_11100024_Icon.png",
             "name": "Star Glide",
             "description": "Flies overhead, dropping stars that damage targets. Hitting the same target 3 times increases this Aniimo’s EP recovery rate by 10% for 10s.",
-            "power": "74",
+            "power": "7/Segment",
             "cost": "20",
             "type": "Magic"
           }
@@ -706,7 +706,7 @@
             "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1001200_Skill_10200250_Icon.png",
             "name": "Chill Glide",
             "description": "Flies while dropping Ice element stars to attack the target for damage. Every 1 hits on a target applies 1 stack of Ice Debuff. After maintaining the skill state for 4s, can attack while moving for 15s.",
-            "power": "74",
+            "power": "7/Segment",
             "cost": "20",
             "type": "Magic"
           },
@@ -714,7 +714,7 @@
             "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1001200_Skill_11100024_Icon.png",
             "name": "Shooting Star Glide",
             "description": "Flies while dropping stars to attack the target for damage. Hitting the same target 3 times increases the Aniimo’s Energy recovery speed by 10% for 10s. After maintaining the skill state for 4s, can attack while moving for 15s.",
-            "power": "74",
+            "power": "7/Segment",
             "cost": "20",
             "type": "Magic"
           },
@@ -730,7 +730,7 @@
             "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1001200_Skill_10301020_Icon.png",
             "name": "Aquatic Glide",
             "description": "Flies while dropping Water element stars to attack the target for damage. Each hit reduces the target’s Energy by 3. After maintaining the skill state for 4s, can attack while moving for 15s.",
-            "power": "74",
+            "power": "7/Segment",
             "cost": "20",
             "type": "Magic"
           }
@@ -1404,8 +1404,8 @@
             "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1021100_Skill_10600913_Icon.png",
             "name": "Floral Storm",
             "description": "Spins while moving and releases magical petals that track targets. The number of petals released increases by 1 over time, up to 3 at once. Press the skill again to stop casting.",
-            "power": "30",
-            "cost": "13",
+            "power": "19/s",
+            "cost": "13/s",
             "type": "Magic"
           },
           {
@@ -1511,8 +1511,8 @@
             "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1021100_Skill_10600913_Icon.png",
             "name": "Floral Storm",
             "description": "Spins while moving and releases magical petals that track targets. The number of petals released increases by 1 over time, up to 3 at once. Press the skill again to stop casting.",
-            "power": "30",
-            "cost": "13",
+            "power": "19/s",
+            "cost": "13/s",
             "type": "Magic"
           },
           {
@@ -1879,8 +1879,8 @@
             "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1062300_Skill_10301190_Icon.png",
             "name": "Bubble Rush",
             "description": "Spits bubbles to attack a target. Press and hold the skill button to keep spitting, continuously consuming EP and dealing damage to all targets hit.",
-            "power": "32",
-            "cost": "10",
+            "power": "32/s",
+            "cost": "10/s",
             "type": "Magic"
           },
           {
@@ -2886,7 +2886,7 @@
             "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1016100_Skill_10600520_Icon.png",
             "name": "Verdant Beam",
             "description": "Fires an energy beam in the direction the camera is facing, continuously dealing damage to targets within range. Consecutive hits gradually increase its Might.",
-            "power": "67",
+            "power": "80",
             "cost": "20",
             "type": "Magic"
           },
@@ -3004,7 +3004,7 @@
             "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1016200_Skill_10800051_Icon.png",
             "name": "Charged Blow",
             "description": "Raises its pincers to charge. When fully charged or when the skill is cast again, performs 2 quick swings. Can move while charging.",
-            "power": "75",
+            "power": "75/97/120",
             "cost": "30",
             "type": "Physical"
           },
@@ -3020,7 +3020,7 @@
             "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1016100_Skill_10600520_Icon.png",
             "name": "Verdant Beam",
             "description": "Fires an energy beam in the direction the camera is facing, continuously dealing damage to targets within range. Consecutive hits gradually increase its Might.",
-            "power": "67",
+            "power": "80",
             "cost": "20",
             "type": "Magic"
           }
@@ -5052,8 +5052,8 @@
             "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1013100_Skill_10200061_Icon.png",
             "name": "Boomerang Blade",
             "description": "Throws an ice blade forward, dealing damage to targets in range and applying stacks of [Ice Debuff]. The ice blade continuously consumes energy while spinning, and pressing the Skill button again recalls it.",
-            "power": "39",
-            "cost": "20",
+            "power": "78+39/s",
+            "cost": "20+10/s",
             "type": "Physical"
           }
         ],
@@ -5168,8 +5168,8 @@
             "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1013100_Skill_10200061_Icon.png",
             "name": "Boomerang Blade",
             "description": "Throws an ice blade forward, dealing damage to targets in range and applying stacks of [Ice Debuff]. The ice blade continuously consumes energy while spinning, and pressing the Skill button again recalls it.",
-            "power": "39",
-            "cost": "20",
+            "power": "78+39/s",
+            "cost": "20+10/s",
             "type": "Physical"
           }
         ],
@@ -5790,8 +5790,8 @@
             "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1051200_Skill_10500510_Icon.png",
             "name": "Blazing Fist Barrage",
             "description": "Throws a two-hit punch forward. If the target hit carries the Fruit mark, consumes the mark and empowers the next basic attack into Punch Rush.Punch Rush: Continuously throws punches forward, dealing damage equal to 60 Might.",
-            "power": "85",
-            "cost": "30",
+            "power": "42/42",
+            "cost": "30/0",
             "type": "Physical"
           }
         ],
@@ -6253,7 +6253,7 @@
             "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1017400_Skill_10300083_Icon.png",
             "name": "Hydro Roll",
             "description": "Rolls continuously to ram targets while draining stamina. If cast near a water environment, absorbs water to increase BREAK Efficiency by 30% for 15s.",
-            "power": "18",
+            "power": "18/Segment",
             "cost": "30",
             "type": "Physical"
           },
@@ -6261,7 +6261,7 @@
             "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1017400_Skill_10301530_Icon.png",
             "name": "Splash Shield",
             "description": "Gains a Water Shield equal to 11% of max HP for 15s. While active, each skill hit deals one additional instance of skill damage to the target. Trigger interval: 0.5s.",
-            "power": "30",
+            "power": "3/Segment",
             "cost": "20",
             "type": "Physical"
           }
@@ -6376,7 +6376,7 @@
             "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1017400_Skill_10300083_Icon.png",
             "name": "Hydro Roll",
             "description": "Continuously consumes stamina to roll forward and ram targets, dealing damage and restoring stamina over time. Creates a puddle when the roll ends. Stamina can be restored this way at most once every 3s.",
-            "power": "83",
+            "power": "14/Segment",
             "cost": "20",
             "type": "Physical"
           }
@@ -6477,7 +6477,7 @@
             "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1017400_Skill_10300083_Icon.png",
             "name": "Hydro Roll",
             "description": "Continuously consumes stamina to roll forward and ram targets, dealing damage and restoring stamina over time. Creates a puddle when the roll ends. Stamina can be restored this way at most once every 3s.",
-            "power": "83",
+            "power": "14/Segment",
             "cost": "20",
             "type": "Physical"
           }
@@ -6569,8 +6569,8 @@
             "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1019400_Skill_10301330_Icon.png",
             "name": "Flowing Water Slash",
             "description": "Gathers water and unleashes 3 consecutive slashes. Hitting the target with all slashes triggers an additional powerful slash. When near a water environment, absorbs water and empowers the slashes into water blade slashes, dealing additional damage equal to 30% Might.",
-            "power": "70",
-            "cost": "20",
+            "power": "42/28",
+            "cost": "20/0",
             "type": "Physical"
           },
           {
@@ -6601,7 +6601,7 @@
             "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1017400_Skill_10300083_Icon.png",
             "name": "Hydro Roll",
             "description": "Continuously consumes stamina to roll forward and ram targets, dealing damage and restoring stamina over time. Creates a puddle when the roll ends. Stamina can be restored this way at most once every 3s.",
-            "power": "83",
+            "power": "14/Segment",
             "cost": "20",
             "type": "Physical"
           }
@@ -6852,8 +6852,8 @@
             "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1045300_Skill_10800260_Icon.png",
             "name": "Sandstorm Spin",
             "description": "Spins around by continuously consuming EP, dealing damage. Deals 20% extra damage to BREAK targets. Spin speed gradually increases, raising damage frequency by up to 100% without increasing EP cost.",
-            "power": "18",
-            "cost": "10",
+            "power": "18/s",
+            "cost": "10/s",
             "type": "Physical"
           }
         ],
@@ -6970,7 +6970,7 @@
             "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1045400_Skill_10200370_Icon.png",
             "name": "Ice Sphere",
             "description": "Transforms into a ball that moves forward automatically for 15s. Direction can be adjusted. Hitting an enemy deals damage, while bouncing off a wall deals AoE damage equal to 15 Might to nearby targets. Jump is available in the Rolling Ball state, dealing AoE damage equal to 20 Might on landing. Jump cooldown: 5s.",
-            "power": "10",
+            "power": "10/Segment",
             "cost": "40",
             "type": "Physical"
           },
@@ -6978,7 +6978,7 @@
             "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1045400_Skill_10800470_Icon.png",
             "name": "Rolling Ball",
             "description": "Transforms into a ball that moves forward automatically for 15s. Direction can be adjusted. Hitting an enemy deals damage, while bouncing off a wall deals AoE damage equal to 15 Might to nearby targets. Jump is available in the Rolling Ball state, dealing AoE damage equal to 20 Might on landing. Jump cooldown: 5s.",
-            "power": "10",
+            "power": "10/Segment",
             "cost": "40",
             "type": "Physical"
           }
@@ -7084,7 +7084,7 @@
             "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1029100_Skill_10400360_Icon.png",
             "name": "Thunder Field",
             "description": "Generates a thunder field that follows the target. When a target within the thunder field is hit by a Lightning attack, it is hit by an additional Lightning attack and inflicted with Lightning Debuff. Lightning attacks can trigger this effect no more than once every 0.2s. The thunder field lasts for 8s.",
-            "power": "1",
+            "power": "1/Segment",
             "cost": "20",
             "type": "Magic"
           },
@@ -7183,7 +7183,7 @@
             "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1029100_Skill_10400360_Icon.png",
             "name": "Thunder Field",
             "description": "Generates a thunder field that follows the target. When a target within the thunder field is hit by a Lightning attack, it is hit by an additional Lightning attack and inflicted with Lightning Debuff. Lightning attacks can trigger this effect no more than once every 0.2s. The thunder field lasts for 8s.",
-            "power": "1",
+            "power": "1/Segment",
             "cost": "20",
             "type": "Magic"
           },
@@ -7199,7 +7199,7 @@
             "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1029300_Skill_10400350_Icon.png",
             "name": "Thunder Imprint",
             "description": "Gains [Thunder Imprint]. While active, each hit against a target stores the damage dealt on the target. When the effect ends, all stored damage is dealt at once. Recasting the skill during this period triggers the stored damage early. Lasts 8s. If the target has 10 stacks of [Lightning Debuff], consumes them to deal an additional 100% damage.",
-            "power": "2",
+            "power": "2/Segment",
             "cost": "30",
             "type": "Magic"
           },
@@ -7311,16 +7311,16 @@
             "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1002100_Skill_11200260_Icon.png",
             "name": "Guardbreak Slam",
             "description": "Jumps up and smashes down on the target to deal damage. Up to three consecutive smashes are allowed, and the third smash will stun the target for 1s.",
-            "power": "45",
-            "cost": "15",
+            "power": "45/45/50",
+            "cost": "15/15/15",
             "type": "Physical"
           },
           {
             "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1059300_Skill_10301220_Icon.png",
             "name": "Guardbreak Smash",
             "description": "Jumps up and smashes down on the target to deal damage. Up to three consecutive smashes are allowed, and the third smash will stun the target for 1s.",
-            "power": "45",
-            "cost": "15",
+            "power": "45/45/50",
+            "cost": "15/15/15",
             "type": "Physical"
           }
         ],
@@ -7414,8 +7414,8 @@
             "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1059300_Skill_10301220_Icon.png",
             "name": "Weakening Smash",
             "description": "Jumps up and smashes down on the target to deal damage. Up to three consecutive smashes are allowed, and the third smash will stun the target for 1s.",
-            "power": "45",
-            "cost": "15",
+            "power": "45/45/50",
+            "cost": "15/15/15",
             "type": "Physical"
           },
           {
@@ -7438,8 +7438,8 @@
             "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1002100_Skill_11200260_Icon.png",
             "name": "Weakening Slam",
             "description": "Jumps up and smashes down on the target to deal damage. Up to three consecutive smashes are allowed, and the third smash will stun the target for 1s.",
-            "power": "45",
-            "cost": "15",
+            "power": "45/45/50",
+            "cost": "15/15/15",
             "type": "Physical"
           }
         ],
@@ -7539,15 +7539,15 @@
             "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1002100_Skill_11200260_Icon.png",
             "name": "Guardbreak Slam",
             "description": "Jumps up and smashes down on the target to deal damage. Up to three consecutive smashes are allowed, and the third smash will stun the target for 1s.",
-            "power": "45",
-            "cost": "15",
+            "power": "45/45/50",
+            "cost": "15/15/15",
             "type": "Physical"
           },
           {
             "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1002700_Skill_11200202_Icon.png",
             "name": "Bouncy Sling",
             "description": "Charges up in place and launches itself forward, dealing damage to the target hit and increasing its BREAK damage taken by 15% for 15s. If other targets are nearby after the hit, it ricochets to them up to 10 times. It can also ricochet to allies.",
-            "power": "55",
+            "power": "55+6/Segment",
             "cost": "20",
             "type": "Physical"
           },
@@ -7563,8 +7563,8 @@
             "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1059300_Skill_10301220_Icon.png",
             "name": "Guardbreak Smash",
             "description": "Jumps up and smashes down on the target to deal damage. Up to three consecutive smashes are allowed, and the third smash will stun the target for 1s.",
-            "power": "45",
-            "cost": "15",
+            "power": "45/45/50",
+            "cost": "15/15/15",
             "type": "Physical"
           }
         ],
@@ -7996,7 +7996,7 @@
             "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1002500_Skill_10500420_Icon.png",
             "name": "Flaming Claws",
             "description": "Casts Flaming Claws at the target. A powerful claw strike can be cast again within 5s. Both 2 claw strikes can consume 2 stacks of [Fire Debuff] from the target to deal additional damage equal to 30% Might.",
-            "power": "45",
+            "power": "45/54",
             "cost": "15",
             "type": "Physical"
           },
@@ -8465,8 +8465,8 @@
             "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1028300_Skill_10500440_Icon.png",
             "name": "Lava Breath",
             "description": "Sprays flames at the target in front, dealing damage over time and applying [Fire Debuff] to the target hit.",
-            "power": "35",
-            "cost": null,
+            "power": "40/s",
+            "cost": "10/s",
             "type": "Physical"
           }
         ],
@@ -8604,8 +8604,8 @@
             "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1028300_Skill_10500440_Icon.png",
             "name": "Lava Breath",
             "description": "Sprays flames at the target in front, dealing damage over time and applying [Fire Debuff] to the target hit.",
-            "power": "35",
-            "cost": null,
+            "power": "40/s",
+            "cost": "10/s",
             "type": "Physical"
           }
         ],
@@ -9081,15 +9081,15 @@
             "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1043300_Skill_10800370_Icon.png",
             "name": "Cannon Mode",
             "description": "Lowers its chassis and grips the ground. During this state, basic attacks are replaced with cannon fire that consumes EP and deals AoE damage.",
-            "power": "35",
-            "cost": null,
+            "power": "35/Segment",
+            "cost": "10/Segment",
             "type": "Magic"
           },
           {
             "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1043300_Skill_10800380_Icon.png",
             "name": "Cozite Nest Sentry",
             "description": "Launches Cozite to hover around itself. When a party member uses a Skill or Ultimate, Cozite performs a coordinated attack. Lasts 15s.",
-            "power": "10",
+            "power": "10/Segment",
             "cost": "10",
             "type": "Magic"
           }
@@ -9196,8 +9196,8 @@
             "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1014300_Skill_10400110_Icon.png",
             "name": "Lightning Discharge",
             "description": "Fires an energy beam. Hold the skill button to keep firing, damaging targets within range and healing Lightning-type teammates within range for 2% HP every second.",
-            "power": "20",
-            "cost": "10",
+            "power": "20/s",
+            "cost": "10/s",
             "type": "Magic"
           }
         ],
@@ -9303,8 +9303,8 @@
             "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1014300_Skill_10400110_Icon.png",
             "name": "Lightning Discharge",
             "description": "Fires an energy beam. Hold the skill button to keep firing, damaging targets within range and healing Lightning-type teammates within range for 2% HP every second.",
-            "power": "20",
-            "cost": "10",
+            "power": "20/s",
+            "cost": "10/s",
             "type": "Magic"
           }
         ],
@@ -9969,8 +9969,8 @@
             "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1003300_Skill_10400330_Icon.png",
             "name": "Lightning Blade Storm",
             "description": "After dashing to close in on the target, it continuously consumes Energy to perform consecutive slashes. When Energy is depleted or clicked again, it unleashes a Spinning Slash that deals 26 Might damage. For every 3 consecutive slashes accumulated by this skill, the final Spinning Slash deals 100% increased damage.",
-            "power": "35",
-            "cost": "10",
+            "power": "35/Segment",
+            "cost": "10+10/Segment",
             "type": "Physical"
           },
           {
