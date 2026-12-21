@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T05:25:24.810Z",
+  "updated": "2026-12-21T05:28:59.164Z",
   "source": "https://wiki.aniimo.com/",
   "count": 137,
   "elements": [
@@ -4207,7 +4207,7 @@
             "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1032400_Skill_10600560_Icon.png",
             "name": "Thorny Blessing",
             "description": "Grants Thorny Blessing to the whole team. When dealing Grass Crit Damage to a target, creates thorns beneath it that deal damage. Triggers up to 1 time every 0.5s for 15s.",
-            "power": "25",
+            "power": "25/Segment",
             "cost": "30",
             "type": "Magic"
           },
@@ -5276,8 +5276,8 @@
             "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1013100_Skill_10200061_Icon.png",
             "name": "Boomerang Blade",
             "description": "Throws an ice blade forward, dealing damage to targets in range and applying stacks of [Ice Debuff]. The ice blade continuously consumes energy while spinning, and pressing the Skill button again recalls it.",
-            "power": "39",
-            "cost": "20",
+            "power": "78+39/s",
+            "cost": "20+10/s",
             "type": "Physical"
           },
           {
@@ -9402,14 +9402,14 @@
             "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1014300_Skill_11300120_Icon.png",
             "name": "Healing Impact",
             "description": "Fires an energy beam. Hold the skill key to keep firing, dealing damage to enemies in range and restoring 2% HP per second to allies in range. After 3s of continuous casting, removes negative status effects on self.",
-            "power": "15",
-            "cost": "10",
+            "power": "15/s",
+            "cost": "10/s",
             "type": "Magic"
           },
           {
             "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1014300_Skill_10400100_Icon.png",
             "name": "Swift Retreat",
-            "description": "Quickly retreats, leaving behind a jellyfish clone that releases a Lightning Discharge to attack targets and slow them by 15% for 10s.",
+            "description": "Quickly retreats, leaving behind an electric jellyfish that uses Lightning Discharge that strike targets and slow them by 15% for 10s.",
             "power": "53",
             "cost": "20",
             "type": "Magic"
@@ -9418,22 +9418,22 @@
             "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1014300_Skill_10300021_Icon.png",
             "name": "Water Rush",
             "description": "Fires a water jet. Hold the skill key to continuously cast, dealing damage to enemies in range and stealing up to 2 Energy per second from targets. Also restores 2% HP per second to Water element allies in range.",
-            "power": "15",
-            "cost": "10",
+            "power": "15/s",
+            "cost": "10/s",
             "type": "Magic"
           },
           {
             "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1014300_Skill_10400110_Icon.png",
             "name": "Lightning Discharge",
             "description": "Fires an energy beam. Hold the skill button to keep firing, damaging targets within range and healing Lightning-type teammates within range for 2% HP every second.",
-            "power": "20",
-            "cost": "10",
+            "power": "20/s",
+            "cost": "10/s",
             "type": "Magic"
           },
           {
             "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/1014300_Skill_10400140_Icon.png",
             "name": "Lightning Surge",
-            "description": "Channels energy to recharge allies. Lightning-type teammates’ basic attack damage increases by 27%, and their BREAK efficiency increases by 16% for 20s.",
+            "description": "Channels energy to recharge allies. Lightning-type teammates’ basic attack damage increases by 28%, and their BREAK efficiency increases by 16% for 20s.",
             "power": "0",
             "cost": null,
             "type": "Support"
@@ -10560,8 +10560,8 @@
       "entryId": "087",
       "number": "087",
       "name": "Dewlop",
-      "description": "Under the influence of the surging Water element within the waterfall, the Water flowing through Dewlop turns turbulent too—its tiny body roiling with the power of a raging current.",
-      "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_1065101.png",
+      "description": "Dewlop is active around waterways. Its body is almost entirely made of water, letting it shift shapes with ease. Maybe it’s just in its nature. It always wants to blend into any body of water it comes across.",
+      "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_10651.png",
       "elements": [
         "Water"
       ],
@@ -10578,7 +10578,7 @@
         "total": null
       },
       "images": {
-        "male": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_1065101.png",
+        "male": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_10651.png",
         "female": "",
         "noGender": "",
         "illustration": "",
@@ -11606,10 +11606,9 @@
       "entryId": "115",
       "number": "115",
       "name": "Wavwal",
-      "description": "A Wavwal’s thick, rough coat keeps out the worst of the cold. Massive as a boulder, Wavwal stands firm even in a howling storm.",
-      "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_1046301.png",
+      "description": "A little clumsy on all four limbs ashore, but put it on its belly and it glides. It is fiercely territorial toward others of the same sex, and once angered it radiates the pressure of an oncoming tsunami.",
+      "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_10463.png",
       "elements": [
-        "Rock",
         "Ice"
       ],
       "role": "REGEN",
@@ -11625,7 +11624,7 @@
         "total": null
       },
       "images": {
-        "male": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_1046301.png",
+        "male": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_10463.png",
         "female": "",
         "noGender": "",
         "illustration": "",
@@ -11644,8 +11643,8 @@
       "entryId": "116",
       "number": "116",
       "name": "Tempecho",
-      "description": "Ancient Tempecho have returned to Sunset Shoals. The spirals on their shells look like ocean currents. Their antennae sway with the tide, and each tip has developed a pattern like a tiny whirlpool.",
-      "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_1064101.png",
+      "description": "Tempecho plays soft tunes through its shell and likes to hum along. The melodies sound as old as the sea itself.",
+      "icon": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_10641.png",
       "elements": [
         "Water"
       ],
@@ -11662,7 +11661,7 @@
         "total": null
       },
       "images": {
-        "male": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_1064101.png",
+        "male": "https://worldx-website-cdn.aniimo.com/official-website/worldx/wiki_stage/init/Wiki_Aniimo_10641.png",
         "female": "",
         "noGender": "",
         "illustration": "",
