@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T06:13:09.752Z",
+  "updated": "2026-12-22T12:10:23.302Z",
   "source": "https://outlast.fandom.com",
   "fex": "https://outlast.fex.dev/maps",
   "generalTips": [
@@ -972,8 +972,14 @@
         },
         {
           "name": "Escape the Beloved",
-          "goal": "Escape the Beloved is the third MK-Challenge that takes place at the Resort in The Outlast Trials.",
-          "objectives": [],
+          "goal": "You are the rationalist, whose reason protects you from superstition and lets you calmly ignore necessary slaughter. Use your logic to defend your narrow freedom, and we will let you out.",
+          "objectives": [
+            "Reach the lodge",
+            "Power the final gate",
+            "Reach the Exit Shuttle",
+            "Wait for the Shuttle",
+            "Exit the Trial"
+          ],
           "prime": "60px|link=Liliya Bogomolova",
           "tips": []
         }
