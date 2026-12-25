@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T05:26:01.526Z",
+  "updated": "2026-12-25T05:26:38.139Z",
   "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3806795108",
   "title": "RV / Homeland Guide",
   "description": "A simplified guide to progressing through the RV / Homeland portion of Aniimo",
@@ -10,6 +10,20 @@
     {
       "type": "overview",
       "blocks": [
+        {
+          "heading": "Temporary Note",
+          "images": [],
+          "items": [
+            {
+              "kind": "text",
+              "text": "2026-12-24, Check your Functional Facilities! It's unclear which RV levels qualify for this, but I had an extra Mine to build available to build today. Get that thing placed and producing!"
+            },
+            {
+              "kind": "text",
+              "text": "On 2026-12-24, we've been given 'Batch Processing', the ability to tell a building \"produce X of an item then clear your queue.\" Hugely useful for creating enough items to have on hand for Orders, without accidentally creating 400 of the thing! Make good use of it."
+            }
+          ]
+        },
         {
           "heading": "Overview",
           "images": [],
@@ -1148,10 +1162,16 @@
             {
               "kind": "text",
               "text": "2026-12-10 sees a new version: Season 2 Part 1. And with it comes a new RV event."
-            },
+            }
+          ]
+        },
+        {
+          "heading": "Dailies",
+          "images": [],
+          "items": [
             {
               "kind": "text",
-              "text": "Dailies: the same you're used to. It wants you to vote once a day as well."
+              "text": "The same you're used to."
             }
           ]
         },
@@ -1161,47 +1181,7 @@
           "items": [
             {
               "kind": "text",
-              "text": "Submit Frostbell Fruit, Wishstar, or event craftables to vote on the tree's theme; Grandma's Knitted Sweater, We Can't Keep The Dear From Eating It, and Foot Obliterator. You can vote 10x a day (no more, no less) and you get decorations and event currency as a reward. I recommend against using Frostbell Fruit; spend those on seeds instead. Voting with Starwish every day would get you 2800 points, which is where the last decoration reward stops. At 3200+ points, rewards switch to the valuable event currency, letting you grow more event crops. Turning in 100 max-value items every day would get you 6300 votes, and rewards max out at 6000 votes. Pick your favorite and try to create 100 (+42) or (+45) items a day. Below are some comparisons; most of them require 8 of each event crop (1 harvest's worth) per item."
-            },
-            {
-              "kind": "bullet",
-              "text": "Fluffball | Votes here are much more expensive and complex than its competition; only do it if you enjoy the challenge."
-            },
-            {
-              "kind": "bullet",
-              "text": "- Stocking(+45) uses 2 harvests of T2 water, three Looms, and two Mills. Note that we only have two looms available."
-            },
-            {
-              "kind": "bullet",
-              "text": "- Scarf(+42) interestingly only uses 1 harvest of event crops - 1 harvest of Ginger and no Pine Needles at all - plus 1 harvest of T2 water, two Looms, and one Mill."
-            },
-            {
-              "kind": "bullet",
-              "text": "Sweetie"
-            },
-            {
-              "kind": "bullet",
-              "text": "- Ginger Candy(+45) T2 water, Sugarcane, a Blazing Stove, and a Simmering Pot."
-            },
-            {
-              "kind": "bullet",
-              "text": "- Ginger Tea(+42) just needs extra water and a Bouncing Brew Keg."
-            },
-            {
-              "kind": "bullet",
-              "text": "Happot"
-            },
-            {
-              "kind": "bullet",
-              "text": "- Gingerbread House(+45) needs Wheat, a Mill, a Crafting Table, and a Blazing Stove."
-            },
-            {
-              "kind": "bullet",
-              "text": "- Wreath(+42) needs Roses and a Crafting Table. This is probably the easiest and most 'inexpensive' item on the list to use for voting."
-            },
-            {
-              "kind": "text",
-              "text": "It is not known precisely what effect the outcome of the vote will have on the remainder of the event for your park."
+              "text": "This phase has ended."
             }
           ]
         },
@@ -1211,7 +1191,7 @@
           "items": [
             {
               "kind": "text",
-              "text": "Hey, a copy-pasted \"Grow all 16 mutants\". Exactly the same system and rewards as last time. The currency for this was converted and followed us from previous events, and all signs point to leftover \"Starfrost Crystals\" being converted and following us to the next."
+              "text": "Hey, a copy-pasted \"Grow all 16 mutants\". Exactly the same system and rewards as last time. Grow as many event crops as you can and hope that you acquire all 16 once more. There are websites dedicated to \"trading\" of these items. The currency for this was converted and followed us from previous events, and all signs point to leftover \"Starfrost Crystals\" being converted and following us to the next."
             }
           ]
         },
@@ -1221,7 +1201,7 @@
           "items": [
             {
               "kind": "text",
-              "text": "<Unlocks later> Use decorations. It looks like, starting with the unlock day, you get 1 decoration chance per day to add whatever you want. There's some unclear verbiage about off-theme decorations? Up to 14 decorations. Make yer tree look pretty. Rewards unknown."
+              "text": "Once you complete the quest, you can decorate the tree in your RV Park. You'll also be given a tree of your choice for personal use. Decorate every day; you can place 2 decorations per day, and doing so for a week gets you a bunch of event blueprints. Decorations are permanent onces affixed, but you can resize your own at any time."
             }
           ]
         },
@@ -1231,7 +1211,7 @@
           "items": [
             {
               "kind": "text",
-              "text": "<Unlocks even more later-er> The Aniimo got you a present. But... you didn't get them anything O.o"
+              "text": "<Unlocks later-er> The Aniimo got you a present. But... you didn't get them anything O.o"
             },
             {
               "kind": "text",
