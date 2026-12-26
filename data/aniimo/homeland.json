@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T05:26:38.139Z",
+  "updated": "2026-12-26T05:25:38.045Z",
   "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3806795108",
   "title": "RV / Homeland Guide",
   "description": "A simplified guide to progressing through the RV / Homeland portion of Aniimo",
@@ -1176,16 +1176,6 @@
           ]
         },
         {
-          "heading": "Starwish Vote",
-          "images": [],
-          "items": [
-            {
-              "kind": "text",
-              "text": "This phase has ended."
-            }
-          ]
-        },
-        {
           "heading": "Starfall Crops",
           "images": [],
           "items": [
@@ -1196,12 +1186,22 @@
           ]
         },
         {
+          "heading": "Starwish Vote",
+          "images": [],
+          "items": [
+            {
+              "kind": "text",
+              "text": "This phase has ended."
+            }
+          ]
+        },
+        {
           "heading": "Starfrost Trimming",
           "images": [],
           "items": [
             {
               "kind": "text",
-              "text": "Once you complete the quest, you can decorate the tree in your RV Park. You'll also be given a tree of your choice for personal use. Decorate every day; you can place 2 decorations per day, and doing so for a week gets you a bunch of event blueprints. Decorations are permanent onces affixed, but you can resize your own at any time."
+              "text": "Once you complete the quest, you can decorate the tree in your RV Park. You'll also be given a tree of your choice for personal use. Decorate every day; you can place 1 decoration per day, and placing 14 gets you a bunch of event blueprints. Decorations are permanent onces affixed, but you can resize your own at any time."
             }
           ]
         },
@@ -1211,7 +1211,7 @@
           "items": [
             {
               "kind": "text",
-              "text": "<Unlocks later-er> The Aniimo got you a present. But... you didn't get them anything O.o"
+              "text": "<Unlocks later> The Aniimo got you a present. But... you didn't get them anything O.o"
             },
             {
               "kind": "text",
