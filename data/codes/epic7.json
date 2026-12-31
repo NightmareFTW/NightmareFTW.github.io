@@ -1,10 +1,17 @@
 {
   "game": "epic7",
-  "updated": "2026-12-31T12:10:10.894Z",
+  "updated": "2026-12-31T18:08:34.466Z",
   "source": "https://ucngame.com/codes/epic-seven-codes/",
   "redeem": "https://epic7.onstove.com/en/coupon",
   "note": "Redeem on the official Stove coupon page (button below). Epic Seven codes expire fast — newest at the top; some may already be gone.",
   "codes": [
+    {
+      "code": "HAPPY2027E7",
+      "reward": "Coupon rewards (event / livestream)",
+      "added": "",
+      "expires": null,
+      "expired": false
+    },
     {
       "code": "X24HXEGA",
       "reward": "Coupon rewards (event / livestream)",
@@ -203,13 +210,6 @@
     },
     {
       "code": "E7SUMMERGIFT26",
-      "reward": "Coupon rewards (event / livestream)",
-      "added": "",
-      "expires": null,
-      "expired": false
-    },
-    {
-      "code": "26E7M_GLORYCHAMPION",
       "reward": "Coupon rewards (event / livestream)",
       "added": "",
       "expires": null,
