@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T05:27:54.132Z",
+  "updated": "2027-01-02T05:25:23.667Z",
   "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=3806795108",
   "title": "RV / Homeland Guide",
   "description": "A simplified guide to progressing through the RV / Homeland portion of Aniimo",
@@ -10,20 +10,6 @@
     {
       "type": "overview",
       "blocks": [
-        {
-          "heading": "Temporary Note",
-          "images": [],
-          "items": [
-            {
-              "kind": "text",
-              "text": "2026-12-24, Check your Functional Facilities! It's unclear which RV levels qualify for this, but I had an extra Mine to build available to build today. Get that thing placed and producing!"
-            },
-            {
-              "kind": "text",
-              "text": "On 2026-12-24, we've been given 'Batch Processing', the ability to tell a building \"produce X of an item then clear your queue.\" Hugely useful for creating enough items to have on hand for Orders, without accidentally creating 400 of the thing! Make good use of it."
-            }
-          ]
-        },
         {
           "heading": "Overview",
           "images": [],
